@@ -1,0 +1,102 @@
+[
+ {
+  "alert_id": 6,
+  "guilty": true,
+  "shape": "FAN-OUT"
+ },
+ {
+  "alert_id": 18,
+  "guilty": true,
+  "shape": "RANDOM"
+ },
+ {
+  "alert_id": 26,
+  "guilty": true,
+  "shape": "FAN-IN"
+ },
+ {
+  "alert_id": 29,
+  "guilty": true,
+  "shape": "STACK"
+ },
+ {
+  "alert_id": 30,
+  "guilty": false,
+  "shape": null
+ },
+ {
+  "alert_id": 31,
+  "guilty": true,
+  "shape": "CYCLE"
+ },
+ {
+  "alert_id": 33,
+  "guilty": false,
+  "shape": null
+ },
+ {
+  "alert_id": 34,
+  "guilty": true,
+  "shape": "SCATTER-GATHER"
+ },
+ {
+  "alert_id": 35,
+  "guilty": false,
+  "shape": null
+ },
+ {
+  "alert_id": 39,
+  "guilty": false,
+  "shape": null
+ },
+ {
+  "alert_id": 41,
+  "guilty": true,
+  "shape": "GATHER-SCATTER"
+ },
+ {
+  "alert_id": 44,
+  "guilty": false,
+  "shape": null
+ },
+ {
+  "alert_id": 45,
+  "guilty": true,
+  "shape": "CYCLE"
+ },
+ {
+  "alert_id": 47,
+  "guilty": false,
+  "shape": null
+ },
+ {
+  "alert_id": 48,
+  "guilty": false,
+  "shape": null
+ },
+ {
+  "alert_id": 50,
+  "guilty": false,
+  "shape": null
+ },
+ {
+  "alert_id": 52,
+  "guilty": true,
+  "shape": "STACK"
+ },
+ {
+  "alert_id": 57,
+  "guilty": false,
+  "shape": null
+ },
+ {
+  "alert_id": 59,
+  "guilty": false,
+  "shape": null
+ },
+ {
+  "alert_id": 60,
+  "guilty": true,
+  "shape": "FAN-OUT"
+ }
+]

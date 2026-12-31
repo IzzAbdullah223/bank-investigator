@@ -1,0 +1,184 @@
+{
+ "claude-sonnet-5-6": {
+  "26": {
+   "warning_signs": [],
+   "duties": [
+    {
+     "rule_id": "str-guidance/4.6/1",
+     "quote": "Dispositioning of alert; recommendation on whether to file an STR or SAR; and decision on whether to file an STR or SAR Within 20 days of alert generation Filing of first STR or SAR 15 days from decision to file (35 days from alert generation)",
+     "why": "According to the June 2021 guidance, decide within 20 calendar days of the alert and, if you decide to report, file within 15 days of that decision; these are maximums, and waiting for the customer's proof of funds should not delay it.",
+     "source": "Central Bank guidance on suspicious transaction reporting (June 2021)",
+     "place": "Section 4.6",
+     "title": "Summary of Review, Investigation, and Reporting Timelines",
+     "page": 28,
+     "url": "https://www.centralbank.ae/media/hrgcmalf/amlcft-guidance-for-licensed-financial-institutions-on-suspicious-transaction-reporting.pdf#page=28"
+    },
+    {
+     "rule_id": "resolution-134-2025/18/1",
+     "quote": "Immediately and without delay notify the Unit by submitting Suspicious Transaction Reports, containing all available data and information relating to such Transaction or funds, and related parties, through the Unit\u2019s electronic system or any other means approved thereby.",
+     "why": "Once there is suspicion or reasonable grounds for it, whatever the amount, report to the Financial Intelligence Unit at once rather than waiting for the guidance's maximum periods.",
+     "source": "Cabinet Resolution No. 134 of 2025",
+     "place": "Article (18)",
+     "title": "",
+     "page": 23,
+     "url": "https://www.moj.gov.ae/assets/6b3e3bf7/cabinet-resolution-no-134-of-2025-regarding-the-executive-regulations-of-federal-decree-law-no-639053857268671601.aspx#page=23"
+    },
+    {
+     "rule_id": "resolution-134-2025/19/1",
+     "quote": "prohibited from disclosing, whether directly or indirectly, to the Customer or any other person that they have submitted or are about to submit a Suspicious Transaction Report, or any information or data related thereto, or that an investigation is being conducted in respect thereof",
+     "why": "When asking for proof of where the money came from, do not reveal to the customer or anyone else that a report or investigation exists or is being considered; sharing within the financial group is allowed as the Resolution provides.",
+     "source": "Cabinet Resolution No. 134 of 2025",
+     "place": "Article (19)",
+     "title": "",
+     "page": 24,
+     "url": "https://www.moj.gov.ae/assets/6b3e3bf7/cabinet-resolution-no-134-of-2025-regarding-the-executive-regulations-of-federal-decree-law-no-639053857268671601.aspx#page=24"
+    },
+    {
+     "rule_id": "resolution-134-2025/8/1",
+     "quote": "Scrutinizing Transactions carried out throughout the duration of the Business Relationship to ensure that such Transactions are consistent with the information available thereto regarding the Customer, the nature of their activities, and the risks they represent, including, where necessary, the source of funds.",
+     "why": "Check the nine one-time receipts and the large incoming payments against what the bank knows about the customer's business, including where the money came from.",
+     "source": "Cabinet Resolution No. 134 of 2025",
+     "place": "Article (8)",
+     "title": "",
+     "page": 17,
+     "url": "https://www.moj.gov.ae/assets/6b3e3bf7/cabinet-resolution-no-134-of-2025-regarding-the-executive-regulations-of-federal-decree-law-no-639053857268671601.aspx#page=17"
+    }
+   ],
+   "searches": [
+    "Warning signs: many unrelated accounts send funds to one account, collection pattern",
+    "Warning signs: large transfers inconsistent with customer profile, unexplained source of funds",
+    "Warning signs: funds moved through several layers of accounts in complex transactions",
+    "When must a suspicious transaction report be sent to the Financial Intelligence Unit?",
+    "Deadline for reviewing transaction monitoring alerts and deciding whether to report",
+    "Prohibition on tipping off the customer about a suspicious transaction report",
+    "Enhanced due diligence for high-risk customers: obtain source of funds",
+    "Red flag: multiple third parties transfer money into one account with no clear business reason",
+    "Red flag: large incoming transfers to a company or individual from unrelated businesses, transactions not commensurate with business",
+    "High-risk customers enhanced due diligence measures obtain information on source of funds and purpose of transactions",
+    "Record keeping of analysis and documenting decision not to file a report"
+   ],
+   "thrown_out": 0,
+   "cost_usd": 0.0901976,
+   "seconds": 27.308244466781616
+  },
+  "29": {
+   "warning_signs": [],
+   "duties": [
+    {
+     "rule_id": "str-guidance/4.1/3",
+     "quote": "In the absence of escalation for expedited review, the Compliance Officer or MLRO should review a case investigation recommendation and make a determination as to whether the activity is suspicious within 20 days of the date of alert generation.",
+     "why": "According to the guidance, the decision on this case is due within 20 calendar days of the alert date (not given in the report), or within 24 hours if it is escalated for expedited review, and waiting for the customer's answers should not delay it.",
+     "source": "Central Bank guidance on suspicious transaction reporting (June 2021)",
+     "place": "Section 4.1",
+     "title": "Alert Review, Case Investigation, and STR or SAR Decision Making",
+     "page": 26,
+     "url": "https://www.centralbank.ae/media/hrgcmalf/amlcft-guidance-for-licensed-financial-institutions-on-suspicious-transaction-reporting.pdf#page=26"
+    },
+    {
+     "rule_id": "resolution-134-2025/18/1",
+     "quote": "Immediately and without delay notify the Unit by submitting Suspicious Transaction Reports, containing all available data and information relating to such Transaction or funds, and related parties, through the Unit\u2019s electronic system or any other means approved thereby.",
+     "why": "If the bank suspects or has reasonable grounds to suspect crime, it must report to the Financial Intelligence Unit at once, and the guidance's outer limit of 15 days from the decision (24 hours if expedited) does not justify waiting.",
+     "source": "Cabinet Resolution No. 134 of 2025",
+     "place": "Article (18)",
+     "title": "",
+     "page": 23,
+     "url": "https://www.moj.gov.ae/assets/6b3e3bf7/cabinet-resolution-no-134-of-2025-regarding-the-executive-regulations-of-federal-decree-law-no-639053857268671601.aspx#page=23"
+    },
+    {
+     "rule_id": "resolution-134-2025/19/1",
+     "quote": "shall be prohibited from disclosing, whether directly or indirectly, to the Customer or any other person that they have submitted or are about to submit a Suspicious Transaction Report, or any information or data related thereto, or that an investigation is being conducted in respect thereof",
+     "why": "When asking the customer what the USD 73.9M is for, do not reveal or hint at any report or investigation.",
+     "source": "Cabinet Resolution No. 134 of 2025",
+     "place": "Article (19)",
+     "title": "",
+     "page": 24,
+     "url": "https://www.moj.gov.ae/assets/6b3e3bf7/cabinet-resolution-no-134-of-2025-regarding-the-executive-regulations-of-federal-decree-law-no-639053857268671601.aspx#page=24"
+    },
+    {
+     "rule_id": "resolution-134-2025/8/1",
+     "quote": "Scrutinizing Transactions carried out throughout the duration of the Business Relationship to ensure that such Transactions are consistent with the information available thereto regarding the Customer, the nature of their activities, and the risks they represent, including, where necessary, the source of funds.",
+     "why": "The bank should check the payments against what it knows about the customer, including where the money for the USD 73.9M came from, since the visible receipts do not show it.",
+     "source": "Cabinet Resolution No. 134 of 2025",
+     "place": "Article (8)",
+     "title": "",
+     "page": 17,
+     "url": "https://www.moj.gov.ae/assets/6b3e3bf7/cabinet-resolution-no-134-of-2025-regarding-the-executive-regulations-of-federal-decree-law-no-639053857268671601.aspx#page=17"
+    }
+   ],
+   "searches": [
+    "Warning signs: funds received and quickly sent out again to another party, pass-through account",
+    "Warning signs: transactions inconsistent with customer profile, large payments with unexplained source of funds",
+    "Warning signs: currency conversion or payments in different currencies with no clear economic purpose",
+    "When must a suspicious transaction report be filed with the Financial Intelligence Unit, without delay?",
+    "Prohibition on tipping off the customer about a suspicious transaction report; confidentiality",
+    "Timeframe for reviewing transaction monitoring alerts and deciding whether to report",
+    "Enhanced due diligence: obtain information on source of funds and purpose of unusual large transactions",
+    "Guidance deadline: STR should be filed within how many days of alert or case escalation",
+    "Compliance officer reviews internally escalated suspicious activity and decides whether to notify the FIU",
+    "Red flag: rapid movement of funds in and out of an account shortly after receipt"
+   ],
+   "thrown_out": 0,
+   "cost_usd": 0.0913146,
+   "seconds": 32.37326169013977
+  },
+  "39": {
+   "warning_signs": [],
+   "duties": [
+    {
+     "rule_id": "resolution-134-2025/19/1",
+     "quote": "shall be prohibited from disclosing, whether directly or indirectly, to the Customer or any other person that they have submitted or are about to submit a Suspicious Transaction Report, or any information or data related thereto, or that an investigation is being conducted in respect thereof",
+     "why": "From now on, do not tell the customer or anyone else about any investigation or possible report, including when you ask for documents (sharing within the financial group is allowed as the Resolution provides).",
+     "source": "Cabinet Resolution No. 134 of 2025",
+     "place": "Article (19)",
+     "title": "",
+     "page": 24,
+     "url": "https://www.moj.gov.ae/assets/6b3e3bf7/cabinet-resolution-no-134-of-2025-regarding-the-executive-regulations-of-federal-decree-law-no-639053857268671601.aspx#page=24"
+    },
+    {
+     "rule_id": "str-guidance/4.1/3",
+     "quote": "the Compliance Officer or MLRO should review a case investigation recommendation and make a determination as to whether the activity is suspicious within 20 days of the date of alert generation.",
+     "why": "Under the guidance, the decision is due within 20 days of the alert, or within 24 hours of escalation if the case is escalated for expedited review, and nothing in the report itself points to terrorism financing or an ongoing scheme that would call for that.",
+     "source": "Central Bank guidance on suspicious transaction reporting (June 2021)",
+     "place": "Section 4.1",
+     "title": "Alert Review, Case Investigation, and STR or SAR Decision Making",
+     "page": 26,
+     "url": "https://www.centralbank.ae/media/hrgcmalf/amlcft-guidance-for-licensed-financial-institutions-on-suspicious-transaction-reporting.pdf#page=26"
+    },
+    {
+     "rule_id": "resolution-134-2025/18/1",
+     "quote": "Immediately and without delay notify the Unit by submitting Suspicious Transaction Reports, containing all available data and information relating to such Transaction or funds, and related parties",
+     "why": "If the specialist finds reasonable grounds to suspect, whatever the amount, report to the Financial Intelligence Unit at once; the guidance's 15 days from the decision to file is only an outer limit.",
+     "source": "Cabinet Resolution No. 134 of 2025",
+     "place": "Article (18)",
+     "title": "",
+     "page": 23,
+     "url": "https://www.moj.gov.ae/assets/6b3e3bf7/cabinet-resolution-no-134-of-2025-regarding-the-executive-regulations-of-federal-decree-law-no-639053857268671601.aspx#page=23"
+    },
+    {
+     "rule_id": "resolution-134-2025/8/1",
+     "quote": "Scrutinizing Transactions carried out throughout the duration of the Business Relationship to ensure that such Transactions are consistent with the information available thereto regarding the Customer, the nature of their activities, and the risks they represent, including, where necessary, the source of funds.",
+     "why": "Ask for documents on the one-time $4,846.66 receipt, the $5,401.37 payment and the corporation's repeated sets, and check them against the customer's profile; the guidance says the reply period should fall within 20 days of the alert and a missing reply should not delay a recommendation.",
+     "source": "Cabinet Resolution No. 134 of 2025",
+     "place": "Article (8)",
+     "title": "",
+     "page": 17,
+     "url": "https://www.moj.gov.ae/assets/6b3e3bf7/cabinet-resolution-no-134-of-2025-regarding-the-executive-regulations-of-federal-decree-law-no-639053857268671601.aspx#page=17"
+    }
+   ],
+   "searches": [
+    "Warning sign: funds received and sent out again shortly after, rapid movement of money through an account",
+    "Warning sign: large transfers inconsistent with the customer's profile or with no apparent economic purpose",
+    "When must a bank report a suspicious transaction to the Financial Intelligence Unit?",
+    "How quickly must alerts be reviewed and a decision on suspicion be made, according to the guidance?",
+    "Prohibition on telling the customer that a suspicious transaction report is being filed (tipping off, confidentiality)",
+    "Enhanced due diligence for high-risk customers: obtain information on purpose of transactions and source of funds",
+    "Indicator: deposit or incoming transfer followed within a few days by a transfer of similar amount to another party",
+    "Activity requiring immediate attention: criteria for expedited review",
+    "Requests for information to the customer during an investigation and how to ask without tipping off"
+   ],
+   "thrown_out": 0,
+   "cost_usd": 0.07625370000000001,
+   "seconds": 26.03357172012329
+  }
+ }
+}

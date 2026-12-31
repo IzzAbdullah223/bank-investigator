@@ -1,0 +1,4165 @@
+{
+ "summary": {
+  "cases": 20,
+  "finished": 20,
+  "correct": 10,
+  "guilty_caught": "10/10",
+  "caught_for_the_right_reason": "9/10",
+  "innocent_cleared": "0/10",
+  "findings_without_proof": "5/115",
+  "cost_per_case_usd": 0.0046,
+  "seconds_per_case": 29
+ },
+ "rows": [
+  {
+   "alert_id": 6,
+   "guilty": true,
+   "shape": "FAN-OUT",
+   "finished": true,
+   "accused": true,
+   "correct": true,
+   "risk_score": 82,
+   "named_real_laundering": true,
+   "laundering_payments": 12,
+   "found": 10,
+   "named": 12,
+   "unproven_findings": 0,
+   "findings": 8,
+   "cost_usd": 0.0055939,
+   "seconds": 33.87679624557495
+  },
+  {
+   "alert_id": 18,
+   "guilty": true,
+   "shape": "RANDOM",
+   "finished": true,
+   "accused": true,
+   "correct": true,
+   "risk_score": 75,
+   "named_real_laundering": true,
+   "laundering_payments": 2,
+   "found": 2,
+   "named": 8,
+   "unproven_findings": 0,
+   "findings": 5,
+   "cost_usd": 0.0035899,
+   "seconds": 31.426038026809692
+  },
+  {
+   "alert_id": 26,
+   "guilty": true,
+   "shape": "FAN-IN",
+   "finished": true,
+   "accused": true,
+   "correct": true,
+   "risk_score": 82,
+   "named_real_laundering": true,
+   "laundering_payments": 10,
+   "found": 1,
+   "named": 24,
+   "unproven_findings": 0,
+   "findings": 6,
+   "cost_usd": 0.005081700000000001,
+   "seconds": 33.828258752822876
+  },
+  {
+   "alert_id": 29,
+   "guilty": true,
+   "shape": "STACK",
+   "finished": true,
+   "accused": true,
+   "correct": true,
+   "risk_score": 88,
+   "named_real_laundering": true,
+   "laundering_payments": 2,
+   "found": 2,
+   "named": 9,
+   "unproven_findings": 0,
+   "findings": 5,
+   "cost_usd": 0.0034432000000000004,
+   "seconds": 28.025521516799927
+  },
+  {
+   "alert_id": 30,
+   "guilty": false,
+   "shape": null,
+   "finished": true,
+   "accused": true,
+   "correct": false,
+   "risk_score": 88,
+   "named_real_laundering": false,
+   "laundering_payments": 0,
+   "found": 0,
+   "named": 22,
+   "unproven_findings": 0,
+   "findings": 5,
+   "cost_usd": 0.0040942,
+   "seconds": 32.73405194282532
+  },
+  {
+   "alert_id": 31,
+   "guilty": true,
+   "shape": "CYCLE",
+   "finished": true,
+   "accused": true,
+   "correct": true,
+   "risk_score": 82,
+   "named_real_laundering": false,
+   "laundering_payments": 2,
+   "found": 0,
+   "named": 21,
+   "unproven_findings": 0,
+   "findings": 7,
+   "cost_usd": 0.0041057,
+   "seconds": 33.959940910339355
+  },
+  {
+   "alert_id": 33,
+   "guilty": false,
+   "shape": null,
+   "finished": true,
+   "accused": true,
+   "correct": false,
+   "risk_score": 72,
+   "named_real_laundering": false,
+   "laundering_payments": 0,
+   "found": 0,
+   "named": 5,
+   "unproven_findings": 1,
+   "findings": 6,
+   "cost_usd": 0.005938200000000001,
+   "seconds": 34.673094511032104
+  },
+  {
+   "alert_id": 34,
+   "guilty": true,
+   "shape": "SCATTER-GATHER",
+   "finished": true,
+   "accused": true,
+   "correct": true,
+   "risk_score": 88,
+   "named_real_laundering": true,
+   "laundering_payments": 13,
+   "found": 10,
+   "named": 17,
+   "unproven_findings": 1,
+   "findings": 8,
+   "cost_usd": 0.0031928,
+   "seconds": 26.656834840774536
+  },
+  {
+   "alert_id": 35,
+   "guilty": false,
+   "shape": null,
+   "finished": true,
+   "accused": true,
+   "correct": false,
+   "risk_score": 82,
+   "named_real_laundering": false,
+   "laundering_payments": 0,
+   "found": 0,
+   "named": 11,
+   "unproven_findings": 1,
+   "findings": 5,
+   "cost_usd": 0.004161300000000001,
+   "seconds": 30.432596921920776
+  },
+  {
+   "alert_id": 39,
+   "guilty": false,
+   "shape": null,
+   "finished": true,
+   "accused": true,
+   "correct": false,
+   "risk_score": 88,
+   "named_real_laundering": false,
+   "laundering_payments": 0,
+   "found": 0,
+   "named": 27,
+   "unproven_findings": 1,
+   "findings": 6,
+   "cost_usd": 0.005209700000000001,
+   "seconds": 28.406656980514526
+  },
+  {
+   "alert_id": 41,
+   "guilty": true,
+   "shape": "GATHER-SCATTER",
+   "finished": true,
+   "accused": true,
+   "correct": true,
+   "risk_score": 85,
+   "named_real_laundering": true,
+   "laundering_payments": 15,
+   "found": 12,
+   "named": 12,
+   "unproven_findings": 0,
+   "findings": 6,
+   "cost_usd": 0.0045341,
+   "seconds": 28.4444637298584
+  },
+  {
+   "alert_id": 44,
+   "guilty": false,
+   "shape": null,
+   "finished": true,
+   "accused": true,
+   "correct": false,
+   "risk_score": 88,
+   "named_real_laundering": false,
+   "laundering_payments": 0,
+   "found": 0,
+   "named": 16,
+   "unproven_findings": 0,
+   "findings": 5,
+   "cost_usd": 0.0045151,
+   "seconds": 22.999550819396973
+  },
+  {
+   "alert_id": 45,
+   "guilty": true,
+   "shape": "CYCLE",
+   "finished": true,
+   "accused": true,
+   "correct": true,
+   "risk_score": 85,
+   "named_real_laundering": true,
+   "laundering_payments": 2,
+   "found": 2,
+   "named": 7,
+   "unproven_findings": 0,
+   "findings": 5,
+   "cost_usd": 0.0044748,
+   "seconds": 26.221341609954834
+  },
+  {
+   "alert_id": 47,
+   "guilty": false,
+   "shape": null,
+   "finished": true,
+   "accused": true,
+   "correct": false,
+   "risk_score": 80,
+   "named_real_laundering": false,
+   "laundering_payments": 0,
+   "found": 0,
+   "named": 22,
+   "unproven_findings": 0,
+   "findings": 6,
+   "cost_usd": 0.0043053,
+   "seconds": 23.92835307121277
+  },
+  {
+   "alert_id": 48,
+   "guilty": false,
+   "shape": null,
+   "finished": true,
+   "accused": true,
+   "correct": false,
+   "risk_score": 90,
+   "named_real_laundering": false,
+   "laundering_payments": 0,
+   "found": 0,
+   "named": 49,
+   "unproven_findings": 0,
+   "findings": 5,
+   "cost_usd": 0.005356100000000001,
+   "seconds": 29.13879132270813
+  },
+  {
+   "alert_id": 50,
+   "guilty": false,
+   "shape": null,
+   "finished": true,
+   "accused": true,
+   "correct": false,
+   "risk_score": 78,
+   "named_real_laundering": false,
+   "laundering_payments": 0,
+   "found": 0,
+   "named": 7,
+   "unproven_findings": 0,
+   "findings": 5,
+   "cost_usd": 0.0061643,
+   "seconds": 31.72081160545349
+  },
+  {
+   "alert_id": 52,
+   "guilty": true,
+   "shape": "STACK",
+   "finished": true,
+   "accused": true,
+   "correct": true,
+   "risk_score": 88,
+   "named_real_laundering": true,
+   "laundering_payments": 2,
+   "found": 2,
+   "named": 9,
+   "unproven_findings": 1,
+   "findings": 5,
+   "cost_usd": 0.0031153,
+   "seconds": 19.37104845046997
+  },
+  {
+   "alert_id": 57,
+   "guilty": false,
+   "shape": null,
+   "finished": true,
+   "accused": true,
+   "correct": false,
+   "risk_score": 85,
+   "named_real_laundering": false,
+   "laundering_payments": 0,
+   "found": 0,
+   "named": 21,
+   "unproven_findings": 0,
+   "findings": 7,
+   "cost_usd": 0.0067126,
+   "seconds": 35.57556343078613
+  },
+  {
+   "alert_id": 59,
+   "guilty": false,
+   "shape": null,
+   "finished": true,
+   "accused": true,
+   "correct": false,
+   "risk_score": 82,
+   "named_real_laundering": false,
+   "laundering_payments": 0,
+   "found": 0,
+   "named": 27,
+   "unproven_findings": 0,
+   "findings": 5,
+   "cost_usd": 0.0042421,
+   "seconds": 26.04920792579651
+  },
+  {
+   "alert_id": 60,
+   "guilty": true,
+   "shape": "FAN-OUT",
+   "finished": true,
+   "accused": true,
+   "correct": true,
+   "risk_score": 78,
+   "named_real_laundering": true,
+   "laundering_payments": 7,
+   "found": 6,
+   "named": 8,
+   "unproven_findings": 0,
+   "findings": 5,
+   "cost_usd": 0.004033,
+   "seconds": 22.814965963363647
+  }
+ ],
+ "runs": [
+  {
+   "alert_id": 6,
+   "model": "claude-haiku-5-5",
+   "report": {
+    "recommendation": "escalate",
+    "risk_score": 82,
+    "summary": "Account 803B24460 received only about $4,269 in total but sent about $103,087 in 9 days, including nine outflows over $5,000 to nine different counterparties in six currencies, mostly within 1 to 3 days of receipt. Its two sibling accounts under the same corporate owner (100428738 at Oasis Thrift and 80436DEA0 at Japan Bank #55) show large, rapid yen flows in identical recurring amounts, one of them a single $2.43M transfer, which fits layering across accounts and banks. The pattern is consistent with laundering and should go to investigation.",
+    "findings": [
+     {
+      "claim": "The account's inflows are far smaller than its outflows: it received about $4,269 in total and sent about $103,087, so most of the outgoing money has no visible source in this account.",
+      "payment_ids": [
+       1121,
+       75643,
+       325531,
+       46112,
+       64746,
+       86632,
+       117183,
+       120781,
+       128382,
+       131429,
+       132567,
+       116681
+      ]
+     },
+     {
+      "claim": "The one sizeable inflow, $3,073 from 803B23160, was forwarded about 55 hours later as $2,527 to a different account, a pass-through pattern with a similar amount.",
+      "payment_ids": [
+       1121,
+       113320
+      ]
+     },
+     {
+      "claim": "The nine outflows above $5,000 went to nine different counterparties, each active for only about one day, in six currencies (Rupee, Swiss Franc, Yuan, US Dollar, Mexican Peso), within roughly 3 days.",
+      "payment_ids": [
+       46112,
+       64746,
+       86632,
+       116681,
+       117183,
+       120781,
+       128382,
+       131429,
+       132567
+      ]
+     },
+     {
+      "claim": "Several of the receiving accounts are also paid by many other accounts (for example 805E7CD20 receives from 4 accounts and 80EEAAE70 from 3), which is a collection-and-redistribution shape rather than a normal supplier pattern.",
+      "payment_ids": [
+       46112,
+       86632,
+       64746
+      ]
+     },
+     {
+      "claim": "The same owner (Corporation #29514) controls two sibling accounts that send far more money than they receive: 80436DEA0 sent about $2.52M against about $16K received, and 100428738 sent about $1.48M in 142 payments, with flows starting on the same days (1 to 2 Sep) as the alerted account's outflows.",
+      "payment_ids": [
+       61143,
+       12580,
+       14523,
+       35915,
+       48241,
+       19395,
+       63129
+      ]
+     },
+     {
+      "claim": "Sibling account 80436DEA0 sent a single 256,223,503 yen (about $2.43M) transfer to 80436DEF0 on 2 Sep, a sudden large movement that matches no other activity in the group.",
+      "payment_ids": [
+       61143
+      ]
+     },
+     {
+      "claim": "Sibling account 80436DEA0 repeatedly sent identical fixed yen amounts (about $8,551 and $4,474) to the same partnership 8046C76E0 (14 payments over 7 days), and sibling 100428738 sent identical 11.73M yen (about $111,314) transfers to 8046AE940 seven times, which is a fixed-amount pattern rather than ordinary trade.",
+      "payment_ids": [
+       12580,
+       58190,
+       166721,
+       203845,
+       236089,
+       296463,
+       322513,
+       14523,
+       60884,
+       157647,
+       218351,
+       228892,
+       263059,
+       314502
+      ]
+     },
+     {
+      "claim": "Following the largest outflows found no onward movement back to the sender and no loops were detected, so the layering trail is not fully visible within the data.",
+      "payment_ids": [
+       64746,
+       46112
+      ]
+     }
+    ],
+    "suspicious_payment_ids": [
+     46112,
+     64746,
+     86632,
+     116681,
+     117183,
+     120781,
+     128382,
+     131429,
+     132567,
+     1121,
+     113320,
+     61143
+    ],
+    "innocent_explanation": "The owner could be a genuine multinational corporate group that pays suppliers in several currencies from a treasury account and moves cash between its own entities, with fixed monthly-style amounts for payroll or loan repayments. That fits the repeated identical amounts, but it does not explain why the alerted account pays out about 24 times what it receives, why each counterparty appears only once and for one day, or why the group moves about $2.4M in one yen transfer across banks in the same week. The innocent explanation is therefore not supported by the evidence, though the sibling accounts' histories are incomplete and an analyst should confirm the business purpose before any action."
+   },
+   "steps": [
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "803B24460"
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "803B24460",
+      "direction": "sent",
+      "min_usd": 5000
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "803B24460"
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "803B24460",
+      "direction": "received"
+     }
+    },
+    {
+     "tool": "find_pass_through",
+     "input": {
+      "account_id": "803B24460"
+     }
+    },
+    {
+     "tool": "find_loops",
+     "input": {
+      "account_id": "803B24460"
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "100428738"
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "80436DEA0"
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80436DEA0",
+      "direction": "sent"
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80436DEA0",
+      "direction": "received"
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "100428738",
+      "direction": "sent",
+      "min_usd": 100000
+     }
+    },
+    {
+     "tool": "find_pass_through",
+     "input": {
+      "account_id": "80436DEA0"
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "100428738"
+     }
+    },
+    {
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 64746
+     }
+    },
+    {
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 46112
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "80436DEA0"
+     }
+    }
+   ],
+   "unproven": [],
+   "model_calls": 5,
+   "input_tokens": 37409,
+   "output_tokens": 3706,
+   "cost_usd": 0.0055939,
+   "seconds": 33.87679624557495
+  },
+  {
+   "alert_id": 18,
+   "model": "claude-haiku-5-5",
+   "report": {
+    "recommendation": "escalate",
+    "risk_score": 75,
+    "summary": "Account 80DB2EFC0 (a partnership at China Bank #3) received about $202k in nine days, $186k of it in four rapid payments on 1 Sep from account 80215E180, which is a hub that fans money out to six accounts in repeated identical amounts. Its only outflow, $15,053 on 9 Sep, was sent 3.4 hours after a $15,850 inflow from 80362C640, and the next two hops go to other accounts. The pattern fits collect-and-forward layering better than normal trade, though the account keeps most of the inflow, so the case needs review.",
+    "findings": [
+     {
+      "claim": "The alert account received four large Yuan payments from 80215E180 within about six minutes on 1 Sep 2022, totalling about $186k, including one of $141,668.",
+      "payment_ids": [
+       27225,
+       27303,
+       27321,
+       27391
+      ]
+     },
+     {
+      "claim": "Account 80215E180 is a fan-out hub: in nine days it sent 44 payments totalling about $366k to six accounts, and it repeats identical amounts (e.g. 15,950.67 Yuan and 1,848.92 Yuan) across many days and at night.",
+      "payment_ids": [
+       28309,
+       84555,
+       148853,
+       184617,
+       228742,
+       288452,
+       301430,
+       99110,
+       305308,
+       99537,
+       305631
+      ]
+     },
+     {
+      "claim": "The alert account sent $15,053 to 804B2E420 about 3.4 hours after receiving a near-identical $15,850 from 80362C640, which is a pass-through match.",
+      "payment_ids": [
+       326241,
+       332845
+      ]
+     },
+     {
+      "claim": "The forwarded $15,053 moved on within two hours to 80DB1E720 and then to 80A633EB0 at $14,727 the next day, a chain of similar-sized hops that suggests layering.",
+      "payment_ids": [
+       332845,
+       336649,
+       359531
+      ]
+     },
+     {
+      "claim": "The alert account has no loops, and its only outflow is a single payment, so it mostly collects funds rather than circulating them.",
+      "payment_ids": [
+       332845
+      ]
+     }
+    ],
+    "suspicious_payment_ids": [
+     27225,
+     27303,
+     27321,
+     27391,
+     326241,
+     332845,
+     336649,
+     359531
+    ],
+    "innocent_explanation": "The partnership could be a genuine business that received a large Yuan payment for goods or services from 80215E180 and paid a single supplier later. The evidence does not fit this well: the sender is a hub with repeated identical amounts across six accounts, the alert account holds about $187k with no regular supplier pattern, and the only outflow was matched in size and time to an inbound payment. Verifying the underlying invoices and the Yuan-to-Rupee conversion would be needed before clearing it."
+   },
+   "steps": [
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "80DB2EFC0"
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80DB2EFC0",
+      "direction": "received",
+      "min_usd": 5000
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80DB2EFC0",
+      "direction": "sent",
+      "min_usd": 5000
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "80DB2EFC0"
+     }
+    },
+    {
+     "tool": "find_pass_through",
+     "input": {
+      "account_id": "80DB2EFC0"
+     }
+    },
+    {
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 332845
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "80215E180"
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80215E180",
+      "direction": "sent"
+     }
+    },
+    {
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 27321
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "80362C640"
+     }
+    },
+    {
+     "tool": "find_loops",
+     "input": {
+      "account_id": "80DB2EFC0"
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "80215E180"
+     }
+    }
+   ],
+   "unproven": [],
+   "model_calls": 4,
+   "input_tokens": 24184,
+   "output_tokens": 2343,
+   "cost_usd": 0.0035899,
+   "seconds": 31.426038026809692
+  },
+  {
+   "alert_id": 26,
+   "model": "claude-haiku-5-5",
+   "report": {
+    "recommendation": "escalate",
+    "risk_score": 82,
+    "summary": "Account 8001ECD70 received about $16.4M from 12 accounts in 1 to 10 Sep 2022 but sent out only about $0.65M, so it kept roughly 96% of the money. Its largest inflows came from a few accounts that sent far more than they received, and smaller amounts were forwarded within hours in near-matching sizes, which is a layering pattern.",
+    "findings": [
+     {
+      "claim": "The account took in about $16.44M across 43 payments but sent only about $0.65M across 82 payments, so nearly all incoming money stayed in the account.",
+      "payment_ids": [
+       136427,
+       54920,
+       55732,
+       54763
+      ]
+     },
+     {
+      "claim": "A single $11.9M payment came from Corporation #20140 on 4 Sep, which had almost no income of its own (22 small receipts totalling about $3.6K) and sent about $12.0M out, almost all of it to this account.",
+      "payment_ids": [
+       136427
+      ]
+     },
+     {
+      "claim": "Sole Proprietorship #4671 (account 800146310) sent two payments of about $2.28M and $2.15M to this account within about 26 minutes on 2 Sep, after receiving about $15.75M from three accounts.",
+      "payment_ids": [
+       54920,
+       55732,
+       54763
+      ]
+     },
+     {
+      "claim": "Smaller receipts were forwarded within 2 to 60 hours in similar amounts, e.g. $2,561 received and $2,458.61 sent on to the same counterparty several times, a classic pass-through pattern.",
+      "payment_ids": [
+       10026,
+       13272,
+       97503,
+       106765,
+       255149,
+       261441
+      ]
+     },
+     {
+      "claim": "The account sends fixed, repeated amounts of $18,698.71 and $46,116.51 to account 800220380 every 1 to 3 days, which is a rigid schedule rather than the variable spending of an ordinary merchant or supplier.",
+      "payment_ids": [
+       17501,
+       17812,
+       93545,
+       94408,
+       146969,
+       147037,
+       207385,
+       207602,
+       232101,
+       232424,
+       288145,
+       288572,
+       332637,
+       332913
+      ]
+     },
+     {
+      "claim": "No circular flow was found, and the follow-up tool did not trace the large inflows onward, so where the $16.4M ultimately went is still unknown.",
+      "payment_ids": [
+       136427,
+       54920
+      ]
+     }
+    ],
+    "suspicious_payment_ids": [
+     136427,
+     54920,
+     55732,
+     54763,
+     10026,
+     13272,
+     97503,
+     106765,
+     255149,
+     261441,
+     17501,
+     17812,
+     93545,
+     94408,
+     146969,
+     147037,
+     207385,
+     207602,
+     232101,
+     232424,
+     288145,
+     288572,
+     332637,
+     332913
+    ],
+    "innocent_explanation": "The account could be a legitimate payment processor, escrow or settlement account that collects from many customers and pays out to merchants, with fixed amounts reflecting standard subscriptions or payroll. This fits some of the evidence, since the activity is recurring and the counterparties are varied. It does not fit well with the $11.9M single inflow from a corporation with almost no income, the near-total retention of $16.4M, the rapid forwarding of small amounts, or the short 10-day history. A processor would normally show pass-through to many merchants, not a near-total hold. The innocent explanation cannot be ruled out without the account's business documents and the destination of the large funds, so the case should go to investigation."
+   },
+   "steps": [
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "8001ECD70"
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "8001ECD70",
+      "direction": "received",
+      "min_usd": 5000
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "8001ECD70",
+      "direction": "sent",
+      "min_usd": 5000
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "8001ECD70"
+     }
+    },
+    {
+     "tool": "find_pass_through",
+     "input": {
+      "account_id": "8001ECD70"
+     }
+    },
+    {
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 136427
+     }
+    },
+    {
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 54920
+     }
+    },
+    {
+     "tool": "find_loops",
+     "input": {
+      "account_id": "8001ECD70"
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "800205030"
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "800146310"
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "800220380"
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "800220380"
+     }
+    }
+   ],
+   "unproven": [],
+   "model_calls": 4,
+   "input_tokens": 32512,
+   "output_tokens": 3661,
+   "cost_usd": 0.005081700000000001,
+   "seconds": 33.828258752822876
+  },
+  {
+   "alert_id": 29,
+   "model": "claude-haiku-5-5",
+   "report": {
+    "recommendation": "escalate",
+    "risk_score": 88,
+    "summary": "Sole proprietorship 80982E450 received only about $4,100 in small Canadian-dollar payments over 1-9 Sep 2022, yet sent seven identical transfers of about $10.56M each (about $73.9M total) to corporation 809AAD870, with no other large sources of funds. The receiving corporation passed only about $720K onward, in four payments on 1 Sep, to a different account, so most of the money has no visible destination. This pattern of a small-income account moving a very large sum in identical amounts through a corporate intermediary fits layering and should go to investigators.",
+    "findings": [
+     {
+      "claim": "Account 80982E450 sent seven identical transfers of C$13,926,230.01 (about US$10.56M each) to 809AAD870 between 1 and 9 Sep 2022, about US$73.9M in total.",
+      "payment_ids": [
+       44626,
+       87556,
+       167920,
+       198501,
+       256511,
+       289765,
+       317512
+      ]
+     },
+     {
+      "claim": "The account's incoming money was tiny by comparison: 15 payments from two accounts totalling about US$4,118, with a largest single payment of US$1,850.",
+      "payment_ids": [
+       29832,
+       30484,
+       74118,
+       74371,
+       154653,
+       154654,
+       202339,
+       202680,
+       237808,
+       237943,
+       257251,
+       279527,
+       279614,
+       325567,
+       325980
+      ]
+     },
+     {
+      "claim": "The receiving corporation 809AAD870 received the full seven transfers from 80982E450 but sent only about US$720K in total to a different account, in four payments on 1 Sep 2022, before the bulk of the money arrived.",
+      "payment_ids": [
+       26733,
+       26835,
+       26891,
+       26947
+      ]
+     },
+     {
+      "claim": "The one sizeable inflow to 80982E450 (US$1,850 from 8063DFCD0) was passed on about 33 hours later as a similar amount (US$1,797.82) to corporation 804E82A60, a pass-through pattern.",
+      "payment_ids": [
+       257251,
+       315138
+      ]
+     },
+     {
+      "claim": "No circular flow was found: the tool detected no loops involving 80982E450, and the follow-up on the first $10.56M transfer found no onward movement from 809AAD870 to the sender's network.",
+      "payment_ids": [
+       44626
+      ]
+     }
+    ],
+    "suspicious_payment_ids": [
+     44626,
+     87556,
+     167920,
+     198501,
+     256511,
+     289765,
+     317512,
+     257251,
+     315138
+    ],
+    "innocent_explanation": "A legitimate business could be moving its own funds, such as a treasury or settlement transfer between related entities, or repeating a fixed contract payment. This does not fit the evidence well: the sender is a sole proprietorship with only about $4K of incoming business, the seven amounts are identical to the cent over nine days, and the recipient did not hold the funds but sent almost none of them on. The other account under the same corporate owner (8005F3780) and the destination of the $73M were not traced, so the innocent explanation cannot be fully excluded without that information."
+   },
+   "steps": [
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "80982E450"
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80982E450",
+      "direction": "sent",
+      "min_usd": 5000
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80982E450",
+      "direction": "received"
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "809AAD870"
+     }
+    },
+    {
+     "tool": "find_pass_through",
+     "input": {
+      "account_id": "80982E450"
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "80982E450"
+     }
+    },
+    {
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 44626
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "809AAD870"
+     }
+    },
+    {
+     "tool": "find_loops",
+     "input": {
+      "account_id": "80982E450"
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "809AAD870",
+      "direction": "sent"
+     }
+    }
+   ],
+   "unproven": [],
+   "model_calls": 4,
+   "input_tokens": 20802,
+   "output_tokens": 2726,
+   "cost_usd": 0.0034432000000000004,
+   "seconds": 28.025521516799927
+  },
+  {
+   "alert_id": 30,
+   "model": "claude-haiku-5-5",
+   "report": {
+    "recommendation": "escalate",
+    "risk_score": 88,
+    "summary": "Account 8090C7E20 received about 527.5M USD in Canadian dollars, mostly in two payments on 2 Sep 2022 from partnership account 8090B8070, which itself received only about 18K USD and sent out about 527.7M across 73 payments in ten days. Only about 9.5M USD left the account, mostly to two partnership-owned accounts, and about 8.6M of that went to 809C9B8F0, which forwarded 2.4M within 13 minutes. Pass-through patterns, a conduit-like source, and a near-total retention of funds together make this a strong layering concern that needs escalation.",
+    "findings": [
+     {
+      "claim": "Two very large payments on 2 Sep 2022 from partnership account 8090B8070 (about 346.8M and 180.7M USD) make up almost all of the account's 527.5M USD inflow, while 8090B8070 itself received only about 18K USD in total, so it acts as a pass-through source for the funds.",
+      "payment_ids": [
+       67236,
+       66778
+      ]
+     },
+     {
+      "claim": "Of the roughly 527.5M USD received, only about 9.5M USD was sent on within the period, so most of the money was retained in the account, which is unusual for a sole proprietorship that is not a financial intermediary.",
+      "payment_ids": [
+       67236,
+       66778,
+       168,
+       2569
+      ]
+     },
+     {
+      "claim": "On 1 Sep 2022 the account sent 6.5M and 2.9M USD to partnership account 809C9B8F0, which then forwarded 2.4M USD to 809C9B9E0 about 13 minutes later, showing rapid onward movement of large sums through layers of accounts.",
+      "payment_ids": [
+       168,
+       2569,
+       3306
+      ]
+     },
+     {
+      "claim": "Small inflows of about 2,326 USD from 80814CFA0 were each passed on to 809122420 about 5 to 28 hours later in an identical 2,414 CAD amount, a repeated pass-through of similar amounts across 5 pairs.",
+      "payment_ids": [
+       27730,
+       44828,
+       97610,
+       111948,
+       147503,
+       156306,
+       211592,
+       231105,
+       224527,
+       271675,
+       297660,
+       318930,
+       331016,
+       360647
+      ]
+     },
+     {
+      "claim": "Inflows of 6,915 USD from 80814CFA0 were passed on as 5,322 USD to 809134D20 in matching pairs within 31 to 77 hours, and 80814CFA0 sent 14 payments of the same 9,123.35 CAD amount to this account.",
+      "payment_ids": [
+       27690,
+       96465,
+       211651,
+       348513
+      ]
+     }
+    ],
+    "suspicious_payment_ids": [
+     66778,
+     67236,
+     168,
+     2569,
+     27690,
+     96465,
+     211651,
+     348513,
+     27730,
+     44828,
+     97610,
+     111948,
+     147503,
+     156306,
+     211592,
+     231105,
+     224527,
+     271675,
+     297660,
+     318930,
+     331016,
+     360647
+    ],
+    "innocent_explanation": "The account could be a legitimate sole proprietorship acting as a wholesale treasury or clearing agent that settles large amounts for a partnership and pays out smaller recurring bills to a few regular payees. That would be supported by the small recurring outflows to the same accounts and the fixed-amount payments from 80814CFA0. However, the evidence does not fit well: the source partnership is a near-empty conduit that sent 527M out in ten days, the large sums were not paid on, the outflows to partnership accounts happened within minutes or hours, and the payment history was not complete for the outflow on 1 Sep, which preceded the large inflows. Also, there is no visible business purpose for holding about 518M USD. These points make a legitimate explanation unlikely without the customer's documentation."
+   },
+   "steps": [
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "8090C7E20"
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "8090C7E20",
+      "direction": "received",
+      "min_usd": 5000
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "8090C7E20",
+      "direction": "sent",
+      "min_usd": 5000
+     }
+    },
+    {
+     "tool": "find_pass_through",
+     "input": {
+      "account_id": "8090C7E20"
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "8090C7E20"
+     }
+    },
+    {
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 67236
+     }
+    },
+    {
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 168
+     }
+    },
+    {
+     "tool": "find_loops",
+     "input": {
+      "account_id": "8090C7E20"
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "8090B8070"
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "809C9B8F0"
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "809C9B8F0",
+      "direction": "sent"
+     }
+    }
+   ],
+   "unproven": [],
+   "model_calls": 4,
+   "input_tokens": 23357,
+   "output_tokens": 3517,
+   "cost_usd": 0.0040942,
+   "seconds": 32.73405194282532
+  },
+  {
+   "alert_id": 31,
+   "model": "claude-haiku-5-5",
+   "report": {
+    "recommendation": "escalate",
+    "risk_score": 82,
+    "summary": "Account 80F034CC0 (a sole proprietorship) receives repeated identical transfers of 13,431 CHF from Partnership 80E628160 and 6,282.37 CHF from 80E7DED80, then sends out identical 22,388.91 CHF payments to Corporation 80FA595A0 about once a day. That corporation has 20 sibling accounts, and the sender's outflows exceed its inflows. The fixed amounts, the daily cadence and the fan-out structure match layering, so this should go to investigation.",
+    "findings": [
+     {
+      "claim": "The account receives the same 13,431 CHF amount from Partnership 80E628160 seven times between 1 and 9 Sep 2022, a fixed-amount pattern that does not look like ordinary trade income.",
+      "payment_ids": [
+       7094,
+       104354,
+       174198,
+       216204,
+       233082,
+       267988,
+       306601
+      ]
+     },
+     {
+      "claim": "The account sends the same 22,388.91 CHF (about $24,469) to Corporation 80FA595A0 ten times, roughly once per day from 1 to 10 Sep, which is larger than each single inflow.",
+      "payment_ids": [
+       9561,
+       63435,
+       113016,
+       136628,
+       180335,
+       197697,
+       247726,
+       294070,
+       330393,
+       365767
+      ]
+     },
+     {
+      "claim": "Corporation 80FA595A0 belongs to a group of 21 accounts, and it receives from only three accounts while the sender has no other accounts of its own, so the funds appear to be gathered into a corporate hub.",
+      "payment_ids": [
+       9561,
+       365767
+      ]
+     },
+     {
+      "claim": "Partnership 80E628160, the main source of funds, sent 121 payments totalling about $1.26M to 8 accounts in 10 days but received only 16, so it looks like a distribution hub rather than a trading business.",
+      "payment_ids": [
+       7094,
+       104354,
+       174198,
+       216204,
+       233082,
+       267988,
+       306601
+      ]
+     },
+     {
+      "claim": "Several incoming payments were passed on within 14 to 94 hours in similar amounts, for example 3,213.12 CHF in and 2,818.43 CHF out within 14 hours, which is a pass-through pattern.",
+      "payment_ids": [
+       307426,
+       335724,
+       7552,
+       78008,
+       174045,
+       336080,
+       103960,
+       173815
+      ]
+     },
+     {
+      "claim": "A round-trip loop runs through this account with tiny amounts converted across several currencies and back to the origin within about four days, which is consistent with layering.",
+      "payment_ids": [
+       134386,
+       135246,
+       168248,
+       173815,
+       182271,
+       192117,
+       226593,
+       229827,
+       245679,
+       251388,
+       275969
+      ]
+     },
+     {
+      "claim": "A second sender, 80E7DED80 (a partnership), sent 6,282.37 CHF twice to this account within 10 hours of each other, and its other transfers to this account are also repeated amounts.",
+      "payment_ids": [
+       106687,
+       307031
+      ]
+     }
+    ],
+    "suspicious_payment_ids": [
+     7094,
+     104354,
+     174198,
+     216204,
+     233082,
+     267988,
+     306601,
+     106687,
+     307031,
+     9561,
+     63435,
+     113016,
+     136628,
+     180335,
+     197697,
+     247726,
+     294070,
+     330393,
+     365767,
+     307426,
+     335724
+    ],
+    "innocent_explanation": "The account could be a legitimate small business with a fixed-price contract, such as a supplier paid a fixed monthly-style fee or a loan repayment, and the fixed amounts could be contract terms. That does not fit well here: the amounts repeat almost daily rather than monthly, the outflow of about $245k to one corporation is far larger than the inflow of about $133k from the senders, the corporation is part of a 21-account group, and the funds are passed on within hours. The tiny loop transfers are not explained by any ordinary trade. The evidence was not checked against invoices or the customer's business records, so the bank should verify the contracts before acting."
+   },
+   "steps": [
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "80F034CC0"
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80F034CC0",
+      "direction": "received",
+      "min_usd": 5000
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80F034CC0",
+      "direction": "sent",
+      "min_usd": 5000
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "80F034CC0"
+     }
+    },
+    {
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 9561
+     }
+    },
+    {
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 7094
+     }
+    },
+    {
+     "tool": "find_pass_through",
+     "input": {
+      "account_id": "80F034CC0"
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "80FA595A0"
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "80E628160"
+     }
+    },
+    {
+     "tool": "find_loops",
+     "input": {
+      "account_id": "80F034CC0"
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "80FA595A0"
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "80E628160"
+     }
+    },
+    {
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 365767
+     }
+    }
+   ],
+   "unproven": [],
+   "model_calls": 4,
+   "input_tokens": 25517,
+   "output_tokens": 3108,
+   "cost_usd": 0.0041057,
+   "seconds": 33.959940910339355
+  },
+  {
+   "alert_id": 33,
+   "model": "claude-haiku-5-5",
+   "report": {
+    "recommendation": "escalate",
+    "risk_score": 72,
+    "summary": "Account 803616DD0 (a partnership at China Bank #30) sent $56,405 in five payments and received only $13,405, so it is paying out more than it takes in. Its two largest outflows, $17,276 each, went to partnership account 810732050, which received money from several accounts and never paid any out, and the two transfers were for the identical amount of 115,705.71 Yuan. Its other outflow went to 80BC5E4F0, a hub that took in $1.84M and sent $296K onward within 16 minutes on 1 Sep.",
+    "findings": [
+     {
+      "claim": "Account 803616DD0 sent $56,405 to two partnerships but received only $13,405, so the outflows cannot be explained by its own incoming money.",
+      "payment_ids": [
+       56344,
+       106245,
+       106856,
+       346443,
+       347192
+      ]
+     },
+     {
+      "claim": "Two transfers of exactly 115,705.71 Yuan ($17,275.70 each) were sent from 803616DD0 to 810732050, one on 2 Sep and one on 9 Sep, and a second repeated amount of 41,376.59 Yuan was also sent twice to the same account.",
+      "payment_ids": [
+       106856,
+       346443,
+       106245,
+       347192
+      ]
+     },
+     {
+      "claim": "Account 810732050 received $47,080 from several accounts, including 803616DD0, and has no recorded outgoing payments, so the money collects there and does not move on.",
+      "payment_ids": [
+       106856,
+       346443,
+       106245,
+       347192
+      ]
+     },
+     {
+      "claim": "Account 80BC5E4F0, which received a payment from 803616DD0 on 2 Sep, received $1.84M from 80391D9C0 and sent $296K out in three payments within 16 minutes on 1 Sep, a burst pattern that is typical of pass-through activity.",
+      "payment_ids": [
+       56344,
+       12865,
+       13320,
+       13351
+      ]
+     },
+     {
+      "claim": "The money coming into 803616DD0 is mostly small, regular payments from sole proprietorship 80358F8C0 (about $273 and $1,292 each), which looks more like ordinary customer income than laundering.",
+      "payment_ids": [
+       43777,
+       44250,
+       77215,
+       77964,
+       158197,
+       158526,
+       190443,
+       190602,
+       258016,
+       258143,
+       296628,
+       296706,
+       348705,
+       349311
+      ]
+     },
+     {
+      "claim": "Account 803616DD0 has no pass-through pairs and no loops, so the large outflows did not come back in as matching amounts.",
+      "payment_ids": []
+     }
+    ],
+    "suspicious_payment_ids": [
+     56344,
+     106245,
+     106856,
+     346443,
+     347192
+    ],
+    "innocent_explanation": "The account could be a legitimate partnership that receives regular small customer payments and pays a supplier in fixed monthly-style amounts, with 810732050 being a real supplier that simply collects money. This fits the repeated identical amounts and the regular small inflows, but it does not explain why 810732050 never pays anything out, why the outflows exceed inflows by about $43K, or why a counterparty hub moved $296K in minutes. The evidence is not yet enough to confirm laundering, so the alert should go to a human reviewer to check the invoices and the ownership link between the partnerships."
+   },
+   "steps": [
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "803616DD0"
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "803616DD0",
+      "direction": "sent",
+      "min_usd": 5000
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "803616DD0",
+      "direction": "received"
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "803616DD0"
+     }
+    },
+    {
+     "tool": "find_pass_through",
+     "input": {
+      "account_id": "803616DD0"
+     }
+    },
+    {
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 106856
+     }
+    },
+    {
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 56344
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "80358F8C0"
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "810732050"
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "80BC5E4F0"
+     }
+    },
+    {
+     "tool": "find_loops",
+     "input": {
+      "account_id": "803616DD0"
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "8031126F0"
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "80CC0D790"
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80BC5E4F0",
+      "direction": "sent"
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "810732050",
+      "direction": "sent"
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "80BC5E4F0"
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "810732050"
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "80D9AD0C0"
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "80391D9C0"
+     }
+    }
+   ],
+   "unproven": [
+    {
+     "claim": "Account 803616DD0 has no pass-through pairs and no loops, so the large outflows did not come back in as matching amounts.",
+     "payment_ids": []
+    }
+   ],
+   "model_calls": 6,
+   "input_tokens": 39732,
+   "output_tokens": 3930,
+   "cost_usd": 0.005938200000000001,
+   "seconds": 34.673094511032104
+  },
+  {
+   "alert_id": 34,
+   "model": "claude-haiku-5-5",
+   "report": {
+    "recommendation": "escalate",
+    "risk_score": 88,
+    "summary": "Account 800EE6B70 received two identical $16,226.08 transfers from Corporation #1863 (800EBA640) and sent out about $165,568 in 43 payments, with 10 outgoing payments above $5,000 within roughly 4 days of receipt, mostly to different accounts in several currencies. Three of those outflows (about $12.6k to $14.5k each) were forwarded within 1 to 2 days to one common account, 80098A3D0, which looks like layering and collection. Total outflows exceed total inflows by about $90k, so the account is not just a holding account.",
+    "findings": [
+     {
+      "claim": "The account received two identical $16,226.08 transfers from 800EBA640 (Corporation #1863) on 2 and 9 Sep 2022.",
+      "payment_ids": [
+       59754,
+       306056
+      ]
+     },
+     {
+      "claim": "The first $16,226 inflow was passed on within about 70 hours as a $15,480.81 payment to a different account, 80093B290.",
+      "payment_ids": [
+       59754,
+       145417
+      ]
+     },
+     {
+      "claim": "Within about 4 days of receipt, the account sent 10 payments above $5,000 totalling roughly $120k to 10 different accounts, in USD, Euro and Yuan, with amounts close to the inflows.",
+      "payment_ids": [
+       56230,
+       145417,
+       148653,
+       169283,
+       173845,
+       195809,
+       201954,
+       204354,
+       205408,
+       215956
+      ]
+     },
+     {
+      "claim": "Three of the outgoing payments ($12.6k, $14.5k and $15.5k equivalents) were forwarded on 7 Sep 2022 to the same account 80098A3D0, consistent with funds being collected from several accounts.",
+      "payment_ids": [
+       145417,
+       169283,
+       173845,
+       226426,
+       235055,
+       237986
+      ]
+     },
+     {
+      "claim": "The account sent about $165.6k but received only about $74.8k, so the outflows cannot be explained by its incoming payments alone.",
+      "payment_ids": [
+       59754,
+       306056,
+       56230,
+       145417,
+       148653,
+       169283,
+       173845,
+       195809,
+       201954,
+       204354,
+       205408,
+       215956
+      ]
+     },
+     {
+      "claim": "A second inflow of $4,925.09 from 800EBA640 was sent on about 83 hours later as a 3,606.30 Euro payment to 802288860.",
+      "payment_ids": [
+       60006,
+       166001
+      ]
+     },
+     {
+      "claim": "Small recurring payments of $669.51 and $809.66 arrived from 800815560 and were forwarded in matching amounts of $724.66 to 805BAD5A0, several times over about a week, which is a repeated pass-through pattern.",
+      "payment_ids": [
+       35306,
+       61790,
+       36039,
+       160975,
+       178740,
+       217222,
+       178760,
+       224395,
+       190264,
+       292026,
+       190465,
+       317858
+      ]
+     },
+     {
+      "claim": "No circular flow of money was found through this account.",
+      "payment_ids": []
+     }
+    ],
+    "suspicious_payment_ids": [
+     59754,
+     306056,
+     145417,
+     169283,
+     173845,
+     226426,
+     235055,
+     237986,
+     60006,
+     166001,
+     56230,
+     148653,
+     195809,
+     201954,
+     204354,
+     205408,
+     215956
+    ],
+    "innocent_explanation": "The account could be an operating account for a partnership that pays suppliers in several currencies, and the two equal $16,226 receipts could be a fixed contract instalment. That explanation fits poorly: the outflows are far larger than the inflows, the money leaves within days in near-identical amounts to many unrelated accounts, and several of those outflows converge on one account. Those patterns match layering. The owner's other accounts are not visible, so the source of the extra funds and the purpose of the payments still need checking with the customer and the other banks."
+   },
+   "steps": [
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "800EE6B70"
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "800EE6B70",
+      "direction": "received",
+      "min_usd": 5000
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "800EE6B70",
+      "direction": "sent",
+      "min_usd": 5000
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "800EE6B70"
+     }
+    },
+    {
+     "tool": "find_pass_through",
+     "input": {
+      "account_id": "800EE6B70"
+     }
+    },
+    {
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 59754
+     }
+    },
+    {
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 306056
+     }
+    },
+    {
+     "tool": "find_loops",
+     "input": {
+      "account_id": "800EE6B70"
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "800EBA640"
+     }
+    }
+   ],
+   "unproven": [
+    {
+     "claim": "No circular flow of money was found through this account.",
+     "payment_ids": []
+    }
+   ],
+   "model_calls": 3,
+   "input_tokens": 17863,
+   "output_tokens": 2813,
+   "cost_usd": 0.0031928,
+   "seconds": 26.656834840774536
+  },
+  {
+   "alert_id": 35,
+   "model": "claude-haiku-5-5",
+   "report": {
+    "recommendation": "escalate",
+    "risk_score": 82,
+    "summary": "Account 801D365B0 (Corporation #39364) received four large Euro transfers totalling about $2.45M from partnership account 801A72B10 within roughly six minutes on 2 Sep 2022, yet that partnership had received only about $46k in total before sending it. Almost none of the money has left since: outgoing payments total about $51k, all small, and the largest is $3,308. The funding pattern, the fan-in of identical small payments and the sibling accounts point to a layering and collection funnel rather than normal trade.",
+    "findings": [
+     {
+      "claim": "Four Euro payments totalling about $2.45M moved from 801A72B10 to 801D365B0 within about seven minutes on 2 Sep 2022, including one of $1.36M.",
+      "payment_ids": [
+       89143,
+       89189,
+       89371,
+       89457
+      ]
+     },
+     {
+      "claim": "801A72B10 received only about $46k in total across its whole history, and its only large outflows were the four transfers to 801D365B0, so the $2.45M it sent far exceeds what it received.",
+      "payment_ids": [
+       89143,
+       89189,
+       89371,
+       89457,
+       23299,
+       85258,
+       165281,
+       195029,
+       237230,
+       265346,
+       307590
+      ]
+     },
+     {
+      "claim": "801A72B10 is funded by seven identical payments of 5,047.04 Euro ($5,914) from 8018484F0, which belongs to a sole proprietor with about 20 other accounts under the same owner.",
+      "payment_ids": [
+       23299,
+       85258,
+       165281,
+       195029,
+       237230,
+       265346,
+       307590
+      ]
+     },
+     {
+      "claim": "801D365B0 has paid out only about $51k since receiving $2.45M; its outflows are small recurring payments to three accounts, not the large amounts it received.",
+      "payment_ids": [
+       351723,
+       304861,
+       282285,
+       3307,
+       351541,
+       317561,
+       280648,
+       245838,
+       197464,
+       174902,
+       28185
+      ]
+     },
+     {
+      "claim": "801D365B0 receives 20 small payments of 372.39 Euro ($436) from account 800230520, which pays 16 different accounts, and forwards 335.99 Euro ($394) to 8093B8DC0 about 60 to 88 hours later each time, a steady pass-through pattern.",
+      "payment_ids": [
+       8960,
+       61785,
+       111414,
+       134281,
+       180615,
+       200431,
+       28185,
+       174902,
+       197464,
+       245838,
+       280648,
+       317561
+      ]
+     }
+    ],
+    "suspicious_payment_ids": [
+     89143,
+     89189,
+     89371,
+     89457,
+     23299,
+     85258,
+     165281,
+     195029,
+     237230,
+     265346,
+     307590
+    ],
+    "innocent_explanation": "The account could be a corporate holding or settlement account that received a one-off large transfer from a related partnership and pays small regular operating costs, with the funds parked for a legitimate purpose. The evidence does not fit this well: the $2.45M came from a partnership that had almost no income of its own, the transfers arrived in minutes, the sending side is funded by repeated identical amounts from a multi-account owner, and the large sum has not been used or explained. The innocent reading would need documentation of the partnership's business and the purpose of the transfer, which the tools do not show."
+   },
+   "steps": [
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "801D365B0"
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "801D365B0",
+      "direction": "received",
+      "min_usd": 5000
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "801D365B0",
+      "direction": "sent",
+      "min_usd": 5000
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "801D365B0"
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "801A72B10"
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "801A72B10",
+      "direction": "sent",
+      "min_usd": 5000
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "801A72B10",
+      "direction": "received",
+      "min_usd": 5000
+     }
+    },
+    {
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 89371
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "8018484F0"
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "801A72B10"
+     }
+    },
+    {
+     "tool": "find_pass_through",
+     "input": {
+      "account_id": "801D365B0"
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "801D365B0",
+      "direction": "sent"
+     }
+    }
+   ],
+   "unproven": [
+    {
+     "claim": "801D365B0 has paid out only about $51k since receiving $2.45M; its outflows are small recurring payments to three accounts, not the large amounts it received.",
+     "payment_ids": [
+      351723,
+      304861,
+      282285,
+      3307,
+      351541,
+      317561,
+      280648,
+      245838,
+      197464,
+      174902,
+      28185
+     ]
+    }
+   ],
+   "model_calls": 4,
+   "input_tokens": 24248,
+   "output_tokens": 3473,
+   "cost_usd": 0.004161300000000001,
+   "seconds": 30.432596921920776
+  },
+  {
+   "alert_id": 39,
+   "model": "claude-haiku-5-5",
+   "report": {
+    "recommendation": "escalate",
+    "risk_score": 88,
+    "summary": "Account 80622EA90 receives repeated ~2.2M USD inflows from partnership account 806175B10 and within about 13 to 34 hours forwards 24k to 153k USD chunks to a small set of counterparties, most often 806FC5AB0, which receives 40 payments and never sends any back. The pattern of matched in-and-out amounts, fast forwarding, and a sink account is consistent with layering. Escalation is recommended to establish the source and purpose of the funds.",
+    "findings": [
+     {
+      "claim": "Account 80622EA90 receives seven 2.04M RUB (about 26k USD) payments from 806175B10, and each is followed within 13 to 34 hours by an outflow of about 1.89M RUB (about 24k USD) to 806FC5AB0 or another account, so the money passes straight through.",
+      "payment_ids": [
+       18011,
+       42615,
+       100298,
+       120823,
+       147395,
+       193644,
+       182456,
+       234314,
+       253115,
+       275600,
+       266249,
+       326185,
+       309177,
+       355512
+      ]
+     },
+     {
+      "claim": "Account 80622EA90 receives seven 171.6M RUB (about 2.21M USD) payments from 806175B10 over 1 to 9 Sep 2022, and the account's outgoing payments total only about 1.06M USD against about 15.6M USD received, so most of the inflow is not visible leaving the account.",
+      "payment_ids": [
+       17977,
+       99294,
+       147214,
+       182602,
+       252976,
+       266569,
+       309306
+      ]
+     },
+     {
+      "claim": "Counterparty 806FC5AB0 received 40 payments from 80622EA90 over 10 days, in repeated identical amounts, and it sends nothing out, so it acts as a collection sink.",
+      "payment_ids": [
+       15768,
+       99214,
+       99843,
+       100264,
+       120823,
+       120943,
+       120980,
+       134039,
+       134062,
+       134189,
+       144271,
+       144363,
+       144635,
+       193644,
+       193879,
+       234314,
+       234681,
+       275600,
+       275650,
+       325754,
+       326185,
+       355448,
+       355512
+      ]
+     },
+     {
+      "claim": "Outgoing payments from 80622EA90 repeat the same few amounts to the same counterparties (for example 1,894,051.41 RUB to 806FC5AB0 and 765,387.89 RUB to 806DEA470), which is the pattern of scripted transfers rather than varied trade payments.",
+      "payment_ids": [
+       15768,
+       120823,
+       193644,
+       234314,
+       275600,
+       326185,
+       355512,
+       36942,
+       166881,
+       214174,
+       254296,
+       275153,
+       339499
+      ]
+     },
+     {
+      "claim": "The sender 806175B10 is a partnership in Australia Bank #0 that sent about 24.0M USD in one week, almost all of it in the same 2.2M and 26k USD sizes that 80622EA90 forwards, and it received only about 15k USD itself, so it acts as a source of funds rather than a trading business.",
+      "payment_ids": [
+       17977,
+       18011,
+       99294,
+       100298,
+       147214,
+       147395,
+       182456,
+       182602,
+       252976,
+       253115,
+       266249,
+       266569,
+       309177,
+       309306
+      ]
+     },
+     {
+      "claim": "No circular flow was found: find_loops returned no loops involving 80622EA90, and the largest-amount follow-ups do not return the money to its sender.",
+      "payment_ids": []
+     }
+    ],
+    "suspicious_payment_ids": [
+     17977,
+     99294,
+     147214,
+     182602,
+     252976,
+     266569,
+     309306,
+     18011,
+     100298,
+     147395,
+     182456,
+     253115,
+     266249,
+     309177,
+     15768,
+     42615,
+     120823,
+     193644,
+     234314,
+     275600,
+     326185,
+     355512,
+     99214,
+     144363,
+     134062,
+     144271,
+     144635
+    ],
+    "innocent_explanation": "The account could be a Russian sole proprietorship that receives large settlement payments from an Australian partnership and pays its own suppliers in regular amounts. This is weakly supported: the inflows and outflows are matched in size and timing, the outflows go to a sink that never pays anyone back, the counterparties are small and new, and about 14.5M USD received is not visibly paid out. A genuine supplier pattern would normally show varied amounts and a return flow, so the innocent explanation does not fit the evidence well."
+   },
+   "steps": [
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "80622EA90"
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80622EA90",
+      "direction": "received",
+      "min_usd": 5000
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80622EA90",
+      "direction": "sent",
+      "min_usd": 5000
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "80622EA90"
+     }
+    },
+    {
+     "tool": "find_pass_through",
+     "input": {
+      "account_id": "80622EA90"
+     }
+    },
+    {
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 17977
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "806175B10"
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "806FC5AB0"
+     }
+    },
+    {
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 18011
+     }
+    },
+    {
+     "tool": "find_loops",
+     "input": {
+      "account_id": "80622EA90"
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "806FC5AB0",
+      "direction": "sent"
+     }
+    }
+   ],
+   "unproven": [
+    {
+     "claim": "No circular flow was found: find_loops returned no loops involving 80622EA90, and the largest-amount follow-ups do not return the money to its sender.",
+     "payment_ids": []
+    }
+   ],
+   "model_calls": 4,
+   "input_tokens": 34907,
+   "output_tokens": 3438,
+   "cost_usd": 0.005209700000000001,
+   "seconds": 28.406656980514526
+  },
+  {
+   "alert_id": 41,
+   "model": "claude-haiku-5-5",
+   "report": {
+    "recommendation": "escalate",
+    "risk_score": 85,
+    "summary": "Account 808839F70 received a single $488.3M payment on 5 Sep 2022 from account 80BC2A1D0, a Plandor Trust Bank account that had only received about $15k in its whole history, and within three days it paid out about $28.2M to one Canadian account and ten smaller payments in six currencies to ten different accounts. The rapid fan-out of a huge inflow from a near-dormant source is a classic layering pattern, and the partner account that took $28.2M collects from many accounts and pays out almost nothing. Escalate for a full review.",
+    "findings": [
+     {
+      "claim": "A single payment of about $488.3M arrived on 5 Sep 2022 from account 80BC2A1D0, which had received only one $14,965 payment in its own history, so the source of the funds is unexplained.",
+      "payment_ids": [
+       149582,
+       36807
+      ]
+     },
+     {
+      "claim": "Account 808839F70 sent $28.2M to account 8099FC090 at Canada Bank #25 within about three hours of ... (no, see next finding) on 8 Sep 2022, which is about 58% of the source-to-recipient chain's value passed on within three days of arrival.",
+      "payment_ids": [
+       149582,
+       273497
+      ]
+     },
+     {
+      "claim": "Between 8 and 10 Sep 2022, account 808839F70 sent ten payments of $11k to $20k each, in six different currencies, to ten different accounts, a fan-out pattern that matches splitting funds across many accounts.",
+      "payment_ids": [
+       272797,
+       279612,
+       283829,
+       313715,
+       325147,
+       331736,
+       343555,
+       359468,
+       361639,
+       273497
+      ]
+     },
+     {
+      "claim": "Account 8099FC090 received 31 payments from only two other accounts and sent out just one payment of $36,749, so it acts as a collection point rather than an ordinary operating account.",
+      "payment_ids": [
+       273497
+      ]
+     },
+     {
+      "claim": "Incoming $16,707 on 7 Sep was passed on as $19,552 about 25 hours later, a similar-sized pass-through, though this on its own is a weak signal.",
+      "payment_ids": [
+       231028,
+       272797
+      ]
+     },
+     {
+      "claim": "The account's sent total ($28.4M) is far below its received total ($488.3M), so most of the inflow is not visible as outflow in the account's history, which needs explaining.",
+      "payment_ids": [
+       149582,
+       273497
+      ]
+     }
+    ],
+    "suspicious_payment_ids": [
+     149582,
+     231028,
+     273497,
+     272797,
+     279612,
+     283829,
+     313715,
+     325147,
+     331736,
+     343555,
+     359468,
+     361639
+    ],
+    "innocent_explanation": "The account belongs to a partnership with four other UK accounts, and it could be a treasury or settlement account that receives a large one-off transfer and distributes it to suppliers and affiliates. That would fit the varied currencies and the many payees. However, a legitimate counterparty would not normally send $488M from an account whose history shows only about $15k of activity, the funds leave the account within days in many directions, and the payee account holds a large pool of incoming payments with almost no outflow. The evidence does not fit the innocent explanation well, so the case should be escalated and the source of the $488M verified before the alert is closed."
+   },
+   "steps": [
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "808839F70"
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "808839F70",
+      "direction": "received",
+      "min_usd": 5000
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "808839F70",
+      "direction": "sent",
+      "min_usd": 5000
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "808839F70"
+     }
+    },
+    {
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 149582
+     }
+    },
+    {
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 273497
+     }
+    },
+    {
+     "tool": "find_pass_through",
+     "input": {
+      "account_id": "808839F70"
+     }
+    },
+    {
+     "tool": "find_loops",
+     "input": {
+      "account_id": "808839F70"
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "80BC2A1D0"
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80BC2A1D0",
+      "direction": "sent"
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80BC2A1D0",
+      "direction": "received"
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "8099FC090"
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "8083491B0"
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "808C0E7A0"
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "808CB69F0"
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "812070E20"
+     }
+    }
+   ],
+   "unproven": [],
+   "model_calls": 4,
+   "input_tokens": 26266,
+   "output_tokens": 3815,
+   "cost_usd": 0.0045341,
+   "seconds": 28.4444637298584
+  },
+  {
+   "alert_id": 44,
+   "model": "claude-haiku-5-5",
+   "report": {
+    "recommendation": "escalate",
+    "risk_score": 88,
+    "summary": "Account 8089374F0 sent $112.35M to account 80B450360 in 8 payments, in two bursts on 2 Sep and 9 Sep 2022, with the same amounts repeated in each burst. It received only $3,989 in total, so almost none of the money that left it can be traced to any inflow. The receiving account 80B450360 almost never pays out ($1,226 total) and gets its funds from this account and from 807909820, which is itself fed by a single \u20ac2.2M transfer and then sends recurring small amounts on.",
+    "findings": [
+     {
+      "claim": "8089374F0 sent $112.35M in 8 payments to 80B450360 across two bursts, 2 Sep 01:16\u201301:25 and 9 Sep 20:34\u201320:45, and the amounts repeat exactly between the bursts.",
+      "payment_ids": [
+       54202,
+       54339,
+       54422,
+       54538,
+       342512,
+       342675,
+       342806,
+       342882
+      ]
+     },
+     {
+      "claim": "8089374F0 received only 18 small payments totalling $3,989 (largest $1,214.50), so its $112M outflow is not explained by any money it received.",
+      "payment_ids": [
+       30748,
+       31407,
+       65407,
+       66461,
+       102011,
+       102515,
+       152681,
+       152835,
+       215146,
+       215462,
+       259309,
+       259555,
+       278125,
+       278385,
+       303117,
+       303216,
+       321865,
+       322233
+      ]
+     },
+     {
+      "claim": "80B450360 received $112.57M, almost all from 8089374F0, and sent out only $1,226 in total, so it acts as a sink that holds the funds rather than spending them.",
+      "payment_ids": [
+       54202,
+       54339,
+       54422,
+       54538,
+       342512,
+       342675,
+       342806,
+       342882
+      ]
+     },
+     {
+      "claim": "807909820 received a single \u20ac2.2M (about $2.58M) transfer from 807909780 on 1 Sep and then sent recurring fixed amounts of $29,638.19 and $2,086.98 to 80B450360 over the following week, so the same destination also receives layered funds from a second source.",
+      "payment_ids": [
+       14591,
+       9356,
+       54660,
+       171495,
+       214198,
+       253283,
+       289969,
+       320265
+      ]
+     },
+     {
+      "claim": "The two accounts sending to 80B450360 belong to different owners and banks (Partnership #13168 at Bank of Laramie and Corporation #21154 at France Bank #656), and the destination belongs to Partnership #40707 at Hearthstone Savings Bank, so the money crosses several institutions.",
+      "payment_ids": [
+       54202,
+       14591,
+       9356
+      ]
+     }
+    ],
+    "suspicious_payment_ids": [
+     54202,
+     54339,
+     54422,
+     54538,
+     342512,
+     342675,
+     342806,
+     342882,
+     14591,
+     9356,
+     54660,
+     171495,
+     214198,
+     253283,
+     289969,
+     320265
+    ],
+    "innocent_explanation": "A legitimate treasury, settlement or intercompany transfer between related partnerships could produce large one-way movements, and the repeated payments might be scheduled settlements. This does not fit well: the sending account holds almost no funds of its own and has no other accounts, the $112M outflow has no matching inflow, the receiving account never spends, the amounts repeat exactly across two separate weeks, and the feeder chain uses different owners across several banks. No loops or pass-through pairs were found, so the evidence is one-directional concentration rather than circulation. A records check with both banks on the origin of the funds and the purpose of the transfers is needed before any conclusion."
+   },
+   "steps": [
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "8089374F0"
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "8089374F0",
+      "direction": "sent",
+      "min_usd": 5000
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "8089374F0"
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "80B450360"
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80B450360",
+      "direction": "sent",
+      "min_usd": 5000
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80B450360",
+      "direction": "received"
+     }
+    },
+    {
+     "tool": "find_pass_through",
+     "input": {
+      "account_id": "8089374F0"
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "807909820"
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "8089374F0",
+      "direction": "received"
+     }
+    },
+    {
+     "tool": "find_loops",
+     "input": {
+      "account_id": "8089374F0"
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "807909820",
+      "direction": "received"
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "807909820"
+     }
+    }
+   ],
+   "unproven": [],
+   "model_calls": 5,
+   "input_tokens": 31046,
+   "output_tokens": 2821,
+   "cost_usd": 0.0045151,
+   "seconds": 22.999550819396973
+  },
+  {
+   "alert_id": 45,
+   "model": "claude-haiku-5-5",
+   "report": {
+    "recommendation": "escalate",
+    "risk_score": 85,
+    "summary": "Account 80EA93ED0 received about $2.50M between 1 and 2 Sep 2022 from account 100428978, a sole proprietorship that fans out to 49 accounts and sent about $104M in ten days. It kept almost all of that money, sending out only one $25,434 payment, and its only other inflows and outflows sit inside a circular chain of similar-sized payments. This pattern fits layering through a holding account and needs review.",
+    "findings": [
+     {
+      "claim": "Account 80EA93ED0 received about $2.50M in three payments on 1 Sep 2022 from account 100428978, the largest a single $1,999,404 transfer.",
+      "payment_ids": [
+       34032,
+       34121,
+       34324
+      ]
+     },
+     {
+      "claim": "Account 100428978 is a sole proprietorship that sends to 49 different accounts, with 597 outgoing payments and about $104.6M sent in ten days, and it receives from none, which is a fan-out pattern.",
+      "payment_ids": [
+       10731,
+       93630,
+       94343,
+       304577,
+       304838
+      ]
+     },
+     {
+      "claim": "After receiving about $2.54M, account 80EA93ED0 sent out only one payment of $25,434 in the period, so it held almost all of the funds rather than passing them on in similar amounts.",
+      "payment_ids": [
+       34032,
+       34121,
+       34324,
+       120459,
+       126450
+      ]
+     },
+     {
+      "claim": "Money leaves 80EA93ED0 in a loop: a $25,434 payment on 4 Sep went to 8079EC940, which moved it through 80F93F560 and 80DED0520, and that chain traces back through 80A451570, 80D179410, 80A976860, 80BAEB330, 806D399E0 and 80BE74FC0 to 80EA93ED0, with each hop in similar amounts of about $19k to $25k.",
+      "payment_ids": [
+       9495,
+       12645,
+       36914,
+       37581,
+       52269,
+       117351,
+       120459,
+       126450,
+       134347,
+       137254
+      ]
+     },
+     {
+      "claim": "Account 80EA93ED0 also takes small fixed-amount payments (about $1,287) from 80E86C500 and forwards near-identical amounts to 80F482F20 within hours to days, 10 times in a row, a repeated pattern that is unlike ordinary shop payments.",
+      "payment_ids": [
+       21251,
+       79192,
+       122780,
+       129707,
+       143129,
+       192256,
+       225650,
+       265300,
+       305016,
+       85368,
+       86155,
+       180083,
+       180186,
+       211244,
+       211599,
+       248589,
+       292236,
+       306932
+      ]
+     }
+    ],
+    "suspicious_payment_ids": [
+     34032,
+     34121,
+     34324,
+     120459,
+     126450,
+     134347,
+     137254
+    ],
+    "innocent_explanation": "The account could be a legitimate treasury or holding account for a related business that receives transfers from a large group parent, and the loop and small repeated payments could be routine supplier or payroll flows. This fits poorly: the parent is a sole proprietorship fanning out to 49 accounts in ten days, the account keeps about 98% of the inflow, the loop returns funds to the origin in similar amounts within days, and the small payments repeat identical amounts. Some of the evidence could still be explained by the bank's own records, and the transaction history for account 100428978 is incomplete, so a human should confirm the source of the $2.5M and the purpose of the loop."
+   },
+   "steps": [
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "80EA93ED0"
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80EA93ED0",
+      "direction": "received",
+      "min_usd": 5000
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80EA93ED0",
+      "direction": "sent",
+      "min_usd": 5000
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "80EA93ED0"
+     }
+    },
+    {
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 34032
+     }
+    },
+    {
+     "tool": "find_pass_through",
+     "input": {
+      "account_id": "80EA93ED0"
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "100428978"
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "100428978",
+      "direction": "sent",
+      "min_usd": 5000
+     }
+    },
+    {
+     "tool": "find_loops",
+     "input": {
+      "account_id": "80EA93ED0"
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "80F482F20"
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "80E86C500"
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "80F435EC0"
+     }
+    }
+   ],
+   "unproven": [],
+   "model_calls": 4,
+   "input_tokens": 28903,
+   "output_tokens": 3169,
+   "cost_usd": 0.0044748,
+   "seconds": 26.221341609954834
+  },
+  {
+   "alert_id": 47,
+   "model": "claude-haiku-5-5",
+   "report": {
+    "recommendation": "escalate",
+    "risk_score": 80,
+    "summary": "Account 80165E160 received about $75.7k in 21 payments but sent about $159.1k in 52 payments over 1 to 10 Sep 2022, so it paid out roughly $83k more than it took in. Several inbound sums were forwarded within 1 to 4 days in nearly the same amount, and the money came from a few sources and went to a few recipients with the same fixed amounts repeated. This pattern matches layering and should go to investigation.",
+    "findings": [
+     {
+      "claim": "Money moved through the account quickly in similar amounts: a $4,864.54 inflow on 2 Sep was forwarded as $5,143.19 about 73 hours later.",
+      "payment_ids": [
+       97420,
+       175331
+      ]
+     },
+     {
+      "claim": "A $1,801.81 inflow was forwarded as $1,883.42 about 28 hours later, and a second $1,801.81 inflow was forwarded as $1,883.42 about 90 hours later.",
+      "payment_ids": [
+       12482,
+       68467,
+       159093,
+       311187
+      ]
+     },
+     {
+      "claim": "Three large payments totalling about $37.4k arrived from account 8015E5730 within about 15 minutes on 2 Sep. That account received about $18.5M in total, including a single $9.96M receipt, yet it sent only about $95k, which suggests a funnel or pass-through role.",
+      "payment_ids": [
+       96858,
+       97337,
+       97420
+      ]
+     },
+     {
+      "claim": "The largest outflow, $41,580.19 on 2 Sep, went to Corporation #14032 in a single payment. The account received nothing back from that corporation's account and it appears only once.",
+      "payment_ids": [
+       85219
+      ]
+     },
+     {
+      "claim": "The account repeatedly sent the same fixed amounts ($5,143.19 and $6,759.82, $6,561.47 and $8,697.04) to the same few recipients within days, which is not typical of ordinary recurring supplier payments.",
+      "payment_ids": [
+       812,
+       85828,
+       175331,
+       212032,
+       254972,
+       272122,
+       312152,
+       67708,
+       310804,
+       94558,
+       95363,
+       333724,
+       333754
+      ]
+     },
+     {
+      "claim": "The main inbound source, account 8012DB8B0, sent $52.7k in 48 payments, yet its own history shows only a single $24 receipt, so the funds feeding these payments are not visible.",
+      "payment_ids": [
+       12482,
+       13368,
+       94695,
+       94909,
+       158806,
+       159093,
+       212662,
+       212946,
+       239811,
+       240512,
+       266540,
+       266712,
+       321733,
+       322596
+      ]
+     }
+    ],
+    "suspicious_payment_ids": [
+     97420,
+     175331,
+     12482,
+     68467,
+     159093,
+     311187,
+     96858,
+     97337,
+     85219,
+     5143,
+     812,
+     85828,
+     212032,
+     254972,
+     272122,
+     312152,
+     67708,
+     310804,
+     94558,
+     95363,
+     333724,
+     333754
+    ],
+    "innocent_explanation": "The account could belong to a real partnership that pays suppliers in fixed amounts and receives payments from a few customers. Repeated identical amounts and pass-through within days, a $9.96M receipt at a counterparty, and a source account with only $24 in history do not fit ordinary business patterns. The innocent explanation is weak, though the bank should confirm the invoices and the source of the funds before concluding."
+   },
+   "steps": [
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "80165E160"
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80165E160",
+      "direction": "received"
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80165E160",
+      "direction": "sent",
+      "min_usd": 5000
+     }
+    },
+    {
+     "tool": "find_pass_through",
+     "input": {
+      "account_id": "80165E160"
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "80165E160"
+     }
+    },
+    {
+     "tool": "find_loops",
+     "input": {
+      "account_id": "80165E160"
+     }
+    },
+    {
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 97337
+     }
+    },
+    {
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 85219
+     }
+    },
+    {
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 13368
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "8012DB8B0"
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "8015E5730"
+     }
+    }
+   ],
+   "unproven": [],
+   "model_calls": 4,
+   "input_tokens": 25648,
+   "output_tokens": 3481,
+   "cost_usd": 0.0043053,
+   "seconds": 23.92835307121277
+  },
+  {
+   "alert_id": 48,
+   "model": "claude-haiku-5-5",
+   "report": {
+    "recommendation": "escalate",
+    "risk_score": 90,
+    "summary": "Account 806E4B6F0 received only about $21.8K in total but sent about $9.28M out, including $1.10M and $3.50M transfers to corporation account 8075F0ED0 that were repeated on 2 and 9 Sep with identical amounts. Account 8075F0ED0 then fanned out about $2.7M in 40 payments of only four recurring amounts to account 810DC2C20, which has no visible onward payments. This pattern of large round-trip transfers, rapid layering in repeated amounts, and a sink account fits laundering and needs urgent review.",
+    "findings": [
+     {
+      "claim": "The account received just one payment above $5,000 (about $5.4K) but sent nine payments above $5,000 totalling about $9.28M, so its outflows are far larger than any visible income.",
+      "payment_ids": [
+       91439,
+       55256,
+       55679,
+       55807,
+       92815,
+       92850,
+       92878,
+       342022,
+       342076,
+       342125
+      ]
+     },
+     {
+      "claim": "Two large transfers of $1,095,773.76 and $3,495,471.71 and a $13,427.50 transfer went from 806E4B6F0 to 8075F0ED0 on 2 Sep 2022 and were sent again with identical amounts on 9 Sep 2022, a repeat that suggests a round trip or recycled funds.",
+      "payment_ids": [
+       55256,
+       55679,
+       55807,
+       342022,
+       342076,
+       342125
+      ]
+     },
+     {
+      "claim": "Corporation account 8075F0ED0 received about $9.2M from 806E4B6F0 and then sent about $2.7M onward in 40 payments to 810DC2C20, all in just four recurring amounts ($29,843.80, $65,591.88, $68,383.85, $107,924.33) across 2 to 10 Sep, so funds are being split and moved on quickly.",
+      "payment_ids": [
+       47170,
+       47200,
+       47437,
+       47553,
+       55102,
+       55103,
+       55455,
+       55885,
+       107190,
+       107267,
+       107328,
+       107329,
+       125796,
+       125797,
+       125902,
+       125963,
+       171659,
+       171757,
+       171792,
+       171937,
+       210214,
+       210387,
+       210745,
+       210878,
+       251780,
+       251972,
+       252185,
+       252480,
+       297098,
+       297230,
+       297466,
+       297869,
+       316731,
+       316892,
+       317025,
+       317160,
+       364097,
+       364145,
+       364260,
+       364334
+      ]
+     },
+     {
+      "claim": "Account 810DC2C20 received 48 payments totalling about $2.7M from 8075F0ED0 and has no recorded outgoing payments, so it acts as a sink, and about $6.5M that 8075F0ED0 received is not accounted for by its visible outflows.",
+      "payment_ids": [
+       364145,
+       297098,
+       210745,
+       251780,
+       55103
+      ]
+     },
+     {
+      "claim": "Account 806E4B6F0 sent $35,915.84, $32,461.73 and $6,293.95 to 80E66FB00 on 2 Sep 2022, and the $6,293.95 payment went out 0.6 hours after a $5,423.92 inflow from 800C96E20, a quick pass-through.",
+      "payment_ids": [
+       91439,
+       92815,
+       92850,
+       92878
+      ]
+     }
+    ],
+    "suspicious_payment_ids": [
+     55256,
+     55679,
+     55807,
+     342022,
+     342076,
+     342125,
+     92815,
+     92850,
+     92878,
+     47170,
+     47200,
+     47437,
+     47553,
+     55102,
+     55103,
+     55455,
+     55885,
+     107190,
+     107267,
+     107328,
+     107329,
+     125796,
+     125797,
+     125902,
+     125963,
+     171659,
+     171757,
+     171792,
+     171937,
+     210214,
+     210387,
+     210745,
+     210878,
+     251780,
+     251972,
+     252185,
+     252480,
+     297098,
+     297230,
+     297466,
+     297869,
+     316731,
+     316892,
+     317025,
+     317160,
+     364097,
+     364145,
+     364260,
+     364334
+    ],
+    "innocent_explanation": "A legitimate treasury or settlement arrangement between two corporate or partnership accounts could explain the transfers, with the same amounts recurring because of fixed supplier or loan payments. This does not fit well: the account has almost no income to fund $9.3M of outflows, the 'payments' are repeated in identical amounts with no business rationale, and the money moves on within hours to a sink account that has no outgoing payments. A legitimate explanation would need documents for the source of funds and the purpose of the recurring amounts."
+   },
+   "steps": [
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "806E4B6F0"
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "806E4B6F0",
+      "direction": "received",
+      "min_usd": 5000
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "806E4B6F0",
+      "direction": "sent",
+      "min_usd": 5000
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "806E4B6F0"
+     }
+    },
+    {
+     "tool": "find_pass_through",
+     "input": {
+      "account_id": "806E4B6F0"
+     }
+    },
+    {
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 55807
+     }
+    },
+    {
+     "tool": "find_loops",
+     "input": {
+      "account_id": "806E4B6F0"
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "8075F0ED0"
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "8075F0ED0",
+      "direction": "sent",
+      "min_usd": 5000
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "8075F0ED0",
+      "direction": "received"
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "810DC2C20"
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "810DC2C20"
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "80E66FB00"
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "8027D96F0"
+     }
+    }
+   ],
+   "unproven": [],
+   "model_calls": 5,
+   "input_tokens": 33326,
+   "output_tokens": 4047,
+   "cost_usd": 0.005356100000000001,
+   "seconds": 29.13879132270813
+  },
+  {
+   "alert_id": 50,
+   "model": "claude-haiku-5-5",
+   "report": {
+    "recommendation": "escalate",
+    "risk_score": 78,
+    "summary": "Account 8147D0180 received six large transfers totalling $191,803 from one collector account (80BF952C0) in two bursts on 2 and 9 Sep 2022, reusing the same three amounts both times, and sent only $14,817 onward (about 8%) to a single account 53 hours after the first inflow. The collector is fed by a much larger network, including a hub account (808D50710) that moved $2.77M in identical recurring amounts, so the funds look layered and held rather than used for ordinary business. The evidence is strong enough to escalate, though the account balance is not visible and the purpose of the partnership is unknown.",
+    "findings": [
+     {
+      "claim": "Account 8147D0180 received six payments totalling $191,803 from 80BF952C0 in two bursts (2 Sep and 9 Sep 2022), and each burst repeats the same three amounts ($18,833.87, $36,789.56, $40,278.09).",
+      "payment_ids": [
+       98247,
+       98372,
+       98605,
+       335404,
+       335720,
+       335761
+      ]
+     },
+     {
+      "claim": "Only $14,816.89 (about 8% of the inflow) left account 8147D0180, sent to 8147D01D0 on 5 Sep, about 53.6 hours after the first large inflow, so most of the money stayed in the account.",
+      "payment_ids": [
+       98247,
+       145203
+      ]
+     },
+     {
+      "claim": "The sender 80BF952C0 does nothing but collect small payments and forward them: it received 23 small payments (mostly $48.53 and $894.56 repeated every few hours) from 808D50710 and 2 other accounts, and its only outgoing payments were the six transfers to 8147D0180 totalling $191,803.",
+      "payment_ids": [
+       14354,
+       56829,
+       120854,
+       146990,
+       357762,
+       98247
+      ]
+     },
+     {
+      "claim": "The upstream hub 808D50710 received $2.77M from four accounts between 1 and 10 Sep, mostly in the same recurring amounts ($123,688.34, $111,401.46, $81,348.87, $26,745.52), while sending out only about $26K in small payments, which matches a layering or collection hub.",
+      "payment_ids": [
+       15482,
+       52857,
+       62001,
+       320471,
+       354788
+      ]
+     },
+     {
+      "claim": "No loop was found back to 8147D0180, and the single outflow did not travel further in the follow-up, so the destination of most of the $191,803 is not visible from the data provided.",
+      "payment_ids": [
+       145203,
+       98605
+      ]
+     }
+    ],
+    "suspicious_payment_ids": [
+     98247,
+     98372,
+     98605,
+     335404,
+     335720,
+     335761,
+     145203
+    ],
+    "innocent_explanation": "The account could belong to a real partnership that receives scheduled contract, rent or installment payments from a single customer and keeps the balance, and the repeated amounts could be fixed invoices. This fits the two identical bursts only weakly: it does not explain the collector pattern of many tiny payments funnelled into one account, the enormous upstream hub with the same recurring amounts, or the fact that almost all the money is held rather than spent on any visible business. The innocent explanation is possible but unconfirmed, so the case needs a KYC and business-purpose review."
+   },
+   "steps": [
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "8147D0180"
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "8147D0180",
+      "direction": "received",
+      "min_usd": 5000
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "8147D0180",
+      "direction": "sent",
+      "min_usd": 5000
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "80BF952C0"
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "8147D01D0"
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "8147D0180"
+     }
+    },
+    {
+     "tool": "find_pass_through",
+     "input": {
+      "account_id": "8147D0180"
+     }
+    },
+    {
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 145203
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80BF952C0",
+      "direction": "received"
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "80BF952C0"
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "8147D01D0"
+     }
+    },
+    {
+     "tool": "find_loops",
+     "input": {
+      "account_id": "8147D0180"
+     }
+    },
+    {
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 98605
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "808D50710"
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "808D50710"
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "808D50710",
+      "direction": "received",
+      "min_usd": 5000
+     }
+    }
+   ],
+   "unproven": [],
+   "model_calls": 6,
+   "input_tokens": 40358,
+   "output_tokens": 4257,
+   "cost_usd": 0.0061643,
+   "seconds": 31.72081160545349
+  },
+  {
+   "alert_id": 52,
+   "model": "claude-haiku-5-5",
+   "report": {
+    "recommendation": "escalate",
+    "risk_score": 88,
+    "summary": "Account 806B66F00 received only about $18.9k in total but sent about $8.79M, including seven identical 97,509,205.21 RUB transfers (about $1.25M each) to account 806F6C2E0 over 1 to 9 Sep 2022. The recipient is a sole proprietorship with 20 sibling accounts that received about $8.77M and made no outgoing payments above $5,000, so the money is collected rather than spent. This pattern fits layering or a collection account and should go to investigation.",
+    "findings": [
+     {
+      "claim": "Account 806B66F00 sent seven identical 97,509,205.21 RUB payments (about $1.25M each) to account 806F6C2E0 on seven different days between 1 and 9 Sep 2022.",
+      "payment_ids": [
+       40024,
+       94997,
+       177092,
+       205548,
+       256102,
+       265859,
+       314907
+      ]
+     },
+     {
+      "claim": "The outgoing volume is far larger than anything the account receives: about $8.79M sent against about $18.9k received in the whole history, so most of the outflow was not funded by visible inflows.",
+      "payment_ids": [
+       40024,
+       94997,
+       177092,
+       205548,
+       256102,
+       265859,
+       314907,
+       87479
+      ]
+     },
+     {
+      "claim": "The recipient 806F6C2E0 received about $8.77M from 806B66F00 and sent no payments above $5,000, so the funds stopped there rather than being spent or passed on in similar amounts.",
+      "payment_ids": [
+       40024,
+       94997,
+       177092,
+       205548,
+       256102,
+       265859,
+       314907
+      ]
+     },
+     {
+      "claim": "The only sizable inflow to 806B66F00 was 1,268,610.64 RUB (about $16.3k) from 801FE25A0 on 2 Sep, and a near-identical $16.3k EUR payment left to 80F2BFA30 about 68 hours later, which is a quick pass-through of a small amount.",
+      "payment_ids": [
+       87479,
+       161533
+      ]
+     },
+     {
+      "claim": "No circular flow was found: the loop search returned no loops involving 806B66F00.",
+      "payment_ids": []
+     }
+    ],
+    "suspicious_payment_ids": [
+     40024,
+     94997,
+     177092,
+     205548,
+     256102,
+     265859,
+     314907,
+     87479,
+     161533
+    ],
+    "innocent_explanation": "The account could be a legitimate corporate treasury or group-funding account that pays a related sole proprietorship in fixed monthly-like tranches, and the sibling accounts might be ordinary business entities. The evidence does not support this well: the transfers are identical in amount and occur almost daily, the recipient receives about $8.8M and never pays anyone above $5,000, and the sender's visible income is only about $18.9k, so the large outflows have no apparent source or business purpose. Confirming the underlying contract, invoices or group treasury arrangement would be needed to close this alert."
+   },
+   "steps": [
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "806B66F00"
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "806B66F00",
+      "direction": "received",
+      "min_usd": 5000
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "806B66F00",
+      "direction": "sent",
+      "min_usd": 5000
+     }
+    },
+    {
+     "tool": "find_pass_through",
+     "input": {
+      "account_id": "806B66F00"
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "806F6C2E0"
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "806B66F00"
+     }
+    },
+    {
+     "tool": "find_loops",
+     "input": {
+      "account_id": "806B66F00"
+     }
+    },
+    {
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 314907
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "806F6C2E0",
+      "direction": "sent",
+      "min_usd": 5000
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "806F6C2E0"
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "80F2BFA30"
+     }
+    }
+   ],
+   "unproven": [
+    {
+     "claim": "No circular flow was found: the loop search returned no loops involving 806B66F00.",
+     "payment_ids": []
+    }
+   ],
+   "model_calls": 4,
+   "input_tokens": 18178,
+   "output_tokens": 2595,
+   "cost_usd": 0.0031153,
+   "seconds": 19.37104845046997
+  },
+  {
+   "alert_id": 57,
+   "model": "claude-haiku-5-5",
+   "report": {
+    "recommendation": "escalate",
+    "risk_score": 85,
+    "summary": "Sole proprietorship 80179B5C0 received only about $4,258 in total but sent about $151,504 out between 1 and 9 Sep 2022, so most of its outflow has no visible source. Its largest flows go through 8067CF240, which collects 8 payments from this account totalling $51,697 and then pays out fixed $5,718.55 amounts on a near-daily schedule to 806B243F0, a partnership that received about $21M. This layered fan-in and fixed-amount fan-out pattern is a strong laundering signal.",
+    "findings": [
+     {
+      "claim": "Account 80179B5C0 sent about $151.5K but received only about $4.3K in total, so its large outflows are not explained by its recorded income.",
+      "payment_ids": [
+       211747,
+       212422,
+       32603,
+       56156,
+       67928,
+       100992,
+       322169,
+       331937
+      ]
+     },
+     {
+      "claim": "Money is repeatedly sent in the same large amounts to the same counterparties a week apart (25,724.80 to 81267AA50 on 2 Sep and 9 Sep; 18,599.15 to 8067CF240 on 2 Sep and 9 Sep).",
+      "payment_ids": [
+       56156,
+       322169,
+       100992,
+       331937
+      ]
+     },
+     {
+      "claim": "8067CF240 received eight payments from 80179B5C0 totalling $51,697 within about two days, using the same set of amounts twice, and then sent them on.",
+      "payment_ids": [
+       100714,
+       100826,
+       100992,
+       101444,
+       331437,
+       331937,
+       332402,
+       332471
+      ]
+     },
+     {
+      "claim": "8067CF240 forwards money quickly: a $1,158.33 receipt was passed on as $923.63 about 2 hours later.",
+      "payment_ids": [
+       100714,
+       105604
+      ]
+     },
+     {
+      "claim": "8067CF240 pays out identical $5,718.55 amounts to 806B243F0 seven times between 1 and 9 Sep, a fixed-schedule pattern that is typical of layering rather than trade.",
+      "payment_ids": [
+       17080,
+       104995,
+       173282,
+       206836,
+       222184,
+       277614,
+       320870
+      ]
+     },
+     {
+      "claim": "806B243F0 is a large collector that received about $21M from 24 payments, and it is the end of the chain shown here.",
+      "payment_ids": [
+       17080,
+       104995,
+       173282,
+       206836,
+       222184,
+       277614,
+       320870
+      ]
+     },
+     {
+      "claim": "80179B5C0 sent $32,869.56 to 80179B570, which returned only $4,041.21 to 80179B5C0 about 68 hours later, so the amounts do not match a simple return of funds.",
+      "payment_ids": [
+       67928,
+       212422
+      ]
+     }
+    ],
+    "suspicious_payment_ids": [
+     32603,
+     32839,
+     56156,
+     67928,
+     100714,
+     100826,
+     100992,
+     101444,
+     322169,
+     331437,
+     331937,
+     332402,
+     332471,
+     17080,
+     104995,
+     173282,
+     206836,
+     222184,
+     277614,
+     320870,
+     105604
+    ],
+    "innocent_explanation": "The account could be a sole proprietorship paying recurring suppliers or contractors in fixed amounts, and the repeated identical payments a week apart fit a standing contract. That explanation does not fit well: the account has no visible income to fund $151K of payments, the money is gathered from many payments into one counterparty and then forwarded on a fixed schedule to a partnership that received about $21M, and the return from 80179B570 does not match what was sent. Without invoices or contracts showing the supplier relationship and the source of funds, the innocent explanation is not supported."
+   },
+   "steps": [
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "80179B5C0"
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80179B5C0",
+      "direction": "sent",
+      "min_usd": 5000
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80179B5C0",
+      "direction": "received"
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "80179B5C0"
+     }
+    },
+    {
+     "tool": "find_pass_through",
+     "input": {
+      "account_id": "80179B5C0"
+     }
+    },
+    {
+     "tool": "find_loops",
+     "input": {
+      "account_id": "80179B5C0"
+     }
+    },
+    {
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 67928
+     }
+    },
+    {
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 32603
+     }
+    },
+    {
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 56156
+     }
+    },
+    {
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 100992
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "80179B570"
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "8067CF240"
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "81267AA50"
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "80A4E6470"
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80179B5C0",
+      "direction": "sent"
+     }
+    },
+    {
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 322169
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "8067CF240",
+      "direction": "sent",
+      "min_usd": 1000
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "806B243F0"
+     }
+    },
+    {
+     "tool": "find_pass_through",
+     "input": {
+      "account_id": "8067CF240"
+     }
+    }
+   ],
+   "unproven": [],
+   "model_calls": 6,
+   "input_tokens": 42861,
+   "output_tokens": 4853,
+   "cost_usd": 0.0067126,
+   "seconds": 35.57556343078613
+  },
+  {
+   "alert_id": 59,
+   "model": "claude-haiku-5-5",
+   "report": {
+    "recommendation": "escalate",
+    "risk_score": 82,
+    "summary": "Sole proprietorship 801D36000 received 20 euro payments in matched pairs from partnership 8008B9140, a hub that sent about $12.9M in 101 payments, and within hours forwarded seven large sums (about $220k) to two accounts, 813192410 and 807CFF450. Money in and out is nearly the same size and moves within hours, which is a pass-through pattern, and 807CFF450 belongs to a corporation with three other accounts that also looks like a layer. Recommend escalation to review the source of funds and the onward recipients.",
+    "findings": [
+     {
+      "claim": "801D36000 received 20 payments from partnership 8008B9140 between 1 and 10 Sep 2022, totalling about $163k, in repeated amounts of about $6,129 and $10,208.",
+      "payment_ids": [
+       16593,
+       16737,
+       100787,
+       100943,
+       122353,
+       122573,
+       137987,
+       138226,
+       151060,
+       151087,
+       212804,
+       212992,
+       247783,
+       248459,
+       262758,
+       262879,
+       310388,
+       310450,
+       355394,
+       355468
+      ]
+     },
+     {
+      "claim": "8008B9140 is a large hub that sent about $12.9M in 101 payments to four accounts, so the source of the inflows is a high-volume intermediary rather than an ordinary trading customer.",
+      "payment_ids": [
+       16593,
+       16737,
+       355468
+      ]
+     },
+     {
+      "claim": "Within hours of the 1 Sep inflows, 801D36000 sent three large euro payments (about $17.6k, $44.0k and $16.7k) to partnership 813192410, which sent nothing else in return except one $714 payment; the recipient is a near-dead-end that absorbed $78k in a single day.",
+      "payment_ids": [
+       28942,
+       29350,
+       29442
+      ]
+     },
+     {
+      "claim": "801D36000 sent $43k to $28k payments to corporation 807CFF450 on 2 Sep and again on 9 Sep, amounts that repeat exactly, and 807CFF450 is one of four accounts under a single corporate owner, which is consistent with layering.",
+      "payment_ids": [
+       99109,
+       99497,
+       347046,
+       347190
+      ]
+     },
+     {
+      "claim": "The outflows to 813192410 and 807CFF450 total about $220k, roughly matching the inflows from 8008B9140 in both size and timing, and no circular loop or immediate return to the sender was found.",
+      "payment_ids": [
+       28942,
+       29350,
+       29442,
+       99109,
+       99497,
+       347046,
+       347190
+      ]
+     }
+    ],
+    "suspicious_payment_ids": [
+     16593,
+     16737,
+     100787,
+     100943,
+     122353,
+     122573,
+     137987,
+     138226,
+     151060,
+     151087,
+     212804,
+     212992,
+     247783,
+     248459,
+     262758,
+     262879,
+     310388,
+     310450,
+     355394,
+     355468,
+     28942,
+     29350,
+     29442,
+     99109,
+     99497,
+     347046,
+     347190
+    ],
+    "innocent_explanation": "The account could be a genuine sole trader paid in regular instalments by a large trading partnership, then paying its own suppliers; the 20 small regular payments to 802CFB660 (not in the alert list) fit that kind of ordinary supplier relationship. This does not fully fit the evidence: the large outflows go to two new counterparties within hours of matching inflows, the recipients have little other activity, one recipient is a corporation with sibling accounts, and the inflow source is a very high-volume hub, so the ordinary explanation is weak. Escalation should confirm the invoices and the business relationship with 8008B9140, 813192410 and 807CFF450."
+   },
+   "steps": [
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "801D36000"
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "801D36000",
+      "direction": "received",
+      "min_usd": 5000
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "801D36000",
+      "direction": "sent",
+      "min_usd": 5000
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "801D36000"
+     }
+    },
+    {
+     "tool": "find_pass_through",
+     "input": {
+      "account_id": "801D36000"
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "8008B9140"
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "813192410"
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "807CFF450"
+     }
+    },
+    {
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 29350
+     }
+    },
+    {
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 99497
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "8008B9140"
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "802CFB660"
+     }
+    },
+    {
+     "tool": "find_loops",
+     "input": {
+      "account_id": "801D36000"
+     }
+    }
+   ],
+   "unproven": [],
+   "model_calls": 4,
+   "input_tokens": 23361,
+   "output_tokens": 3812,
+   "cost_usd": 0.0042421,
+   "seconds": 26.04920792579651
+  },
+  {
+   "alert_id": 60,
+   "model": "claude-haiku-5-5",
+   "report": {
+    "recommendation": "escalate",
+    "risk_score": 78,
+    "summary": "Account 80AC120A0 took in only about $11.8k over 1 to 9 Sep 2022 but sent out about $58.4k in four large payments of $6.4k to $16.6k in three currencies to four different one-day counterparties. Two of its small inflows were passed on within 53 to 73 hours in near-equal amounts, and the source account is itself a collector of large round-sum inflows, which is a classic layering pattern. The roughly $46k of outflow with no visible source needs urgent tracing.",
+    "findings": [
+     {
+      "claim": "Outflows of about $58.4k far exceed the roughly $11.8k received, leaving about $46k of outgoing money with no traced source in the account's complete history.",
+      "payment_ids": [
+       158935,
+       163906,
+       195109,
+       210697
+      ]
+     },
+     {
+      "claim": "The account forwards money it receives within a few days in nearly the same amount: a $1,424.73 inflow from 80D903480 was sent on as about $1,743 EUR after 73 hours, and another was sent on as about $1,574 GBP after 53 hours.",
+      "payment_ids": [
+       12286,
+       128258,
+       58199,
+       130227
+      ]
+     },
+     {
+      "claim": "The main inflow source, 80D903480 (Corporation #14985), receives large repeated round-sum payments, including $19,115.92 ten times from one sole proprietorship and a single $49,223.32 from another, but sends back only about $11.5k, all of it to 80AC120A0.",
+      "payment_ids": [
+       203291,
+       41873,
+       74152,
+       123764,
+       131107,
+       144449,
+       198816,
+       254407,
+       286878,
+       327434,
+       360027
+      ]
+     },
+     {
+      "claim": "The largest outflow, about $15.9k EUR, went to sole proprietorship 801E6B710, which then split almost the same amount into three equal payments of 11,616.06 EUR to one partnership (80B64C530) within about 2.5 days.",
+      "payment_ids": [
+       210697,
+       236738,
+       299866,
+       303669
+      ]
+     },
+     {
+      "claim": "The four outgoing payments go to four different new counterparties in three currencies within about 36 hours, with no repeat payees and no regular pattern, and no loops were found.",
+      "payment_ids": [
+       158935,
+       163906,
+       195109,
+       210697
+      ]
+     }
+    ],
+    "suspicious_payment_ids": [
+     158935,
+     163906,
+     195109,
+     210697,
+     12286,
+     58199,
+     128258,
+     130227
+    ],
+    "innocent_explanation": "The account could be a genuine trading company that received customer receipts from 80D903480 and paid suppliers in several currencies. That would fit the small recurring inflows and the forwarding of similar amounts. The evidence does not fit well: the outflows are far larger than the inflows with no traced source, the payees are one-off new accounts rather than recurring suppliers, the relayed amounts are nearly identical, and the upstream account is a collector of large round-sum inflows. Source-of-funds documents for the roughly $46k gap and the upstream account's invoices should be requested before clearing the alert."
+   },
+   "steps": [
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "80AC120A0"
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80AC120A0",
+      "direction": "sent",
+      "min_usd": 5000
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80AC120A0",
+      "direction": "received"
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "80AC120A0"
+     }
+    },
+    {
+     "tool": "find_pass_through",
+     "input": {
+      "account_id": "80AC120A0"
+     }
+    },
+    {
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "80D903480"
+     }
+    },
+    {
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 163906
+     }
+    },
+    {
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 210697
+     }
+    },
+    {
+     "tool": "find_loops",
+     "input": {
+      "account_id": "80AC120A0"
+     }
+    },
+    {
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80D903480",
+      "direction": "received",
+      "min_usd": 5000
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "80D903480"
+     }
+    },
+    {
+     "tool": "get_partners",
+     "input": {
+      "account_id": "801E6B710"
+     }
+    }
+   ],
+   "unproven": [],
+   "model_calls": 4,
+   "input_tokens": 24940,
+   "output_tokens": 3078,
+   "cost_usd": 0.004033,
+   "seconds": 22.814965963363647
+  }
+ ]
+}

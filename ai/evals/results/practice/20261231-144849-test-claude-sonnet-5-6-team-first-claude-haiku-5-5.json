@@ -1,0 +1,583 @@
+{
+ "summary": {
+  "cases": 1,
+  "finished": 1,
+  "correct": 1,
+  "guilty_caught": "1/1",
+  "caught_for_the_right_reason": "1/1",
+  "innocent_cleared": "0/0",
+  "innocent_that_fool_the_rule_cleared": "0/0",
+  "same_cases_first_agent_only": "caught 1/1, cleared 0/0",
+  "same_cases_simple_rule": "caught 1/1, cleared 0/0",
+  "same_cases_risk_model": "caught 1/1, cleared 0/0",
+  "findings_without_proof": "0/6",
+  "cost_per_case_usd": 0.137,
+  "seconds_per_case": 64
+ },
+ "rows": [
+  {
+   "alert_id": 23,
+   "guilty": true,
+   "shape": "FAN-IN",
+   "hard": false,
+   "rule_accuses": true,
+   "risk_level": "high",
+   "model_accuses": true,
+   "first_agent_accuses": true,
+   "finished": true,
+   "accused": true,
+   "correct": true,
+   "risk_score": 70,
+   "named_real_laundering": true,
+   "laundering_payments": 7,
+   "found": 7,
+   "named": 7,
+   "unproven_findings": 0,
+   "findings": 6,
+   "cost_usd": 0.13698566,
+   "seconds": 64.32334804534912
+  }
+ ],
+ "runs": [
+  {
+   "alert_id": 23,
+   "model": "claude-sonnet-5-6",
+   "report": {
+    "recommendation": "escalate",
+    "risk_score": 70,
+    "summary": "Seven accounts each made a single payment of $3,054 to $14,777 to this account, about $59,000 in all, spread over about 46 hours from 7 to 9 Sep 2022, and six of them otherwise show other currencies in the payments viewed. The skeptic's strongest point was that none of this money is seen leaving or circling back and that the account has normal-looking repeat payers, so these could be business customers paying invoices. That did not change the result, because collecting from many accounts still stands and a specialist can ask for the invoices.",
+    "findings": [
+     {
+      "claim": "Seven different accounts each paid this account once, $3,054 to $14,777, over about 46 hours between 7 and 9 Sep, and only 0.5% of ordinary accounts with this kind of alert have that many one-time payers.",
+      "payment_ids": [
+       244528,
+       273782,
+       283100,
+       297991,
+       312352,
+       316274,
+       324469
+      ]
+     },
+     {
+      "claim": "Six of those seven payers otherwise show only US dollars, Swiss francs or rubles in the payments viewed, yet each sent this account a single Yuan payment, which may mean money is being converted and collected here.",
+      "payment_ids": [
+       244528,
+       10566,
+       297991,
+       14775,
+       316274,
+       44999,
+       283100,
+       306,
+       273782,
+       17399,
+       324469,
+       2750
+      ]
+     },
+     {
+      "claim": "The seven amounts are uneven and in Yuan, the account's usual currency, which on its own could also fit an ordinary business.",
+      "payment_ids": [
+       244528,
+       273782,
+       283100,
+       297991,
+       312352,
+       316274,
+       324469
+      ]
+     },
+     {
+      "claim": "No onward payment of the seven receipts and no circle back was found within the ten days reviewed, which counts slightly in the customer's favour.",
+      "payment_ids": [
+       244528,
+       273782,
+       283100,
+       297991,
+       312352,
+       316274,
+       324469
+      ]
+     },
+     {
+      "claim": "The $5,143 sent on 3 Sep left before any of the seven receipts, so it did not pass them on; its recipient, 8047B93F0, is paid by 6 accounts, with its $5.1M coming almost entirely from one payer.",
+      "payment_ids": [
+       108606,
+       31821,
+       81193
+      ]
+     },
+     {
+      "claim": "The account also has repeat payments in identical amounts that look ordinary, but they are small and do not explain the seven one-time receipts.",
+      "payment_ids": [
+       19593,
+       50752,
+       156329,
+       183037,
+       221207,
+       284394,
+       330541,
+       62534,
+       298197
+      ]
+     }
+    ],
+    "suspicious_payment_ids": [
+     244528,
+     273782,
+     283100,
+     297991,
+     312352,
+     316274,
+     324469
+    ],
+    "innocent_explanation": "The account could belong to a business whose customers each paid an invoice in Yuan. The uneven amounts, the repeat payers and the lack of any visible onward payment fit this, but nothing in the payments shows why so many one-time payers arrived together or why most of them otherwise show other currencies. The specialist should ask for invoices and business records."
+   },
+   "first_report": {
+    "recommendation": "escalate",
+    "risk_score": 72,
+    "summary": "Between 7 and 9 Sep 2022 this account received seven large one-time payments from seven unrelated accounts, totalling about $59,000 in amounts that vary widely, and in the same window it paid out one sum of $5,143 to account 8047B93F0. That recipient is a hub that takes money from 14 accounts, and none of the large incoming sums were passed on in similar amounts within the ten days visible. The pattern of many unrelated payers feeding one account is unusual and unexplained, so the case goes to a specialist.",
+    "findings": [
+     {
+      "claim": "The account received seven one-time payments of $3,000 to $14,800 from seven different accounts between 7 and 9 Sep 2022, and each payer appears only once in the account's history.",
+      "payment_ids": [
+       244528,
+       273782,
+       283100,
+       297991,
+       312352,
+       316274,
+       324469
+      ]
+     },
+     {
+      "claim": "The one-time payments are in uneven amounts, all in Yuan, and they are spread over about two and a half days rather than arriving within an hour.",
+      "payment_ids": [
+       244528,
+       273782,
+       283100,
+       297991,
+       312352,
+       316274,
+       324469
+      ]
+     },
+     {
+      "claim": "The account's one outgoing payment, $5,143 on 3 Sep, went to account 8047B93F0, which receives from 14 accounts and has about $5.1M of total inflow, so the account feeds a collection point.",
+      "payment_ids": [
+       108606
+      ]
+     },
+     {
+      "claim": "None of the large one-time incoming payments was passed on in a similar amount, and the pass-through check found no matching pairs.",
+      "payment_ids": [
+       244528,
+       273782,
+       283100,
+       297991,
+       312352,
+       316274,
+       324469,
+       108606
+      ]
+     },
+     {
+      "claim": "The account's regular partner 8030034F0 pays in the same amount of $2,981.58 repeatedly, and 8047B99E0 pays identical $4,915.78 amounts twice, which is the ordinary pattern of repeat payments.",
+      "payment_ids": [
+       19593,
+       50752,
+       156329,
+       183037,
+       221207,
+       284394,
+       330541,
+       62534,
+       298197
+      ]
+     },
+     {
+      "claim": "No circular flow was found through this account, and the account's sister account 8030A3330 has similar Yuan activity under the same owner.",
+      "payment_ids": []
+     }
+    ],
+    "suspicious_payment_ids": [
+     244528,
+     273782,
+     283100,
+     297991,
+     312352,
+     316274,
+     324469,
+     108606
+    ],
+    "innocent_explanation": "The account could be a genuine Partnership whose business customers each pay once, with the $5,143 payment being a supplier or transfer to a related corporation; uneven Yuan amounts spread over days fit that. This explanation is plausible but unsupported: the payers have no other links to this account, the outflow goes to a hub that takes from 14 accounts, and the score is high, so the specialist should ask for invoices and the customer's business records to confirm it."
+   },
+   "review": {
+    "checks": [
+     {
+      "finding": 1,
+      "verdict": "holds",
+      "reason": "Seven accounts each paid once, $3,054 to $14,777, spread over about 46 hours, and only 0.5% of ordinary accounts with this alert have that many one-time payers. This is a collecting pattern.",
+      "payment_ids": [
+       244528,
+       273782,
+       283100,
+       297991,
+       312352,
+       316274,
+       324469
+      ]
+     },
+     {
+      "finding": 2,
+      "verdict": "weak",
+      "reason": "The amounts are uneven and arrive in the account's usual Yuan, which by itself also fits ordinary customers. It misses that most of these payers otherwise deal in other currencies.",
+      "payment_ids": [
+       244528,
+       273782,
+       283100,
+       297991,
+       312352,
+       316274,
+       324469
+      ]
+     },
+     {
+      "finding": 3,
+      "verdict": "wrong",
+      "reason": "8047B93F0 receives from 6 accounts, not 14, and its $5.1M comes almost entirely from one payer, 802FCF3E0. The $5,143 left on 3 Sep, before any of the large receipts, so it cannot be their onward payment.",
+      "payment_ids": [
+       108606,
+       31821,
+       81193
+      ]
+     },
+     {
+      "finding": 4,
+      "verdict": "weak",
+      "reason": "It is true that no onward payment is visible, but that is not a sign of laundering. It counts slightly in the customer's favour within this ten-day window.",
+      "payment_ids": [
+       244528,
+       273782,
+       283100,
+       297991,
+       312352,
+       316274,
+       324469,
+       108606
+      ]
+     },
+     {
+      "finding": 5,
+      "verdict": "weak",
+      "reason": "The repeat payments are real and look ordinary. They are small and do not explain the seven one-time receipts.",
+      "payment_ids": [
+       19593,
+       50752,
+       156329,
+       183037,
+       221207,
+       284394,
+       330541,
+       62534,
+       298197
+      ]
+     },
+     {
+      "finding": 6,
+      "verdict": "weak",
+      "reason": "No loop was found, and a sister account with small Yuan activity under the same owner shows neither laundering nor an explanation for the large receipts.",
+      "payment_ids": []
+     }
+    ],
+    "missed": [
+     {
+      "claim": "Six of the seven large payers otherwise show only US dollars, Swiss francs or rubles in the payments viewed, yet each sent this account a single Yuan payment, which points to money being converted and collected here.",
+      "payment_ids": [
+       244528,
+       10566,
+       297991,
+       14775,
+       316274,
+       44999,
+       283100,
+       306,
+       273782,
+       17399,
+       324469,
+       2750
+      ]
+     }
+    ],
+    "strongest_point": "The account has genuine-looking repeat payers, and none of the roughly $60,000 from one-time payers is seen leaving or circling back within the ten days, so these could be business customers paying invoices in Yuan.",
+    "recommendation": "escalate"
+   },
+   "rules": null,
+   "steps": [
+    {
+     "agent": "investigator",
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "8047B9AD0"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "8047B9AD0",
+      "direction": "received"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "8047B9AD0",
+      "direction": "sent"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_risk_score",
+     "input": {
+      "account_id": "8047B9AD0"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_partners",
+     "input": {
+      "account_id": "8047B9AD0"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "compare_with_normal",
+     "input": {
+      "account_id": "8047B9AD0"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "find_pass_through",
+     "input": {
+      "account_id": "8047B9AD0"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 108606
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "find_loops",
+     "input": {
+      "account_id": "8047B9AD0"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "8030A3330"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_partners",
+     "input": {
+      "account_id": "8047B93F0"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "8047B9AD0"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "8047B9AD0",
+      "direction": "received"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "8047B9AD0",
+      "direction": "sent"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_partners",
+     "input": {
+      "account_id": "8047B9AD0"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "compare_with_normal",
+     "input": {
+      "account_id": "8047B9AD0"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "find_loops",
+     "input": {
+      "account_id": "8047B9AD0"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "find_pass_through",
+     "input": {
+      "account_id": "8047B9AD0"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "8047B93F0"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "8047B93F0",
+      "direction": "received"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80DDB1280",
+      "direction": "sent"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "8065D8150",
+      "direction": "sent"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80C7ECF20",
+      "direction": "sent"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "8030A3330"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "806414FC0",
+      "direction": "sent"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80A4E0120",
+      "direction": "sent"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80A3EF0D0",
+      "direction": "sent"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80EADDDB0",
+      "direction": "sent"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80DDB1280",
+      "direction": "received"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "8065D8150",
+      "direction": "received"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "806414FC0",
+      "direction": "received"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80A4E0120",
+      "direction": "received"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80A3EF0D0",
+      "direction": "received"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80EADDDB0",
+      "direction": "received"
+     }
+    }
+   ],
+   "unproven": [],
+   "model_calls": 10,
+   "input_tokens": 115178,
+   "output_tokens": 8116,
+   "cost_usd": 0.13698566,
+   "seconds": 64.32334804534912
+  }
+ ]
+}

@@ -1,0 +1,753 @@
+{
+ "summary": {
+  "cases": 2,
+  "finished": 2,
+  "correct": 2,
+  "guilty_caught": "1/1",
+  "caught_for_the_right_reason": "1/1",
+  "innocent_cleared": "1/1",
+  "innocent_that_fool_the_rule_cleared": "1/1",
+  "same_cases_first_agent_only": "caught 1/1, cleared 1/1",
+  "same_cases_simple_rule": "caught 1/1, cleared 0/1",
+  "findings_without_proof": "0/7",
+  "cost_per_case_usd": 0.0897,
+  "seconds_per_case": 38
+ },
+ "rows": [
+  {
+   "alert_id": 59,
+   "guilty": false,
+   "shape": null,
+   "hard": true,
+   "rule_accuses": true,
+   "first_agent_accuses": false,
+   "finished": true,
+   "accused": false,
+   "correct": true,
+   "risk_score": 25,
+   "named_real_laundering": false,
+   "laundering_payments": 0,
+   "found": 0,
+   "named": 0,
+   "unproven_findings": 0,
+   "findings": 5,
+   "cost_usd": 0.049793000000000004,
+   "seconds": 24.831621646881104
+  },
+  {
+   "alert_id": 60,
+   "guilty": true,
+   "shape": "FAN-OUT",
+   "hard": false,
+   "rule_accuses": true,
+   "first_agent_accuses": true,
+   "finished": true,
+   "accused": true,
+   "correct": true,
+   "risk_score": 52,
+   "named_real_laundering": true,
+   "laundering_payments": 7,
+   "found": 7,
+   "named": 7,
+   "unproven_findings": 0,
+   "findings": 2,
+   "cost_usd": 0.129665,
+   "seconds": 50.60221719741821
+  }
+ ],
+ "runs": [
+  {
+   "alert_id": 59,
+   "model": "claude-sonnet-5-6",
+   "report": {
+    "recommendation": "close",
+    "risk_score": 25,
+    "summary": "Most of the activity is repeated, identical payments with the same partners. The one large payment of \u20ac269,415 to a one-time recipient shows no pass-through, loop, currency change or link to the other one-time partners, so I found no laundering pattern.",
+    "findings": [
+     {
+      "claim": "14 of the 16 incoming payments come from one account, 8013B2790, as seven repeats each of \u20ac16,685.54 and \u20ac2,873.74.",
+      "payment_ids": [
+       39545,
+       94546,
+       170438,
+       202938,
+       229668,
+       283880,
+       318234,
+       39941,
+       94057,
+       170700,
+       202687,
+       230184,
+       283297,
+       317596
+      ]
+     },
+     {
+      "claim": "20 of the 21 outgoing payments go to 808632640 as daily pairs of \u20ac194.62 and \u20ac54.00.",
+      "payment_ids": [
+       31914,
+       32309,
+       68542,
+       69204,
+       113956,
+       114031,
+       131589,
+       131835,
+       165606,
+       165980,
+       196200,
+       196426,
+       225207,
+       225227,
+       272370,
+       272590,
+       330364,
+       330607,
+       353286,
+       353400
+      ]
+     },
+     {
+      "claim": "The account sent one payment of \u20ac269,415 to 80644E280, far more than the \u20ac42,495.52 it had received earlier in the period, so most of it was not money that had just arrived in the period.",
+      "payment_ids": [
+       15082,
+       2936
+      ]
+     },
+     {
+      "claim": "The recipient, 80644E280, did not forward a similar sum in the ten days; apart from small payments, it sent ten identical payments of \u20ac7,205.02 to 808E9AA20.",
+      "payment_ids": [
+       43211,
+       50482,
+       117088,
+       134050,
+       143406,
+       184659,
+       244970,
+       258356,
+       308369,
+       352336
+      ]
+     },
+     {
+      "claim": "Two other one-time payers sent uneven amounts in euros, \u20ac42,495.52 and \u20ac7,576.96, and no loop back to this account was found.",
+      "payment_ids": [
+       2936,
+       182969
+      ]
+     }
+    ],
+    "suspicious_payment_ids": [],
+    "innocent_explanation": "This looks like a company with a regular customer or funding source and routine daily outgoings, plus an occasional large settlement or transfer paid from money it already held. The repeated amounts, single currency and lack of onward movement or loops fit this. The payments do not show the purpose of the \u20ac269,415 transfer, and three one-time partners is uncommon (2.3% of comparable accounts), but neither forms a laundering pattern in the data seen."
+   },
+   "first_report": {
+    "recommendation": "close",
+    "risk_score": 25,
+    "summary": "Most of the activity is repeated, identical payments with the same partners. The one large payment of \u20ac269,415 to a one-time recipient shows no pass-through, loop, currency change or link to the other one-time partners, so I found no laundering pattern.",
+    "findings": [
+     {
+      "claim": "14 of the 16 incoming payments come from one account, 8013B2790, as seven repeats each of \u20ac16,685.54 and \u20ac2,873.74.",
+      "payment_ids": [
+       39545,
+       94546,
+       170438,
+       202938,
+       229668,
+       283880,
+       318234,
+       39941,
+       94057,
+       170700,
+       202687,
+       230184,
+       283297,
+       317596
+      ]
+     },
+     {
+      "claim": "20 of the 21 outgoing payments go to 808632640 as daily pairs of \u20ac194.62 and \u20ac54.00.",
+      "payment_ids": [
+       31914,
+       32309,
+       68542,
+       69204,
+       113956,
+       114031,
+       131589,
+       131835,
+       165606,
+       165980,
+       196200,
+       196426,
+       225207,
+       225227,
+       272370,
+       272590,
+       330364,
+       330607,
+       353286,
+       353400
+      ]
+     },
+     {
+      "claim": "The account sent one payment of \u20ac269,415 to 80644E280, far more than the \u20ac42,495.52 it had received earlier in the period, so most of it was not money that had just arrived in the period.",
+      "payment_ids": [
+       15082,
+       2936
+      ]
+     },
+     {
+      "claim": "The recipient, 80644E280, did not forward a similar sum in the ten days; apart from small payments, it sent ten identical payments of \u20ac7,205.02 to 808E9AA20.",
+      "payment_ids": [
+       43211,
+       50482,
+       117088,
+       134050,
+       143406,
+       184659,
+       244970,
+       258356,
+       308369,
+       352336
+      ]
+     },
+     {
+      "claim": "Two other one-time payers sent uneven amounts in euros, \u20ac42,495.52 and \u20ac7,576.96, and no loop back to this account was found.",
+      "payment_ids": [
+       2936,
+       182969
+      ]
+     }
+    ],
+    "suspicious_payment_ids": [],
+    "innocent_explanation": "This looks like a company with a regular customer or funding source and routine daily outgoings, plus an occasional large settlement or transfer paid from money it already held. The repeated amounts, single currency and lack of onward movement or loops fit this. The payments do not show the purpose of the \u20ac269,415 transfer, and three one-time partners is uncommon (2.3% of comparable accounts), but neither forms a laundering pattern in the data seen."
+   },
+   "review": null,
+   "steps": [
+    {
+     "agent": "investigator",
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "80644D9D0"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80644D9D0",
+      "direction": "received"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80644D9D0",
+      "direction": "sent"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "compare_with_normal",
+     "input": {
+      "account_id": "80644D9D0"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "80644E280"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "80644E190"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "80644D840"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 15082
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "find_loops",
+     "input": {
+      "account_id": "80644D9D0"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80644E280",
+      "direction": "sent"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_partners",
+     "input": {
+      "account_id": "80644E280"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_partners",
+     "input": {
+      "account_id": "80644D9D0"
+     }
+    }
+   ],
+   "unproven": [],
+   "model_calls": 4,
+   "input_tokens": 29376,
+   "output_tokens": 2587,
+   "cost_usd": 0.049793000000000004,
+   "seconds": 24.831621646881104
+  },
+  {
+   "alert_id": 60,
+   "model": "claude-sonnet-5-6",
+   "report": {
+    "recommendation": "escalate",
+    "risk_score": 52,
+    "summary": "Between 4 and 6 September, account 80AC120A0 sent $58,438 in seven single payments to seven different accounts, six of them in euros or pounds, although its other activity is in US dollars. The skeptic's strongest point was that no money is shown moving on or coming back and no links between the recipients are visible; this keeps the risk moderate but does not change the result, because the unusual split still stands and a specialist should ask for invoices and the source of the money.",
+    "findings": [
+     {
+      "claim": "The account paid seven different accounts once each, $58,438 in total, within about 61 hours; only 0.6% of comparable accounts have seven or more one-time partners, and almost none (0.0% after rounding) paid that many once each.",
+      "payment_ids": [
+       124542,
+       126421,
+       154195,
+       159043,
+       161037,
+       189387,
+       204453
+      ]
+     },
+     {
+      "claim": "Six of these single payments were in euros or pounds while the account's other activity is in US dollars, and almost no comparable accounts (0.0% after rounding) have six or more such payments.",
+      "payment_ids": [
+       124542,
+       126421,
+       154195,
+       159043,
+       161037,
+       204453
+      ]
+     }
+    ],
+    "suspicious_payment_ids": [
+     124542,
+     126421,
+     154195,
+     159043,
+     161037,
+     189387,
+     204453
+    ],
+    "innocent_explanation": "A business may have been paying a batch of foreign supplier invoices from money it already held. The uneven amounts, the lack of any shown loop or onward transfer, the lack of visible links between recipients and the regular unrelated activity of several of them fit this. The later euro transfers from recipient 801E6B710 also do not show this money being passed on, since it was already sending the same amount before it was paid (payments 17879, 229578, 290721, 294482). However, no payment here proves there were invoices, and no earlier dealing with these recipients is shown. Incoming money in the ten days was much smaller than the outgoing total, but that short period cannot rule out an existing balance or earlier income."
+   },
+   "first_report": {
+    "recommendation": "escalate",
+    "risk_score": 52,
+    "summary": "Between 4 and 6 September, 80AC120A0 sent $58,438 in seven one-off payments to seven different accounts, six of them in euros or pounds although its usual currency is US dollars. The payments coming in during these ten days are small, regular US dollar amounts that do not explain this burst, so a specialist should ask for invoices and the source of the funds; no onward laundering chain or loop was found.",
+    "findings": [
+     {
+      "claim": "The account made seven payments totalling $58,438 to seven different recipients in under three days, and paid none of them more than once in the ten days.",
+      "payment_ids": [
+       124542,
+       126421,
+       154195,
+       159043,
+       161037,
+       189387,
+       204453
+      ]
+     },
+     {
+      "claim": "Six of the seven one-off payments were in euros or pounds, while the account otherwise deals in US dollars, which is very unusual compared with other alerted accounts.",
+      "payment_ids": [
+       124542,
+       126421,
+       154195,
+       159043,
+       161037,
+       204453
+      ]
+     },
+     {
+      "claim": "Four of these payments were above $5,000 and together came to about $52,600.",
+      "payment_ids": [
+       154195,
+       159043,
+       189387,
+       204453
+      ]
+     },
+     {
+      "claim": "Incoming money was only $11,791, mostly the same two amounts repeated from one partner, so it does not cover the outgoing payments within this period.",
+      "payment_ids": [
+       11285,
+       11959,
+       55952,
+       56406,
+       139298,
+       139540,
+       205936,
+       206118,
+       231219,
+       231220,
+       275123,
+       275494,
+       323424,
+       323973,
+       98680,
+       314975
+      ]
+     },
+     {
+      "claim": "The later euro payments from recipient 801E6B710 that are similar in size are three identical transfers to one account, so they do not show that this account's money was passed on.",
+      "payment_ids": [
+       204453,
+       229578,
+       290721,
+       294482
+      ]
+     }
+    ],
+    "suspicious_payment_ids": [
+     124542,
+     126421,
+     154195,
+     159043,
+     161037,
+     189387,
+     204453
+    ],
+    "innocent_explanation": "A company may have been paying a batch of invoices to foreign suppliers out of an existing balance. The uneven amounts, the lack of any loop and the absence of a clear onward transfer fit this, but nothing in the payments confirms it: there is no earlier history with these recipients and no visible source for most of the money. The regular incoming payments look ordinary and are not treated as suspicious."
+   },
+   "review": {
+    "checks": [
+     {
+      "finding": 1,
+      "verdict": "holds",
+      "reason": "Seven different accounts were each paid once within about 61 hours. Only 0.6% of comparable accounts have 7 or more one-time partners, and 0.0% paid that many once each, so this is a real split across many accounts.",
+      "payment_ids": [
+       124542,
+       126421,
+       154195,
+       159043,
+       161037,
+       189387,
+       204453
+      ]
+     },
+     {
+      "finding": 2,
+      "verdict": "holds",
+      "reason": "Six one-off payments went out in euros or pounds from an account whose other activity here is all in US dollars, and 0.0% of comparable accounts have six or more such payments. No repeat payment or earlier dealing with these recipients shows a harmless reason.",
+      "payment_ids": [
+       124542,
+       126421,
+       154195,
+       159043,
+       161037,
+       204453
+      ]
+     },
+     {
+      "finding": 3,
+      "verdict": "weak",
+      "reason": "The figure is right (about $52,600), but it only restates the alert. A large sum is not in itself a laundering behaviour.",
+      "payment_ids": [
+       154195,
+       159043,
+       189387,
+       204453
+      ]
+     },
+     {
+      "finding": 4,
+      "verdict": "weak",
+      "reason": "It is true that $11,791 came in against $58,438 out, but a ten-day window cannot show an existing balance or earlier income. The regular receipts from 80D903480 look like ordinary recurring payments.",
+      "payment_ids": [
+       11959,
+       56406,
+       139298,
+       206118,
+       231220,
+       275494,
+       323973
+      ]
+     },
+     {
+      "finding": 5,
+      "verdict": "weak",
+      "reason": "It is true that these transfers do not show onward movement, since 801E6B710 was already sending the same amount to 80B64C530 from 1 September, before it was paid. This speaks for the customer and is not a sign of laundering.",
+      "payment_ids": [
+       204453,
+       17879,
+       229578,
+       290721,
+       294482
+      ]
+     }
+    ],
+    "missed": [],
+    "strongest_point": "No money is shown moving on or coming back, the recipients have no visible links to each other, and several have their own regular, unrelated activity. The uneven amounts could be a batch of supplier invoices, although no payment here proves it.",
+    "recommendation": "escalate"
+   },
+   "steps": [
+    {
+     "agent": "investigator",
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "80AC120A0"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80AC120A0",
+      "direction": "sent"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80AC120A0",
+      "direction": "received"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_partners",
+     "input": {
+      "account_id": "80AC120A0"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "compare_with_normal",
+     "input": {
+      "account_id": "80AC120A0"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 159043
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 204453
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 154195
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 189387
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "find_loops",
+     "input": {
+      "account_id": "80AC120A0"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "8085CE990",
+      "direction": "received"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "801E6B710",
+      "direction": "received"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80D903480",
+      "direction": "received"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "80AC120A0"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80AC120A0",
+      "direction": "sent"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80AC120A0",
+      "direction": "received"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_partners",
+     "input": {
+      "account_id": "80AC120A0"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "compare_with_normal",
+     "input": {
+      "account_id": "80AC120A0"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "find_pass_through",
+     "input": {
+      "account_id": "80AC120A0"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "find_loops",
+     "input": {
+      "account_id": "80AC120A0"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "801E6B710",
+      "direction": "sent"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "801E6B710",
+      "direction": "received"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "8085CE990",
+      "direction": "sent"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "8085CE990",
+      "direction": "received"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80A4FD780",
+      "direction": "received"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "801DB2C70",
+      "direction": "sent"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "810E21700",
+      "direction": "received"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "802B1E400",
+      "direction": "sent"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "8077454A0",
+      "direction": "sent"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80D903480",
+      "direction": "received"
+     }
+    }
+   ],
+   "unproven": [],
+   "model_calls": 7,
+   "input_tokens": 56914,
+   "output_tokens": 5933,
+   "cost_usd": 0.129665,
+   "seconds": 50.60221719741821
+  }
+ ]
+}

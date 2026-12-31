@@ -1,0 +1,1303 @@
+{
+ "summary": {
+  "cases": 3,
+  "finished": 3,
+  "correct": 2,
+  "guilty_caught": "0/0",
+  "caught_for_the_right_reason": "0/0",
+  "innocent_cleared": "2/3",
+  "innocent_that_fool_the_rule_cleared": "2/3",
+  "same_cases_first_agent_only": "caught 0/0, cleared 1/3",
+  "same_cases_simple_rule": "caught 0/0, cleared 0/3",
+  "same_cases_risk_model": "caught 0/0, cleared 2/3",
+  "findings_without_proof": "1/16",
+  "cost_per_case_usd": 0.0774,
+  "seconds_per_case": 61
+ },
+ "rows": [
+  {
+   "alert_id": 7,
+   "guilty": false,
+   "shape": null,
+   "hard": true,
+   "rule_accuses": true,
+   "risk_level": "medium",
+   "model_accuses": false,
+   "first_agent_accuses": false,
+   "finished": true,
+   "accused": false,
+   "correct": true,
+   "risk_score": 25,
+   "named_real_laundering": false,
+   "laundering_payments": 0,
+   "found": 0,
+   "named": 0,
+   "unproven_findings": 1,
+   "findings": 5,
+   "cost_usd": 0.0032227899999999997,
+   "seconds": 33.07065153121948
+  },
+  {
+   "alert_id": 22,
+   "guilty": false,
+   "shape": null,
+   "hard": true,
+   "rule_accuses": true,
+   "risk_level": "high",
+   "model_accuses": true,
+   "first_agent_accuses": true,
+   "finished": true,
+   "accused": true,
+   "correct": false,
+   "risk_score": 65,
+   "named_real_laundering": false,
+   "laundering_payments": 0,
+   "found": 0,
+   "named": 3,
+   "unproven_findings": 0,
+   "findings": 6,
+   "cost_usd": 0.10776390500000001,
+   "seconds": 80.32724642753601
+  },
+  {
+   "alert_id": 43,
+   "guilty": false,
+   "shape": null,
+   "hard": true,
+   "rule_accuses": true,
+   "risk_level": "medium",
+   "model_accuses": false,
+   "first_agent_accuses": true,
+   "finished": true,
+   "accused": false,
+   "correct": true,
+   "risk_score": 35,
+   "named_real_laundering": false,
+   "laundering_payments": 0,
+   "found": 0,
+   "named": 0,
+   "unproven_findings": 0,
+   "findings": 5,
+   "cost_usd": 0.12131252499999999,
+   "seconds": 70.15970468521118
+  }
+ ],
+ "runs": [
+  {
+   "alert_id": 7,
+   "model": "claude-sonnet-5-6",
+   "report": {
+    "recommendation": "close",
+    "risk_score": 25,
+    "summary": "Account 800A30080 received four large Euro payments from four unrelated one-time payers within 14 minutes on 9 Sep (about $137k in total), and sent four payments to one active Italian corporation within 14 minutes on 2 Sep (about $101k). The amounts are uneven rather than matching, and no money from these payments was passed on within the window, with no circles or chains found. The pattern fits a business collecting from customers and paying a regular supplier, so I recommend closing, though the outflows came a week before the inflows and cannot be explained from the ten days of data alone.",
+    "findings": [
+     {
+      "claim": "Four unrelated one-time payers each paid this account once, all within 14 minutes on 9 Sep 2022, in uneven Euro amounts (about $14k to $45k).",
+      "payment_ids": [
+       319382,
+       319383,
+       319589,
+       319834
+      ]
+     },
+     {
+      "claim": "The counterparty to the four outgoing payments is a single Italian corporation that received four payments from this account within 14 minutes on 2 Sep 2022, in uneven amounts (about $6.5k to $70k).",
+      "payment_ids": [
+       74163,
+       74560,
+       74638,
+       74717
+      ]
+     },
+     {
+      "claim": "The counterparty is an active business with 18 receipts and 44 payments over the period, so the outflows went to an operating business rather than a dead-end account.",
+      "payment_ids": [
+       74717
+      ]
+     },
+     {
+      "claim": "Following the largest outgoing payment found no onward movement of similar size, and the pass-through and loop checks found no matched in-and-out pairs or circles.",
+      "payment_ids": [
+       74717
+      ]
+     },
+     {
+      "claim": "The four incoming payments were not passed on within the window, and the outgoing payments preceded them, so no incoming money was visibly moved on in similar amounts.",
+      "payment_ids": []
+     }
+    ],
+    "suspicious_payment_ids": [],
+    "innocent_explanation": "This looks like an ordinary business that gets paid by several customers in one burst and pays a regular supplier in batches. The amounts are uneven, the payers are of mixed types and do not appear to deal with each other, the counterparty is an active business, and nothing moves on quickly in similar amounts. The main open point is that the outflows happened a week before the inflows, which the ten-day data cannot explain without the account balance or a credit line, but nothing in the payments points to laundering."
+   },
+   "first_report": {
+    "recommendation": "close",
+    "risk_score": 25,
+    "summary": "Account 800A30080 received four large Euro payments from four unrelated one-time payers within 14 minutes on 9 Sep (about $137k in total), and sent four payments to one active Italian corporation within 14 minutes on 2 Sep (about $101k). The amounts are uneven rather than matching, and no money from these payments was passed on within the window, with no circles or chains found. The pattern fits a business collecting from customers and paying a regular supplier, so I recommend closing, though the outflows came a week before the inflows and cannot be explained from the ten days of data alone.",
+    "findings": [
+     {
+      "claim": "Four unrelated one-time payers each paid this account once, all within 14 minutes on 9 Sep 2022, in uneven Euro amounts (about $14k to $45k).",
+      "payment_ids": [
+       319382,
+       319383,
+       319589,
+       319834
+      ]
+     },
+     {
+      "claim": "The counterparty to the four outgoing payments is a single Italian corporation that received four payments from this account within 14 minutes on 2 Sep 2022, in uneven amounts (about $6.5k to $70k).",
+      "payment_ids": [
+       74163,
+       74560,
+       74638,
+       74717
+      ]
+     },
+     {
+      "claim": "The counterparty is an active business with 18 receipts and 44 payments over the period, so the outflows went to an operating business rather than a dead-end account.",
+      "payment_ids": [
+       74717
+      ]
+     },
+     {
+      "claim": "Following the largest outgoing payment found no onward movement of similar size, and the pass-through and loop checks found no matched in-and-out pairs or circles.",
+      "payment_ids": [
+       74717
+      ]
+     },
+     {
+      "claim": "The four incoming payments were not passed on within the window, and the outgoing payments preceded them, so no incoming money was visibly moved on in similar amounts.",
+      "payment_ids": []
+     }
+    ],
+    "suspicious_payment_ids": [],
+    "innocent_explanation": "This looks like an ordinary business that gets paid by several customers in one burst and pays a regular supplier in batches. The amounts are uneven, the payers are of mixed types and do not appear to deal with each other, the counterparty is an active business, and nothing moves on quickly in similar amounts. The main open point is that the outflows happened a week before the inflows, which the ten-day data cannot explain without the account balance or a credit line, but nothing in the payments points to laundering."
+   },
+   "review": null,
+   "rules": null,
+   "steps": [
+    {
+     "agent": "investigator",
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "800A30080"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "800A30080",
+      "direction": "received"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "800A30080",
+      "direction": "sent"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_partners",
+     "input": {
+      "account_id": "800A30080"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "find_pass_through",
+     "input": {
+      "account_id": "800A30080"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "compare_with_normal",
+     "input": {
+      "account_id": "800A30080"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "find_loops",
+     "input": {
+      "account_id": "800A30080"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 319382
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_partners",
+     "input": {
+      "account_id": "80106A350"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 74717
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_risk_score",
+     "input": {
+      "account_id": "800A30080"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "80106A350"
+     }
+    }
+   ],
+   "unproven": [
+    {
+     "claim": "The four incoming payments were not passed on within the window, and the outgoing payments preceded them, so no incoming money was visibly moved on in similar amounts.",
+     "payment_ids": []
+    }
+   ],
+   "model_calls": 4,
+   "input_tokens": 26355,
+   "output_tokens": 4510,
+   "cost_usd": 0.0032227899999999997,
+   "seconds": 33.07065153121948
+  },
+  {
+   "alert_id": 22,
+   "model": "claude-sonnet-5-6",
+   "report": {
+    "recommendation": "escalate",
+    "risk_score": 65,
+    "summary": "The account paid three one-time recipients within 23 hours, in Yuan and Shekels, which is rare for ordinary accounts, and the risk model rates it HIGH, so a specialist should ask where the money came from and why it was paid. The skeptic's strongest point was that no money is seen coming in, being passed on or circling back, and the recipients look unremarkable; this weakens the case and rules out the claim that 812DFD8D0 is a collector, but does not change the result.",
+    "findings": [
+     {
+      "claim": "The account paid three recipients once each within 23 hours, and only 0.3% of comparable ordinary accounts have three or more one-time recipients.",
+      "payment_ids": [
+       17263,
+       47453,
+       60670
+      ]
+     },
+     {
+      "claim": "One of these one-time payments, about $6.5K, was in Shekels instead of the account's usual Yuan, which is a mild sign because the amount is small and the recipient itself sends Shekels.",
+      "payment_ids": [
+       60670,
+       42804,
+       30867
+      ]
+     },
+     {
+      "claim": "The account sent about $3.05M in six payments and received nothing in the ten days checked, so the source of the money is unknown, although it may have been there before or come from outside this period.",
+      "payment_ids": [
+       17263,
+       45939,
+       46134,
+       46218,
+       47453,
+       60670
+      ]
+     },
+     {
+      "claim": "About $2.19M went in three payments within 10 minutes to the single account 812DFD8D0, which did not send it on, so this alone shows no splitting or layering.",
+      "payment_ids": [
+       45939,
+       46134,
+       46218
+      ]
+     },
+     {
+      "claim": "812DFD8D0 is not a collector, because only this customer and 1004286F0 pay it, with 1004286F0 sending 20 payments of about $207M.",
+      "payment_ids": [
+       45939,
+       46134,
+       46218,
+       42645,
+       42841,
+       100979,
+       101637,
+       344770
+      ]
+     },
+     {
+      "claim": "The largest single payment, about $830K, went to a one-time recipient that then made only small repeating payments and did not pass on a similar amount.",
+      "payment_ids": [
+       17263,
+       35084,
+       91621,
+       8410,
+       57896
+      ]
+     }
+    ],
+    "suspicious_payment_ids": [
+     17263,
+     47453,
+     60670
+    ],
+    "innocent_explanation": "This could be a business paying suppliers or partners with money it already held or received from outside the period checked. The lack of onward movement or circles and the ordinary-looking recipients fit that explanation, but the payments do not show the source or purpose of the money, or explain the rare pattern of one-time payments."
+   },
+   "first_report": {
+    "recommendation": "escalate",
+    "risk_score": 72,
+    "summary": "Account 803028BE0 is a corporation that received no money at all in the visible history but sent about $3.05M in 6 payments between 1 and 2 Sep 2022. Its largest payments went to one-time partners in unrelated amounts, one of them in Shekels, and about $2.19M went to 812DFD8D0 within 10 minutes, an account that collects $209M from a 90-account distributor and sends nothing on. Nothing in the payments explains where the money came from or why it was sent, so a specialist should ask the customer for documents.",
+    "findings": [
+     {
+      "claim": "The account received no payments in the visible history, yet it sent about $3.05M out in 10 days, so the outflows have no visible source.",
+      "payment_ids": [
+       17263,
+       45939,
+       46134,
+       46218,
+       47453,
+       60670
+      ]
+     },
+     {
+      "claim": "The largest payment, about $830K, went to a one-time partner, 803029320, which had received only this one payment and sent out only about $139K in total.",
+      "payment_ids": [
+       17263
+      ]
+     },
+     {
+      "claim": "A one-time payment of about $6.5K was sent in Shekels, while the account's usual currency is Yuan.",
+      "payment_ids": [
+       60670
+      ]
+     },
+     {
+      "claim": "Three payments totalling about $2.19M went to 812DFD8D0 within 10 minutes on 1 Sep, and that account then sent nothing out.",
+      "payment_ids": [
+       45939,
+       46134,
+       46218
+      ]
+     },
+     {
+      "claim": "812DFD8D0 is a collector: it received 23 payments totalling about $209M from 1004286F0, a distributor that pays 90 accounts, and sent nothing in the 10 days.",
+      "payment_ids": [
+       42645,
+       42841,
+       100979,
+       101637,
+       344770
+      ]
+     },
+     {
+      "claim": "The account's one-time outflows were not passed on within 96 hours, and no circle of payments was found.",
+      "payment_ids": [
+       17263,
+       47453,
+       60670
+      ]
+     }
+    ],
+    "suspicious_payment_ids": [
+     17263,
+     46134,
+     46218,
+     47453,
+     60670
+    ],
+    "innocent_explanation": "The corporation could be a trading business that was funded from an account outside the visible data and pays suppliers and a partner in lump sums. Its six payments are not regular and most go to one-time partners, and the 812DFD8D0 link is a single burst with no repeats, so the evidence does not fit a routine relationship. The innocent explanation is possible but nothing in the payments supports it, so the source of funds and the purpose of the payments need documents."
+   },
+   "review": {
+    "checks": [
+     {
+      "finding": 1,
+      "verdict": "weak",
+      "reason": "It is true that nothing came in during the ten days, but money already in the account or funded from outside the window would look the same. It shows no pass-through, splitting or collecting by itself.",
+      "payment_ids": [
+       17263,
+       45939,
+       46134,
+       46218,
+       47453,
+       60670
+      ]
+     },
+     {
+      "finding": 2,
+      "verdict": "weak",
+      "reason": "The one-time payment of about $830K is real, but a large sum is not a sign. The recipient then made only small, repeating payments to the same accounts and did not move the money on in a similar amount.",
+      "payment_ids": [
+       17263,
+       35084,
+       91621,
+       8410,
+       57896
+      ]
+     },
+     {
+      "finding": 3,
+      "verdict": "holds",
+      "reason": "This is a one-time payment in a currency other than the account's usual one, which only 0.8% of comparable ordinary accounts have. It is a mild sign, because the amount is small and the recipient itself sends Shekels.",
+      "payment_ids": [
+       60670,
+       42804,
+       30867
+      ]
+     },
+     {
+      "finding": 4,
+      "verdict": "weak",
+      "reason": "The three payments are real, but they go to a single account, so nothing is split across accounts. That account sending nothing on shows no layering.",
+      "payment_ids": [
+       45939,
+       46134,
+       46218
+      ]
+     },
+     {
+      "finding": 5,
+      "verdict": "wrong",
+      "reason": "812DFD8D0 is paid by only two accounts, this customer and 1004286F0, so it is not a collector. 1004286F0 sent it 20 payments (about $207M), not 23; the other three are the customer's own.",
+      "payment_ids": [
+       42645,
+       42841,
+       100979,
+       101637,
+       344770,
+       45939,
+       46134,
+       46218
+      ]
+     },
+     {
+      "finding": 6,
+      "verdict": "weak",
+      "reason": "No circle was found and the one-time money was not passed on. This is true, but it counts in the customer's favour and is not a sign of laundering.",
+      "payment_ids": [
+       17263,
+       47453,
+       60670
+      ]
+     }
+    ],
+    "missed": [
+     {
+      "claim": "The account paid three accounts once each within 23 hours, in Yuan and Shekels; only 0.3% of comparable ordinary accounts have three or more one-time payees.",
+      "payment_ids": [
+       17263,
+       47453,
+       60670
+      ]
+     }
+    ],
+    "strongest_point": "No money is seen coming in, moving onward or circling back. The payees look unremarkable: 8037DC1B0 is paid by several accounts within half an hour, as ordinary collectors are, and 803029320 goes on making small repeating payments.",
+    "recommendation": "escalate"
+   },
+   "rules": null,
+   "steps": [
+    {
+     "agent": "investigator",
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "803028BE0"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "803028BE0",
+      "direction": "sent"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_partners",
+     "input": {
+      "account_id": "803028BE0"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "compare_with_normal",
+     "input": {
+      "account_id": "803028BE0"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "find_pass_through",
+     "input": {
+      "account_id": "803028BE0"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "find_loops",
+     "input": {
+      "account_id": "803028BE0"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 17263
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 46218
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "812DFD8D0",
+      "direction": "sent"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_risk_score",
+     "input": {
+      "account_id": "803028BE0"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "812DFD8D0"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "812DFD8D0",
+      "direction": "received"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_partners",
+     "input": {
+      "account_id": "812DFD8D0"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "803029320"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "1004286F0"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "compare_with_normal",
+     "input": {
+      "account_id": "812DFD8D0"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "803028BE0",
+      "direction": "received"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_risk_score",
+     "input": {
+      "account_id": "812DFD8D0"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "8007A1C40"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "801AACAA0"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "803618320"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "812F3BB70"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "812F67DE0"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "803028BE0"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "803028BE0",
+      "direction": "sent"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_partners",
+     "input": {
+      "account_id": "803028BE0"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "compare_with_normal",
+     "input": {
+      "account_id": "803028BE0"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "find_loops",
+     "input": {
+      "account_id": "803028BE0"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "812DFD8D0",
+      "direction": "received"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_partners",
+     "input": {
+      "account_id": "803029320"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "803029320",
+      "direction": "sent"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80FFDFD40",
+      "direction": "sent"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80FFDFD40",
+      "direction": "received"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "8037DC1B0",
+      "direction": "received"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_partners",
+     "input": {
+      "account_id": "1004286F0"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "8007A1C40"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "801AACAA0"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "803618320"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "812F3BB70"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "812F67DE0"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "8100C7390",
+      "direction": "received"
+     }
+    }
+   ],
+   "unproven": [],
+   "model_calls": 11,
+   "input_tokens": 105738,
+   "output_tokens": 10662,
+   "cost_usd": 0.10776390500000001,
+   "seconds": 80.32724642753601
+  },
+  {
+   "alert_id": 43,
+   "model": "claude-sonnet-5-6",
+   "report": {
+    "recommendation": "close",
+    "risk_score": 35,
+    "summary": "The skeptic's strongest point was that the money received shows no onward transfer or loop, and that the four large payments left earlier and all went to one recipient, so they neither split nor passed on those receipts. This changed the result from escalate to close: the 30-minute collection looks like ordinary collecting, and what remains is large, unexplained payments to one account. The risk model's medium score, which is far more common among laundering accounts than ordinary ones, was weighed, but the payments show no clear laundering pattern.",
+    "findings": [
+     {
+      "claim": "On 3 Sep 2022 the account received 47 one-time payments from 47 accounts within about 30 minutes, in uneven US dollar amounts of about $486 to $4,908, which is typical of ordinary collectors.",
+      "payment_ids": [
+       111869,
+       111881,
+       111892,
+       111946,
+       111967,
+       111968,
+       111981,
+       111995,
+       112006,
+       112007,
+       112008,
+       112009,
+       112023,
+       112024,
+       112045,
+       112046,
+       112047,
+       112048,
+       112049,
+       112062,
+       112063,
+       112072,
+       112088,
+       112089,
+       112102,
+       112118,
+       112119,
+       112120,
+       112121,
+       112138,
+       112139,
+       112153,
+       112166,
+       112167,
+       112177,
+       112197,
+       112198,
+       112236,
+       112237,
+       112238,
+       112259
+      ]
+     },
+     {
+      "claim": "On 2 Sep the account sent four uneven payments totalling $71,169 to one partnership account, 80DE9ABE0, within 18 minutes, so the money was not split across several recipients.",
+      "payment_ids": [
+       69649,
+       69686,
+       69843,
+       70229
+      ]
+     },
+     {
+      "claim": "The four large payments left before the 3 Sep receipts, so they did not pass that money on, and their funding is not visible in the ten days of data.",
+      "payment_ids": [
+       69649,
+       69686,
+       69843,
+       70229,
+       111869
+      ]
+     },
+     {
+      "claim": "The recipient 80DE9ABE0 sent nothing onward in the period and also received repeated small amounts from one other account, and the data shows no chain or circle through it.",
+      "payment_ids": [
+       69649,
+       69686,
+       69843,
+       70229,
+       12373,
+       12824,
+       349353,
+       349362
+      ]
+     },
+     {
+      "claim": "The $3,899.61 sent to 80D7EC1D0 on 8 Sep, after $3,795.22 came from that account on 3 Sep, was part of a half-hour group collection involving many of the same accounts, so the similar amounts are easily chance rather than a quick return of money.",
+      "payment_ids": [
+       112088,
+       286076,
+       285673,
+       286459
+      ]
+     }
+    ],
+    "suspicious_payment_ids": [],
+    "innocent_explanation": "The account may be a business or member of a group that collects payments in recurring bursts and separately pays one partner in large amounts. The uneven US dollar amounts, the short collection window, the similar collection by 80D7EC1D0 and the lack of any onward chain fit this. The data does not show what the $71,169 was for or how it was funded, but those unknowns alone are not signs of laundering."
+   },
+   "first_report": {
+    "recommendation": "escalate",
+    "risk_score": 60,
+    "summary": "Corporation #4252 received 47 one-time payments of uneven USD amounts (about $110.8k) within 30 minutes on 3 Sep 2022, which on its own looks like an ordinary collector. It then sent $71.2k in four large payments within 18 minutes to a single partnership account, 80DE9ABE0, which has no outgoing payments and receives almost all of its money from this account; those outflows are dated 2 Sep, before any recorded inflow. The concentrated outflow to a dead-end account, with no visible funding for it, is unexplained, so the case should go to a specialist.",
+    "findings": [
+     {
+      "claim": "The account received 47 one-time payments from 47 different accounts within about 30 minutes on 3 Sep 2022, in uneven USD amounts from about $486 to $4,908, with no matching amounts and no pass-through of those funds.",
+      "payment_ids": [
+       111869,
+       111881,
+       111892,
+       111946,
+       111967,
+       111968,
+       111981,
+       111995,
+       112006,
+       112007,
+       112008,
+       112009,
+       112023,
+       112024,
+       112045,
+       112046,
+       112047,
+       112048,
+       112049,
+       112062,
+       112063,
+       112072,
+       112088,
+       112089,
+       112102,
+       112118,
+       112119,
+       112120,
+       112121,
+       112138,
+       112139,
+       112153,
+       112166,
+       112167,
+       112177,
+       112197,
+       112198,
+       112236,
+       112237,
+       112238,
+       112259
+      ]
+     },
+     {
+      "claim": "Four payments totaling $71,169 went from this account to partnership account 80DE9ABE0 within 18 minutes on 2 Sep 2022, with amounts ranging from $8,370 to $30,791.",
+      "payment_ids": [
+       69649,
+       69686,
+       69843,
+       70229
+      ]
+     },
+     {
+      "claim": "The four large payments to 80DE9ABE0 are dated 2 Sep 2022, before the first recorded inflow to this account on 3 Sep 2022, so the funding for them is not visible in the ten-day data.",
+      "payment_ids": [
+       69649,
+       69686,
+       69843,
+       70229,
+       111869
+      ]
+     },
+     {
+      "claim": "Account 80DE9ABE0 has sent no payments at all. It received $73,770 from two accounts, and $71,169 of that came from this account, so it acts as a dead end for the money.",
+      "payment_ids": [
+       69649,
+       69686,
+       69843,
+       70229
+      ]
+     },
+     {
+      "claim": "This account sent $3,899.61 to 80D7EC1D0 on 8 Sep, five days after receiving $3,795.22 from the same partner on 3 Sep, a near-identical round trip that is mild evidence of pass-through.",
+      "payment_ids": [
+       112088,
+       286076
+      ]
+     }
+    ],
+    "suspicious_payment_ids": [
+     69649,
+     69686,
+     69843,
+     70229
+    ],
+    "innocent_explanation": "This could be a business, such as a ticketing, marketplace or payment-collection company, that gathers many small customer payments in one burst and then pays a single supplier or parent entity in large lumps. The uneven, USD-only inflows and the 30-minute burst fit that pattern, and the model's medium score is consistent with it. This does not fully fit the evidence, because the large payments go out before any recorded inflow, the receiving partnership is a dead end that is funded almost entirely by this account, and nothing in the data shows what the supplier relationship is. The innocent explanation is possible but not supported by the payments, so the specialist should ask for the documents."
+   },
+   "review": {
+    "checks": [
+     {
+      "finding": 1,
+      "verdict": "weak",
+      "reason": "The burst is real, but the 47 payments are uneven, all in USD and within 30 minutes. That is how ordinary collectors look, and none of the laundering collectors measured looked like that; no onward move or loop was found.",
+      "payment_ids": [
+       111869,
+       111881,
+       112046,
+       112088,
+       112259
+      ]
+     },
+     {
+      "finding": 2,
+      "verdict": "weak",
+      "reason": "Four uneven payments to one recipient within 18 minutes are true, but this is paying one counterparty, not splitting money or passing it through. A large sum is not itself a laundering sign.",
+      "payment_ids": [
+       69649,
+       69686,
+       69843,
+       70229
+      ]
+     },
+     {
+      "finding": 3,
+      "verdict": "weak",
+      "reason": "The outflows do come before the 3 Sep receipts, so they cannot be a pass-through of that money. Funding from before the ten-day window is an ordinary explanation, and unseen funding is not evidence of laundering.",
+      "payment_ids": [
+       69649,
+       70229,
+       111869
+      ]
+     },
+     {
+      "finding": 4,
+      "verdict": "weak",
+      "reason": "80DE9ABE0 sends nothing in the window, but it also gets the same two small amounts again and again from another account, and the risk model rates it low. Keeping money for a few days does not show layering.",
+      "payment_ids": [
+       69649,
+       70229,
+       12373,
+       12824,
+       349353,
+       349362
+      ]
+     },
+     {
+      "finding": 5,
+      "verdict": "weak",
+      "reason": "The 3,899.61 went out more than five days later, as one of dozens of uneven payments that many of the same accounts made to 80D7EC1D0 within half an hour. A similar amount among so many is easily chance and is not a quick pass-through.",
+      "payment_ids": [
+       112088,
+       286076,
+       285673,
+       286459
+      ]
+     }
+    ],
+    "missed": [],
+    "strongest_point": "Many of the same accounts that paid this customer in a half-hour burst on 3 Sep did the same for 80D7EC1D0 on 8 Sep, with this customer as one of the payers, which looks like a recurring group collection. The money received shows no onward transfer or loop, and the four large payments went earlier to a single recipient, so they neither split nor relay it.",
+    "recommendation": "close"
+   },
+   "rules": null,
+   "steps": [
+    {
+     "agent": "investigator",
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "80D7F9EE0"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80D7F9EE0",
+      "direction": "sent"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_partners",
+     "input": {
+      "account_id": "80D7F9EE0"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_risk_score",
+     "input": {
+      "account_id": "80D7F9EE0"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80D7F9EE0",
+      "direction": "received"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "find_pass_through",
+     "input": {
+      "account_id": "80D7F9EE0"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "compare_with_normal",
+     "input": {
+      "account_id": "80D7F9EE0"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "find_loops",
+     "input": {
+      "account_id": "80D7F9EE0"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "follow_payment",
+     "input": {
+      "payment_id": 70229
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "80DE9ABE0"
+     }
+    },
+    {
+     "agent": "investigator",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80DE9ABE0",
+      "direction": "sent"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "80D7F9EE0"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80D7F9EE0",
+      "direction": "sent"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_partners",
+     "input": {
+      "account_id": "80D7F9EE0"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "compare_with_normal",
+     "input": {
+      "account_id": "80D7F9EE0"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_account_overview",
+     "input": {
+      "account_id": "80DE9ABE0"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80DE9ABE0",
+      "direction": "received"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "find_loops",
+     "input": {
+      "account_id": "80D7F9EE0"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "find_pass_through",
+     "input": {
+      "account_id": "80D7F9EE0"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80D7F9EE0",
+      "direction": "received"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80D7F38F0",
+      "direction": "sent"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80D7DDB00",
+      "direction": "sent"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80D803050",
+      "direction": "sent"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80D7EC1D0",
+      "direction": "received"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80D7EC1D0",
+      "direction": "sent"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_risk_score",
+     "input": {
+      "account_id": "80DE9ABE0"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80D7F5BC0",
+      "direction": "received"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80D7E5BE0",
+      "direction": "received"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80D7F5BC0",
+      "direction": "sent"
+     }
+    },
+    {
+     "agent": "skeptic",
+     "tool": "get_payments",
+     "input": {
+      "account_id": "80D7E5BE0",
+      "direction": "sent"
+     }
+    }
+   ],
+   "unproven": [],
+   "model_calls": 9,
+   "input_tokens": 120711,
+   "output_tokens": 9737,
+   "cost_usd": 0.12131252499999999,
+   "seconds": 70.15970468521118
+  }
+ ]
+}

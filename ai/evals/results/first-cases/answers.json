@@ -1,0 +1,818 @@
+[
+ {
+  "alert_id": 1,
+  "account": "8028F2650",
+  "guilty": true,
+  "shape": "FAN-IN",
+  "hard": false,
+  "split": "test",
+  "laundering_payment_ids": [
+   139572,
+   154794,
+   159973,
+   187646,
+   193173,
+   193365,
+   197799,
+   199244,
+   201166,
+   228731,
+   230561,
+   231878,
+   238700,
+   240248,
+   258177,
+   266813
+  ]
+ },
+ {
+  "alert_id": 2,
+  "account": "804D82BB0",
+  "guilty": false,
+  "shape": null,
+  "hard": false,
+  "split": "test",
+  "laundering_payment_ids": []
+ },
+ {
+  "alert_id": 3,
+  "account": "8040AE4F0",
+  "guilty": true,
+  "shape": "SCATTER-GATHER",
+  "hard": false,
+  "split": "test",
+  "laundering_payment_ids": [
+   335071,
+   340054,
+   340340,
+   340819,
+   341620,
+   342196,
+   344110,
+   347023
+  ]
+ },
+ {
+  "alert_id": 4,
+  "account": "80C11E710",
+  "guilty": true,
+  "shape": "CYCLE",
+  "hard": false,
+  "split": "test",
+  "laundering_payment_ids": [
+   277312,
+   280858
+  ]
+ },
+ {
+  "alert_id": 5,
+  "account": "80A1D5590",
+  "guilty": false,
+  "shape": null,
+  "hard": false,
+  "split": "test",
+  "laundering_payment_ids": []
+ },
+ {
+  "alert_id": 6,
+  "account": "803B24460",
+  "guilty": true,
+  "shape": "FAN-OUT",
+  "hard": false,
+  "split": "dev",
+  "laundering_payment_ids": [
+   43871,
+   45264,
+   61422,
+   82283,
+   107702,
+   110896,
+   111393,
+   114732,
+   122012,
+   124921,
+   125990,
+   127271
+  ]
+ },
+ {
+  "alert_id": 7,
+  "account": "800A30080",
+  "guilty": false,
+  "shape": null,
+  "hard": false,
+  "split": "test",
+  "laundering_payment_ids": []
+ },
+ {
+  "alert_id": 8,
+  "account": "80C6F48A0",
+  "guilty": true,
+  "shape": "GATHER-SCATTER",
+  "hard": false,
+  "split": "test",
+  "laundering_payment_ids": [
+   106840,
+   109457,
+   113359,
+   124140,
+   124462,
+   128696,
+   129167,
+   130894,
+   146350,
+   156587,
+   159007,
+   159949,
+   172985,
+   181514,
+   182899,
+   187062,
+   201176,
+   203224,
+   221517,
+   228907,
+   240346,
+   273710,
+   274907,
+   294870
+  ]
+ },
+ {
+  "alert_id": 9,
+  "account": "80F1AF380",
+  "guilty": true,
+  "shape": "FAN-OUT",
+  "hard": false,
+  "split": "test",
+  "laundering_payment_ids": [
+   8515,
+   15741,
+   39856,
+   59765,
+   84790,
+   87544,
+   92969,
+   107297,
+   114643,
+   129142,
+   129329,
+   130333
+  ]
+ },
+ {
+  "alert_id": 10,
+  "account": "811B0AE50",
+  "guilty": true,
+  "shape": "SCATTER-GATHER",
+  "hard": false,
+  "split": "test",
+  "laundering_payment_ids": [
+   87082,
+   112939
+  ]
+ },
+ {
+  "alert_id": 11,
+  "account": "804DA2C50",
+  "guilty": false,
+  "shape": null,
+  "hard": false,
+  "split": "test",
+  "laundering_payment_ids": []
+ },
+ {
+  "alert_id": 12,
+  "account": "8003FB970",
+  "guilty": false,
+  "shape": null,
+  "hard": false,
+  "split": "test",
+  "laundering_payment_ids": []
+ },
+ {
+  "alert_id": 13,
+  "account": "805DB7F20",
+  "guilty": true,
+  "shape": "FAN-OUT",
+  "hard": false,
+  "split": "test",
+  "laundering_payment_ids": [
+   309382,
+   314497,
+   320197,
+   321750,
+   324902,
+   339468
+  ]
+ },
+ {
+  "alert_id": 14,
+  "account": "811FCA7B0",
+  "guilty": true,
+  "shape": "CYCLE",
+  "hard": false,
+  "split": "test",
+  "laundering_payment_ids": [
+   107919,
+   110829,
+   132053,
+   223376,
+   338719,
+   342200
+  ]
+ },
+ {
+  "alert_id": 15,
+  "account": "801B9A230",
+  "guilty": false,
+  "shape": null,
+  "hard": true,
+  "split": "test",
+  "laundering_payment_ids": []
+ },
+ {
+  "alert_id": 16,
+  "account": "80DBC50D0",
+  "guilty": false,
+  "shape": null,
+  "hard": true,
+  "split": "test",
+  "laundering_payment_ids": []
+ },
+ {
+  "alert_id": 17,
+  "account": "8023DDCA0",
+  "guilty": false,
+  "shape": null,
+  "hard": true,
+  "split": "test",
+  "laundering_payment_ids": []
+ },
+ {
+  "alert_id": 18,
+  "account": "80DB2EFC0",
+  "guilty": true,
+  "shape": "RANDOM",
+  "hard": false,
+  "split": "dev",
+  "laundering_payment_ids": [
+   310034,
+   316339
+  ]
+ },
+ {
+  "alert_id": 19,
+  "account": "809D10790",
+  "guilty": false,
+  "shape": null,
+  "hard": true,
+  "split": "test",
+  "laundering_payment_ids": []
+ },
+ {
+  "alert_id": 20,
+  "account": "809710E60",
+  "guilty": false,
+  "shape": null,
+  "hard": false,
+  "split": "test",
+  "laundering_payment_ids": []
+ },
+ {
+  "alert_id": 21,
+  "account": "811B83280",
+  "guilty": true,
+  "shape": "GATHER-SCATTER",
+  "hard": false,
+  "split": "test",
+  "laundering_payment_ids": [
+   14133,
+   68993,
+   83674,
+   87277,
+   112605,
+   113050,
+   119611,
+   122256,
+   126942,
+   127739,
+   130663,
+   133558,
+   145851,
+   155089,
+   160654,
+   161562,
+   199310,
+   232215,
+   263601,
+   266817,
+   270163,
+   270729,
+   271220,
+   283550,
+   284656,
+   296031,
+   308980,
+   333003,
+   338039,
+   344075,
+   344929
+  ]
+ },
+ {
+  "alert_id": 22,
+  "account": "801424CC0",
+  "guilty": false,
+  "shape": null,
+  "hard": true,
+  "split": "test",
+  "laundering_payment_ids": []
+ },
+ {
+  "alert_id": 23,
+  "account": "8047B9AD0",
+  "guilty": true,
+  "shape": "FAN-IN",
+  "hard": false,
+  "split": "test",
+  "laundering_payment_ids": [
+   239490,
+   268243,
+   277468,
+   292078,
+   306300,
+   310152,
+   318141
+  ]
+ },
+ {
+  "alert_id": 24,
+  "account": "80154AAF0",
+  "guilty": true,
+  "shape": "GATHER-SCATTER",
+  "hard": false,
+  "split": "test",
+  "laundering_payment_ids": [
+   136653,
+   149826,
+   184890,
+   185104,
+   188805,
+   192117,
+   198101,
+   205792,
+   227989,
+   231363,
+   231854,
+   259541,
+   275555,
+   277815,
+   279801,
+   315251,
+   317280,
+   321192,
+   336041,
+   340281,
+   340964,
+   341618,
+   344175,
+   345477
+  ]
+ },
+ {
+  "alert_id": 25,
+  "account": "800FF7870",
+  "guilty": false,
+  "shape": null,
+  "hard": false,
+  "split": "test",
+  "laundering_payment_ids": []
+ },
+ {
+  "alert_id": 26,
+  "account": "8001ECD70",
+  "guilty": true,
+  "shape": "FAN-IN",
+  "hard": false,
+  "split": "dev",
+  "laundering_payment_ids": [
+   20345,
+   25995,
+   27238,
+   57641,
+   77344,
+   80282,
+   112260,
+   125229,
+   128185,
+   129582
+  ]
+ },
+ {
+  "alert_id": 27,
+  "account": "8009D3030",
+  "guilty": true,
+  "shape": "FAN-OUT",
+  "hard": false,
+  "split": "test",
+  "laundering_payment_ids": [
+   187261,
+   201909,
+   202586,
+   218462,
+   235404,
+   273560,
+   336107
+  ]
+ },
+ {
+  "alert_id": 28,
+  "account": "80E74B230",
+  "guilty": false,
+  "shape": null,
+  "hard": false,
+  "split": "test",
+  "laundering_payment_ids": []
+ },
+ {
+  "alert_id": 29,
+  "account": "80982E450",
+  "guilty": true,
+  "shape": "STACK",
+  "hard": false,
+  "split": "dev",
+  "laundering_payment_ids": [
+   244377,
+   299369
+  ]
+ },
+ {
+  "alert_id": 30,
+  "account": "8031F1510",
+  "guilty": false,
+  "shape": null,
+  "hard": true,
+  "split": "dev",
+  "laundering_payment_ids": []
+ },
+ {
+  "alert_id": 31,
+  "account": "80F034CC0",
+  "guilty": true,
+  "shape": "CYCLE",
+  "hard": false,
+  "split": "dev",
+  "laundering_payment_ids": [
+   159822,
+   165036
+  ]
+ },
+ {
+  "alert_id": 32,
+  "account": "8025139D0",
+  "guilty": false,
+  "shape": null,
+  "hard": true,
+  "split": "test",
+  "laundering_payment_ids": []
+ },
+ {
+  "alert_id": 33,
+  "account": "803616DD0",
+  "guilty": false,
+  "shape": null,
+  "hard": false,
+  "split": "dev",
+  "laundering_payment_ids": []
+ },
+ {
+  "alert_id": 34,
+  "account": "800EE6B70",
+  "guilty": true,
+  "shape": "SCATTER-GATHER",
+  "hard": false,
+  "split": "dev",
+  "laundering_payment_ids": [
+   138090,
+   141198,
+   157672,
+   160797,
+   165063,
+   171562,
+   186082,
+   191746,
+   194029,
+   195054,
+   196546,
+   205136,
+   206336
+  ]
+ },
+ {
+  "alert_id": 35,
+  "account": "801D365B0",
+  "guilty": false,
+  "shape": null,
+  "hard": false,
+  "split": "dev",
+  "laundering_payment_ids": []
+ },
+ {
+  "alert_id": 36,
+  "account": "8094A3D50",
+  "guilty": false,
+  "shape": null,
+  "hard": false,
+  "split": "test",
+  "laundering_payment_ids": []
+ },
+ {
+  "alert_id": 37,
+  "account": "81128BBE0",
+  "guilty": false,
+  "shape": null,
+  "hard": false,
+  "split": "test",
+  "laundering_payment_ids": []
+ },
+ {
+  "alert_id": 38,
+  "account": "8002A0E00",
+  "guilty": true,
+  "shape": "RANDOM",
+  "hard": false,
+  "split": "test",
+  "laundering_payment_ids": [
+   108854,
+   125515,
+   346283
+  ]
+ },
+ {
+  "alert_id": 39,
+  "account": "8060BFB70",
+  "guilty": false,
+  "shape": null,
+  "hard": true,
+  "split": "dev",
+  "laundering_payment_ids": []
+ },
+ {
+  "alert_id": 40,
+  "account": "8035765E0",
+  "guilty": true,
+  "shape": "CYCLE",
+  "hard": false,
+  "split": "test",
+  "laundering_payment_ids": [
+   129212,
+   161474
+  ]
+ },
+ {
+  "alert_id": 41,
+  "account": "808839F70",
+  "guilty": true,
+  "shape": "GATHER-SCATTER",
+  "hard": false,
+  "split": "dev",
+  "laundering_payment_ids": [
+   142085,
+   219420,
+   243628,
+   259097,
+   259754,
+   265578,
+   269701,
+   274297,
+   298047,
+   309002,
+   315266,
+   326468,
+   338856,
+   341625,
+   343651
+  ]
+ },
+ {
+  "alert_id": 42,
+  "account": "8107E9BA0",
+  "guilty": false,
+  "shape": null,
+  "hard": true,
+  "split": "test",
+  "laundering_payment_ids": []
+ },
+ {
+  "alert_id": 43,
+  "account": "80420FC00",
+  "guilty": false,
+  "shape": null,
+  "hard": true,
+  "split": "test",
+  "laundering_payment_ids": []
+ },
+ {
+  "alert_id": 44,
+  "account": "8089374F0",
+  "guilty": false,
+  "shape": null,
+  "hard": false,
+  "split": "dev",
+  "laundering_payment_ids": []
+ },
+ {
+  "alert_id": 45,
+  "account": "80EA93ED0",
+  "guilty": true,
+  "shape": "CYCLE",
+  "hard": false,
+  "split": "dev",
+  "laundering_payment_ids": [
+   114447,
+   120156
+  ]
+ },
+ {
+  "alert_id": 46,
+  "account": "81121FAB0",
+  "guilty": true,
+  "shape": "SCATTER-GATHER",
+  "hard": false,
+  "split": "test",
+  "laundering_payment_ids": [
+   262070,
+   265613,
+   267897,
+   308040,
+   316839,
+   317794,
+   321091,
+   323957,
+   336809,
+   338193,
+   339429,
+   339765,
+   340994
+  ]
+ },
+ {
+  "alert_id": 47,
+  "account": "80165E160",
+  "guilty": false,
+  "shape": null,
+  "hard": false,
+  "split": "dev",
+  "laundering_payment_ids": []
+ },
+ {
+  "alert_id": 48,
+  "account": "80011BDF0",
+  "guilty": false,
+  "shape": null,
+  "hard": true,
+  "split": "dev",
+  "laundering_payment_ids": []
+ },
+ {
+  "alert_id": 49,
+  "account": "80A7B9290",
+  "guilty": true,
+  "shape": "STACK",
+  "hard": false,
+  "split": "test",
+  "laundering_payment_ids": [
+   82369,
+   153020
+  ]
+ },
+ {
+  "alert_id": 50,
+  "account": "8147D0180",
+  "guilty": false,
+  "shape": null,
+  "hard": false,
+  "split": "dev",
+  "laundering_payment_ids": []
+ },
+ {
+  "alert_id": 51,
+  "account": "80A2DF610",
+  "guilty": true,
+  "shape": "FAN-IN",
+  "hard": false,
+  "split": "test",
+  "laundering_payment_ids": [
+   297515,
+   306939,
+   311142,
+   312427,
+   322967,
+   328599,
+   340743,
+   342349
+  ]
+ },
+ {
+  "alert_id": 52,
+  "account": "806B66F00",
+  "guilty": true,
+  "shape": "STACK",
+  "hard": false,
+  "split": "dev",
+  "laundering_payment_ids": [
+   83112,
+   153420
+  ]
+ },
+ {
+  "alert_id": 53,
+  "account": "80630F6E0",
+  "guilty": false,
+  "shape": null,
+  "hard": true,
+  "split": "test",
+  "laundering_payment_ids": []
+ },
+ {
+  "alert_id": 54,
+  "account": "809DAE060",
+  "guilty": true,
+  "shape": "RANDOM",
+  "hard": false,
+  "split": "test",
+  "laundering_payment_ids": [
+   340812,
+   341352
+  ]
+ },
+ {
+  "alert_id": 55,
+  "account": "80C88C950",
+  "guilty": true,
+  "shape": "STACK",
+  "hard": false,
+  "split": "test",
+  "laundering_payment_ids": [
+   296526,
+   341136
+  ]
+ },
+ {
+  "alert_id": 56,
+  "account": "80CD71F30",
+  "guilty": true,
+  "shape": "RANDOM",
+  "hard": false,
+  "split": "test",
+  "laundering_payment_ids": [
+   316181,
+   319868
+  ]
+ },
+ {
+  "alert_id": 57,
+  "account": "804D94BE0",
+  "guilty": false,
+  "shape": null,
+  "hard": true,
+  "split": "dev",
+  "laundering_payment_ids": []
+ },
+ {
+  "alert_id": 58,
+  "account": "80D7ACA70",
+  "guilty": false,
+  "shape": null,
+  "hard": true,
+  "split": "test",
+  "laundering_payment_ids": []
+ },
+ {
+  "alert_id": 59,
+  "account": "80E9C2850",
+  "guilty": false,
+  "shape": null,
+  "hard": true,
+  "split": "dev",
+  "laundering_payment_ids": []
+ },
+ {
+  "alert_id": 60,
+  "account": "80AC120A0",
+  "guilty": true,
+  "shape": "FAN-OUT",
+  "hard": false,
+  "split": "dev",
+  "laundering_payment_ids": [
+   121896,
+   123730,
+   150914,
+   155696,
+   157657,
+   185410,
+   200082
+  ]
+ }
+]

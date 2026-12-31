@@ -1,0 +1,18 @@
+.env
+.env.*
+!.env.example
+data/
+.venv/
+__pycache__/
+node_modules/
+.next/
+
+# Search model (downloaded on first use)
+.models/
+
+.pytest_cache/
+
+# Private working notes, and two early experiments
+CLAUDE.md
+/follow_money.py
+/trace_money.py

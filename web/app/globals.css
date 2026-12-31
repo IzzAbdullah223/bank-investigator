@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+/* The look comes from banknotes: deep green, fine engraved lines, and red only for suspicious money. */
+@theme inline {
+  --color-ground: #edf2ef;
+  --color-panel: #ffffff;
+  --color-ink: #10261f;
+  --color-muted: #51655d;
+  --color-line: #d0dcd6;
+  --color-note: #0d332a;
+  --color-note-line: #2a5a4d;
+  --color-note-text: #e8f2ed;
+  --color-note-muted: #a5c3b8;
+  --color-link: #0a6650;
+  --color-alarm: #c0341d;
+  --color-alarm-bright: #ff7d5e;
+  --color-subject: #ffcb52;
+  --color-flow: #5d8f80;
+  --color-node: #8fb5a8;
+  --font-sans: var(--font-plex-sans), var(--font-plex-arabic);
+  --font-mono: var(--font-plex-mono);
+  --font-display: var(--font-plex-condensed), var(--font-plex-arabic);
+  --animate-appear: appear 0.45s ease-out both;
+  --animate-travel: travel 0.6s ease-in-out both;
+  --animate-arrive: arrive 2.4s ease-out infinite;
+
+  @keyframes appear {
+    from { opacity: 0; transform: translateY(6px); }
+  }
+  @keyframes travel {
+    from { stroke-dashoffset: 1; opacity: 0; }
+    1% { opacity: 1; }
+    to { stroke-dashoffset: 0; }
+  }
+  @keyframes arrive { /* an account lights up, then slowly calms down */
+    from { fill: var(--color-alarm-bright); r: 7px; }
+    70% { fill: var(--color-node); r: 4px; }
+  }
+}
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  background: var(--color-ground);
+  color: var(--color-ink);
+  font-family: var(--font-sans), sans-serif;
+}
+
+h1, h2 {
+  font-family: var(--font-display), sans-serif;
+  text-wrap: balance;
+}
+
+button:not(:disabled) {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-link);
+  outline-offset: 2px;
+}
+
+.on-note :focus-visible {
+  outline-color: var(--color-subject);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 1ms !important;
+    animation-delay: 0ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
+  }
+}

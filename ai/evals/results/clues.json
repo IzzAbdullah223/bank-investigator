@@ -1,0 +1,26 @@
+{
+ "paid by 3+ one-time partners, laundering": {
+  "accounts": 47,
+  "all_within_an_hour": 0.0,
+  "two_partners_pay_each_other": 0.064,
+  "three_partners_share_another_account": 0.362
+ },
+ "paid by 3+ one-time partners, ordinary": {
+  "accounts": 988,
+  "all_within_an_hour": 0.902,
+  "two_partners_pay_each_other": 0.102,
+  "three_partners_share_another_account": 0.271
+ },
+ "paid 3+ one-time partners, laundering": {
+  "accounts": 42,
+  "all_within_an_hour": 0.0,
+  "two_partners_pay_each_other": 0.024,
+  "three_partners_share_another_account": 0.381
+ },
+ "paid 3+ one-time partners, ordinary": {
+  "accounts": 280,
+  "all_within_an_hour": 0.007,
+  "two_partners_pay_each_other": 0.268,
+  "three_partners_share_another_account": 0.143
+ }
+}

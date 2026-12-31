@@ -1,0 +1,24 @@
+{
+ "accounts": 79864,
+ "guilty": 330,
+ "numbers": 38,
+ "auc": 0.959,
+ "model_high": {
+  "guilty_caught": 0.8,
+  "innocent_cleared": 0.994,
+  "tricky_innocent_cleared": 0.926,
+  "alarms_that_are_right": 0.371
+ },
+ "model_high_or_medium": {
+  "guilty_caught": 0.848,
+  "innocent_cleared": 0.97,
+  "tricky_innocent_cleared": 0.842,
+  "alarms_that_are_right": 0.105
+ },
+ "simple_rule": {
+  "guilty_caught": 0.706,
+  "innocent_cleared": 0.977,
+  "tricky_innocent_cleared": 0.0,
+  "alarms_that_are_right": 0.113
+ }
+}

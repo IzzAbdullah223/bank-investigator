@@ -1,0 +1,27 @@
+[project]
+name = "bank-investigator-ai"
+version = "0.1.0"
+description = "AI agents that investigate suspicious bank payments"
+requires-python = ">=3.13,<3.15"  # the search model has no 3.15 build yet
+dependencies = [
+    "fastapi>=0.170.7",
+    "fastembed>=0.10.0",
+    "langchain>=1.7.1",
+    "langchain-anthropic>=1.9.3",
+    "langgraph>=1.3.6",
+    "mcp>=2.4.1",
+    "psycopg[binary,pool]>=3.3.11",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.5",
+    "rapidfuzz>=4.0.1",
+    "uvicorn[standard]>=0.58.0",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.29.0",
+    "polars>=2.2.0",
+    "pypdf>=7.4.2",
+    "pytest>=9.2.0",
+    "scikit-learn>=1.10.0",
+]
