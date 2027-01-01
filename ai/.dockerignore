@@ -1,0 +1,8 @@
+# Everything stays out of the image, except what is listed here. So keys and test answers can never slip in.
+*
+!pyproject.toml
+!uv.lock
+!.python-version
+!api.py
+!investigator
+**/__pycache__

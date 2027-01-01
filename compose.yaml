@@ -1,0 +1,27 @@
+# Starts the whole app:  docker compose up --build   then open http://localhost:3000
+name: bank-investigator
+
+services:
+  api:
+    build: ./ai
+    env_file: ./ai/.env
+    restart: unless-stopped
+    # No "ports" here on purpose: only the website can reach the API, not the internet.
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/openapi.json', timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 30s
+
+  web:
+    build: ./web
+    env_file: ./web/.env.local
+    environment:
+      INVESTIGATOR_API_URL: http://api:8000 # inside Docker, the API's address is its name
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
+    depends_on:
+      api:
+        condition: service_healthy

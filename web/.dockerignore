@@ -1,0 +1,6 @@
+# Keys never go into the image: they are passed in when the container starts
+.env*
+node_modules
+.next
+next-env.d.ts
+*.tsbuildinfo

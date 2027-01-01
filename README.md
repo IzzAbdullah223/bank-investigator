@@ -59,6 +59,7 @@ flowchart LR
 | Website | Next.js 16, React 19, TypeScript, Tailwind CSS, d3-force |
 | Data | Postgres and pgvector on Neon |
 | Risk model | scikit-learn gradient boosting, 38 numbers per account |
+| Packaging | Docker Compose: one container for the website, one for the API |
 
 ## Keeping the test honest
 
@@ -98,7 +99,13 @@ uv run python scripts/load_replays.py evals/results/20261231-152634-dev-claude-s
 uv run python scripts/load_attack_demo.py evals/results/20261230-232538-attack-claude-sonnet-5-6.json evals/results/20261230-220211-rules.json
 ```
 
-4. Start the API in `ai/` and the website in `web/`, then open http://localhost:3000.
+4. Start the app with Docker, then open http://localhost:3000. Only the website can reach the API: its port stays closed.
+
+```bash
+docker compose up --build
+```
+
+Or without Docker, start the API in `ai/` and the website in `web/`:
 
 ```bash
 uv run uvicorn api:app --port 8000
