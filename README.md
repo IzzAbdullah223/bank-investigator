@@ -2,6 +2,8 @@
 
 A bank's system flags a customer. A team of AI agents follows the money, argues about whether it is laundering, and shows the payments that prove it. A person makes the decision.
 
+**Live demo: [bank-investigator.duckdns.org](https://bank-investigator.duckdns.org)**
+
 ![The agents investigate a case: the map lights up what they look at, and the skeptic checks each claim](docs/replay.gif)
 
 *Case 31: eleven payments through eleven accounts and seven currencies, back to where they started. No payment was above $500.*
@@ -59,7 +61,7 @@ flowchart LR
 | Website | Next.js 16, React 19, TypeScript, Tailwind CSS, d3-force |
 | Data | Postgres and pgvector on Neon |
 | Risk model | scikit-learn gradient boosting, 38 numbers per account |
-| Packaging | Docker Compose: one container for the website, one for the API |
+| Hosting | Docker Compose on AWS EC2, with Caddy for HTTPS |
 
 ## Keeping the test honest
 
@@ -105,7 +107,11 @@ uv run python scripts/load_attack_demo.py evals/results/20261230-232538-attack-c
 docker compose up --build
 ```
 
-**On a public site**, leave `LIVE_RUNS_PER_DAY` at 0 and the GitHub settings empty. Visitors then watch saved investigations, cannot start paid runs or open tickets, and see only their own decisions. The server does not even need a Claude key.
+**On a public site**, leave `LIVE_RUNS_PER_DAY` at 0 and the GitHub settings empty. Visitors then watch saved investigations, cannot start paid runs or open tickets, and see only their own decisions. The server does not even need a Claude key. To run it with HTTPS, put `SITE_ADDRESS=your.domain` in a `.env` file next to `compose.yaml`, then:
+
+```bash
+docker compose -f compose.yaml -f compose.server.yaml up --build -d
+```
 
 Or without Docker, start the API in `ai/` and the website in `web/`:
 
