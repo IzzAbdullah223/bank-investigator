@@ -1,0 +1,10 @@
+# The front door on the server. With a web address in SITE_ADDRESS, Caddy gets the HTTPS certificate by itself.
+{$SITE_ADDRESS::80} {
+	encode
+	header {
+		X-Content-Type-Options nosniff
+		X-Frame-Options DENY
+		Referrer-Policy strict-origin-when-cross-origin
+	}
+	reverse_proxy web:3000
+}

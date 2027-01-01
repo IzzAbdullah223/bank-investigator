@@ -1,0 +1,21 @@
+# Extra settings for the public server:  docker compose -f compose.yaml -f compose.server.yaml up --build -d
+services:
+  caddy:
+    image: caddy:2
+    environment:
+      SITE_ADDRESS: ${SITE_ADDRESS:-:80}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - certificates:/data
+    restart: unless-stopped
+    depends_on:
+      - web
+
+  web:
+    ports: !reset [] # visitors come in through Caddy only
+
+volumes:
+  certificates:
