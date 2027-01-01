@@ -4,6 +4,7 @@ import { refresh } from "next/cache";
 import { z } from "zod";
 import { postDecision } from "@/lib/api";
 import { decisionValue } from "@/lib/schemas";
+import { getOrCreateVisitor } from "@/lib/visitor";
 
 const inputSchema = z.object({
   alertId: z.coerce.number().int().positive(),
@@ -18,8 +19,8 @@ export async function saveDecision(_previous: DecisionState, form: FormData): Pr
   if (!input.success) return { error: "Choose a decision, and keep the note under 500 characters." };
 
   try {
-    const response = await postDecision(input.data.alertId, input.data.decision, input.data.note);
-    if (response.status === 422) {
+    const response = await postDecision(input.data.alertId, await getOrCreateVisitor(), input.data.decision, input.data.note);
+    if (response.status === 422 || response.status === 429) {
       const reason = z.object({ detail: z.string() }).safeParse(await response.json());
       if (reason.success) return { error: reason.data.detail };
     }

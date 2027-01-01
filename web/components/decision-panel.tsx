@@ -21,6 +21,7 @@ export function DecisionPanel({ alertId, decisions, nameMatch, truth }: {
   return (
     <section aria-label="Your decision" className="rounded-lg border-2 border-ink bg-panel p-5">
       <h2 className="text-2xl font-semibold">You decide</h2>
+      <p className="text-sm text-muted">Other visitors can&apos;t see what you decide.</p>
       {nameMatch && (
         <p className="mt-2 rounded border border-alarm px-3 py-2 text-sm text-alarm">
           This customer may be on a sanctions list. To close the case, write below why it is not the same person.

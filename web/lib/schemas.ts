@@ -123,6 +123,7 @@ export const alertSchema = z.object({
   customer: customerSchema,
   risk_model: riskModelSchema,
   name_check: nameCheckSchema,
+  live_runs: z.boolean(), // off on the public site, because each run costs money
   investigation: z
     .object({ id: z.number(), live: z.boolean(), events: z.array(stepSchema), created_at: z.string(), ...resultFields })
     .nullable(),

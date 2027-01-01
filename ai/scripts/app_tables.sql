@@ -21,8 +21,10 @@ CREATE TABLE IF NOT EXISTS decisions (
     decision         text NOT NULL CHECK (decision IN ('close', 'ask_for_info', 'escalate')),
     note             text NOT NULL DEFAULT '',
     ticket_url       text,  -- the case ticket on GitHub, after an escalation
+    visitor          uuid NOT NULL,  -- a random id from the browser's cookie: everybody sees only their own decisions
     created_at       timestamptz NOT NULL DEFAULT now()
 );
+CREATE INDEX IF NOT EXISTS decisions_visitor ON decisions (visitor, alert_id);
 
 -- What senders wrote on their payments. IBM's data has none: only the attack demo adds some.
 CREATE TABLE IF NOT EXISTS payment_notes (

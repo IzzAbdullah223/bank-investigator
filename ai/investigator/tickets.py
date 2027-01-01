@@ -52,9 +52,14 @@ def write_ticket(alert: dict, decision: dict) -> tuple[str, str]:
     return f"Case {alert['id']}: possible money laundering, account {alert['account_id']}", "\n".join(lines)
 
 
+def switched_on() -> bool:
+    """Off without these two settings. The public site does not have them, so strangers cannot open tickets."""
+    return bool(os.environ.get("GITHUB_CASES_TOKEN") and os.environ.get("GITHUB_CASES_REPO"))
+
+
 def open_ticket(alert: dict, decision: dict) -> str | None:
     """Returns the link to the ticket. None if it did not work: the decision is already saved and must not be lost."""
-    if not os.environ.get("GITHUB_CASES_TOKEN") or not os.environ.get("GITHUB_CASES_REPO"):
+    if not switched_on():
         return None
     owner, repo = os.environ["GITHUB_CASES_REPO"].split("/")
     title, body = write_ticket(alert, decision)

@@ -3,6 +3,7 @@
 import atexit
 import os
 from functools import lru_cache
+from uuid import UUID
 
 from psycopg.rows import dict_row
 from psycopg.types.json import Jsonb
@@ -12,6 +13,8 @@ from . import db  # noqa: F401  (loads .env)
 from .risk import risk_score
 from .screening import screen
 from .team import Investigation
+
+DECISIONS_PER_DAY = 2000  # from all visitors together, so nobody can fill the database
 
 
 @lru_cache(maxsize=1)
@@ -33,20 +36,20 @@ def run(sql: str, params: tuple = ()) -> list[dict]:
 LATEST = "SELECT DISTINCT ON (alert_id) * FROM {table} {where} ORDER BY alert_id, id DESC"
 
 
-def list_alerts() -> list[dict]:
+def list_alerts(visitor: UUID | None) -> list[dict]:
+    """All cases, with what this visitor decided. Nobody sees the decisions of other visitors."""
     done = LATEST.format(table="investigations", where="WHERE status = 'done'")
-    decided = LATEST.format(table="decisions", where="")
+    decided = LATEST.format(table="decisions", where="WHERE visitor = %s")
     return run(
         f"""SELECT a.id, a.account_id, a.reason, p.name_en AS customer, c.bank_name,
                    i.report->>'recommendation' AS recommendation, (i.report->>'risk_score')::int AS risk_score,
                    d.decision
             FROM alerts a JOIN accounts c ON c.id = a.account_id JOIN customers p ON p.account_id = a.account_id
             LEFT JOIN ({done}) i ON i.alert_id = a.id LEFT JOIN ({decided}) d ON d.alert_id = a.id
-            WHERE a.demo ORDER BY a.id"""
-    )
+            WHERE a.demo ORDER BY a.id""", (visitor,))
 
 
-def get_alert(alert_id: int) -> dict | None:
+def get_alert(alert_id: int, visitor: UUID | None = None) -> dict | None:
     with pool().connection() as conn:  # one connection for all three: the database is far away, so every trip counts
         alert = conn.execute(
             """SELECT a.id, a.account_id, a.reason, c.bank_name, to_jsonb(p) AS customer
@@ -58,7 +61,8 @@ def get_alert(alert_id: int) -> dict | None:
             """SELECT id, live, model, events, report, unproven, cost_usd::float, seconds, created_at
                FROM investigations WHERE alert_id = %s AND status = 'done' ORDER BY id DESC LIMIT 1""", (alert_id,)).fetchone()
         decisions = conn.execute(
-            "SELECT id, investigation_id, decision, note, ticket_url, created_at FROM decisions WHERE alert_id = %s ORDER BY id", (alert_id,)).fetchall()
+            "SELECT id, investigation_id, decision, note, ticket_url, created_at FROM decisions WHERE alert_id = %s AND visitor = %s ORDER BY id",
+            (alert_id, visitor)).fetchall()
     return alert | {"risk_model": risk_score(alert["account_id"]), "name_check": screen(alert["customer"]), "investigation": investigation, "decisions": decisions}
 
 
@@ -92,14 +96,21 @@ def fail_investigation(investigation_id: int) -> None:
     run("UPDATE investigations SET status = 'failed' WHERE id = %s AND status = 'running'", (investigation_id,))
 
 
-def add_decision(alert_id: int, decision: str, note: str) -> dict | None:
-    """Record what the human decided. Only possible once there is a finished investigation."""
+def add_decision(alert_id: int, visitor: UUID, decision: str, note: str) -> dict | None:
+    """Record what the human decided. Returns None without a finished investigation, or when today's decisions are used up."""
     rows = run(
-        """INSERT INTO decisions (alert_id, investigation_id, decision, note)
-           SELECT i.alert_id, i.id, %s, %s FROM investigations i JOIN alerts a ON a.id = i.alert_id
-           WHERE i.alert_id = %s AND i.status = 'done' AND a.demo ORDER BY i.id DESC LIMIT 1
-           RETURNING id, investigation_id, decision, note, created_at""", (decision, note, alert_id))
+        """INSERT INTO decisions (alert_id, investigation_id, visitor, decision, note)
+           SELECT i.alert_id, i.id, %s, %s, %s FROM investigations i JOIN alerts a ON a.id = i.alert_id
+           WHERE i.alert_id = %s AND i.status = 'done' AND a.demo
+             AND (SELECT count(*) FROM decisions WHERE created_at >= date_trunc('day', now())) < %s
+           ORDER BY i.id DESC LIMIT 1
+           RETURNING id, investigation_id, decision, note, created_at""", (visitor, decision, note, alert_id, DECISIONS_PER_DAY))
     return rows[0] if rows else None
+
+
+def find_ticket(alert_id: int) -> str | None:
+    rows = run("SELECT ticket_url FROM decisions WHERE alert_id = %s AND ticket_url IS NOT NULL ORDER BY id LIMIT 1", (alert_id,))
+    return rows[0]["ticket_url"] if rows else None
 
 
 def set_ticket(decision_id: int, url: str) -> None:

@@ -2,6 +2,7 @@
 
 import json
 from contextlib import asynccontextmanager
+from uuid import uuid4
 
 import api
 import pytest
@@ -60,14 +61,29 @@ def test_no_ticket_never_loses_the_decision(sent, monkeypatch):
     assert tickets.open_ticket(ALERT, DECISION) is None
 
 
-def test_only_escalating_opens_a_ticket_and_only_once_per_case(sent, monkeypatch):
-    alert, links = ALERT | {"decisions": []}, []
-    monkeypatch.setattr(api.store, "get_alert", lambda _: alert)
-    monkeypatch.setattr(api.store, "add_decision", lambda _, decision, note: {"id": 5, "decision": decision, "note": note})
+def app_with_one_case(monkeypatch) -> list[str]:
+    links: list[str] = []
+    monkeypatch.setattr(api.store, "get_alert", lambda *_: ALERT)
+    monkeypatch.setattr(api.store, "add_decision", lambda _, visitor, decision, note: {"id": 5, "decision": decision, "note": note})
+    monkeypatch.setattr(api.store, "find_ticket", lambda _: links[0] if links else None)
     monkeypatch.setattr(api.store, "set_ticket", lambda _, url: links.append(url))
-    client = TestClient(api.app, headers={"x-api-key": api.os.environ["INTERNAL_API_KEY"]})
+    return links
+
+
+def visitor() -> TestClient:
+    return TestClient(api.app, headers={"x-api-key": api.os.environ["INTERNAL_API_KEY"], "x-visitor-id": str(uuid4())})
+
+
+def test_the_public_site_never_opens_or_shows_a_ticket(sent, monkeypatch):
+    app_with_one_case(monkeypatch).append(LINK)  # the owner opened one earlier
+    monkeypatch.delenv("GITHUB_CASES_TOKEN")
+    assert visitor().post("/alerts/31/decisions", json={"decision": "escalate"}).json()["ticket_url"] is None and not sent
+
+
+def test_only_escalating_opens_a_ticket_and_only_once_per_case(sent, monkeypatch):
+    links = app_with_one_case(monkeypatch)
+    client = visitor()
     assert client.post("/alerts/31/decisions", json={"decision": "close"}).json()["ticket_url"] is None and not sent
     assert client.post("/alerts/31/decisions", json={"decision": "escalate"}).json()["ticket_url"] == LINK
-    alert["decisions"] = [{"ticket_url": LINK}]
-    assert client.post("/alerts/31/decisions", json={"decision": "escalate"}).json()["ticket_url"] == LINK
+    assert visitor().post("/alerts/31/decisions", json={"decision": "escalate"}).json()["ticket_url"] == LINK  # somebody else, same ticket
     assert len(sent) == 1 and links == [LINK, LINK]

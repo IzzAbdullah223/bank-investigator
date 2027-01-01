@@ -120,7 +120,7 @@ export function CaseView({ alert, startReplay, truth }: { alert: Alert; startRep
                 {mode === "replay" && working
                   ? <button onClick={showSaved} className={`${button} bg-subject text-note hover:bg-note-text`}>Skip to the result</button>
                   : saved && <button onClick={replay} disabled={working} className={`${button} bg-subject text-note hover:bg-note-text`}>Watch the replay</button>}
-                {!(mode === "replay" && working) && (
+                {alert.live_runs && !(mode === "replay" && working) && (
                   <button onClick={investigateLive} disabled={working} className={`${button} border border-note-muted hover:bg-note-line`}>Run it live</button>
                 )}
               </div>

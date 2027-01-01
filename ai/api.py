@@ -6,6 +6,7 @@ import secrets
 from collections.abc import AsyncIterator, Iterator
 from contextlib import asynccontextmanager
 from typing import Annotated, Literal
+from uuid import UUID
 
 from fastapi import Depends, FastAPI, Header, HTTPException
 from fastapi.sse import EventSourceResponse
@@ -32,35 +33,49 @@ async def load_lists(_: FastAPI) -> AsyncIterator[None]:
 app = FastAPI(title="Bank investigator", lifespan=load_lists, dependencies=[Depends(only_our_website)])
 
 
+Visitor = Annotated[UUID | None, Header(alias="x-visitor-id")]  # the website sends it from the visitor's cookie
+
+
+def live_runs_per_day() -> int:
+    """Live runs cost money, so they are off unless the setting turns them on."""
+    return int(os.environ.get("LIVE_RUNS_PER_DAY") or 0)
+
+
 class DecisionInput(BaseModel):
     decision: Literal["close", "ask_for_info", "escalate"]
     note: str = Field(default="", max_length=500)
 
 
 @app.get("/alerts")
-def alerts() -> list[dict]:
-    return store.list_alerts()
+def alerts(visitor: Visitor = None) -> list[dict]:
+    return store.list_alerts(visitor)
 
 
 @app.get("/alerts/{alert_id}")
-def alert(alert_id: int) -> dict:
-    found = store.get_alert(alert_id)
+def alert(alert_id: int, visitor: Visitor = None) -> dict:
+    found = store.get_alert(alert_id, visitor)
     if found is None:
         raise HTTPException(404, "No such alert")
-    return found
+    return found | {"live_runs": live_runs_per_day() > 0}
 
 
 @app.post("/alerts/{alert_id}/decisions", status_code=201)
-def decide(alert_id: int, body: DecisionInput) -> dict:
-    found = store.get_alert(alert_id)
-    if found and body.decision == "close" and found["name_check"]["needs_a_person"] and not body.note.strip():
+def decide(alert_id: int, body: DecisionInput, visitor: Visitor = None) -> dict:
+    if visitor is None:
+        raise HTTPException(400, "A decision needs a visitor id")
+    found = store.get_alert(alert_id, visitor)
+    if found is None:
+        raise HTTPException(404, "No such alert")
+    if body.decision == "close" and found["name_check"]["needs_a_person"] and not body.note.strip():
         raise HTTPException(422, "This customer may be on a sanctions list. Explain in the note why it is not the same person.")
-    saved = store.add_decision(alert_id, body.decision, body.note.strip())
-    if saved is None:
+    if found["investigation"] is None:
         raise HTTPException(409, "Investigate this alert before deciding")
+    saved = store.add_decision(alert_id, visitor, body.decision, body.note.strip())
+    if saved is None:
+        raise HTTPException(429, "Too many decisions were saved today. Please come back tomorrow.")
     ticket = None
-    if body.decision == "escalate":  # one ticket per case, however often somebody clicks
-        ticket = next((d["ticket_url"] for d in found["decisions"] if d["ticket_url"]), None) or tickets.open_ticket(found, saved)
+    if body.decision == "escalate" and tickets.switched_on():  # one ticket per case, however often somebody clicks
+        ticket = store.find_ticket(alert_id) or tickets.open_ticket(found, saved)
         if ticket:
             store.set_ticket(saved["id"], ticket)
     return saved | {"ticket_url": ticket}
@@ -68,9 +83,11 @@ def decide(alert_id: int, body: DecisionInput) -> dict:
 
 def reserve_run(alert_id: int) -> int:
     """Runs before the stream opens, so the website gets a normal error code."""
+    if live_runs_per_day() <= 0:
+        raise HTTPException(403, "Live investigations are switched off here. Saved ones can be replayed.")
     if store.get_alert(alert_id) is None:
         raise HTTPException(404, "No such alert")
-    run_id = store.start_investigation(alert_id, DEFAULT_MODEL, int(os.environ.get("LIVE_RUNS_PER_DAY", "5")))
+    run_id = store.start_investigation(alert_id, DEFAULT_MODEL, live_runs_per_day())
     if run_id is None:
         raise HTTPException(429, "Today's live investigations are used up. Saved ones can still be replayed.")
     return run_id

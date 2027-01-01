@@ -105,6 +105,8 @@ uv run python scripts/load_attack_demo.py evals/results/20261230-232538-attack-c
 docker compose up --build
 ```
 
+**On a public site**, leave `LIVE_RUNS_PER_DAY` at 0 and the GitHub settings empty. Visitors then watch saved investigations, cannot start paid runs or open tickets, and see only their own decisions. The server does not even need a Claude key.
+
 Or without Docker, start the API in `ai/` and the website in `web/`:
 
 ```bash
