@@ -107,6 +107,8 @@ uv run python scripts/load_attack_demo.py evals/results/20261230-232538-attack-c
 docker compose up --build
 ```
 
+If your database runs on your own computer, write `host.docker.internal` in `DATABASE_URL` and not `localhost`. Inside a container, `localhost` means the container itself.
+
 **On a public site**, leave `LIVE_RUNS_PER_DAY` at 0 and the GitHub settings empty. Visitors then watch saved investigations, cannot start paid runs or open tickets, and see only their own decisions. The server does not even need a Claude key. To run it with HTTPS, put `SITE_ADDRESS=your.domain` in a `.env` file next to `compose.yaml`, then:
 
 ```bash
